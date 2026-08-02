@@ -127,3 +127,119 @@ def test_aggregate_sentiments_counts():
 
 def test_aggregate_sentiments_handles_empty_input():
     assert aggregate_sentiments([]) == {}
+
+
+# ---------------------------------------------------------------------------
+# Response model resilience
+#
+# Length caps on model output are presentational. Enforcing them strictly made
+# one over-long field discard the entire analysis: a real 50-record run
+# returned 5 evidence ids where the model allowed 3, and every classification
+# and finding was thrown away.
+# ---------------------------------------------------------------------------
+
+def test_over_long_evidence_list_is_trimmed_not_rejected():
+    from src.ai_service import MAX_EVIDENCE_IDS, Finding
+
+    finding = Finding(
+        title="Queue issue",
+        description="Long waits at entry.",
+        theme="queue_management",
+        sentiment="negative",
+        evidence_ids=[f"FB-{i:05d}" for i in range(10)],
+        priority="high",
+    )
+    assert len(finding.evidence_ids) == MAX_EVIDENCE_IDS
+
+
+def test_over_long_summary_is_trimmed_not_rejected():
+    from src.ai_service import MAX_SUMMARY_CHARS, Classification
+
+    c = Classification(
+        feedback_id="FB-001",
+        sentiment="negative",
+        theme="queue_management",
+        urgency="high",
+        summary="x" * (MAX_SUMMARY_CHARS + 50),
+    )
+    assert len(c.summary) <= MAX_SUMMARY_CHARS
+
+
+def test_over_long_title_and_description_are_trimmed():
+    from src.ai_service import MAX_DESCRIPTION_CHARS, MAX_TITLE_CHARS, Finding
+
+    finding = Finding(
+        title="t" * (MAX_TITLE_CHARS + 40),
+        description="d" * (MAX_DESCRIPTION_CHARS + 80),
+        theme="queue_management",
+        sentiment="negative",
+        evidence_ids=["FB-001"],
+        priority="high",
+    )
+    assert len(finding.title) <= MAX_TITLE_CHARS
+    assert len(finding.description) <= MAX_DESCRIPTION_CHARS
+
+
+def test_excess_findings_are_trimmed_not_rejected():
+    from src.ai_prompts import MAX_FINDINGS
+    from src.ai_service import AIAnalysisResponse
+
+    payload = {
+        "classifications": [],
+        "findings": [
+            {
+                "title": f"Finding {i}",
+                "description": "Something happened.",
+                "theme": "queue_management",
+                "sentiment": "negative",
+                "evidence_ids": ["FB-001"],
+                "priority": "high",
+            }
+            for i in range(MAX_FINDINGS + 4)
+        ],
+    }
+    response = AIAnalysisResponse.model_validate(payload)
+    assert len(response.findings) == MAX_FINDINGS
+
+
+def test_realistic_overspill_response_still_parses_fully():
+    """The exact shape that previously discarded a whole 50-record run."""
+    from src.ai_service import AIAnalysisResponse
+
+    payload = {
+        "classifications": [
+            {
+                "feedback_id": "FB-01008",
+                "sentiment": "negative",
+                "theme": "queue_management",
+                "urgency": "high",
+                "summary": "s" * 140,
+            }
+        ],
+        "findings": [
+            {
+                "title": "Entry congestion",
+                "description": "Repeated long waits at the entry gates.",
+                "theme": "queue_management",
+                "sentiment": "negative",
+                "evidence_ids": [
+                    "FB-01008", "FB-01009", "FB-01012", "FB-01020", "FB-01026",
+                ],
+                "priority": "high",
+            }
+        ],
+    }
+    response = AIAnalysisResponse.model_validate(payload)
+    assert len(response.classifications) == 1
+    assert len(response.findings) == 1
+    assert len(response.findings[0].evidence_ids) == 3
+
+
+def test_response_schema_constrains_evidence_ids():
+    """The schema must carry the cap, or the model is never told about it."""
+    from src.ai_service import MAX_EVIDENCE_IDS, _get_response_schema
+
+    schema = _get_response_schema()
+    findings = schema["json_schema"]["schema"]["properties"]["findings"]
+    evidence = findings["items"]["properties"]["evidence_ids"]
+    assert evidence["maxItems"] == MAX_EVIDENCE_IDS

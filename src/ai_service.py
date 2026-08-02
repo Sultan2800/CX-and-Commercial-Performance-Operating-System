@@ -10,7 +10,7 @@ import json
 import logging
 from typing import Any
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from .ai_prompts import (
     MAX_FINDINGS,
@@ -35,6 +35,39 @@ CLIENT_MAX_RETRIES = 2
 # --- Pydantic models for structured output ---
 
 
+MAX_EVIDENCE_IDS = 3
+MAX_SUMMARY_CHARS = 100
+MAX_TITLE_CHARS = 80
+MAX_DESCRIPTION_CHARS = 200
+
+
+def _cap_text(limit: int):
+    """Truncate over-long model text instead of rejecting the response.
+
+    Length caps here are presentational. Enforcing them with `max_length`
+    discarded the entire analysis - every classification and every finding -
+    because one string ran a few characters long.
+    """
+
+    def _validator(value: object) -> object:
+        if isinstance(value, str) and len(value) > limit:
+            return value[: limit - 1].rstrip() + "…"
+        return value
+
+    return _validator
+
+
+def _cap_list(limit: int):
+    """Trim an over-long list rather than failing validation."""
+
+    def _validator(value: object) -> object:
+        if isinstance(value, list) and len(value) > limit:
+            return value[:limit]
+        return value
+
+    return _validator
+
+
 class Classification(BaseModel):
     """Single feedback classification result."""
 
@@ -42,25 +75,39 @@ class Classification(BaseModel):
     sentiment: str = Field(description=f"One of: {', '.join(SENTIMENT_VALUES)}")
     theme: str = Field(description=f"One of: {', '.join(THEME_VALUES)}")
     urgency: str = Field(description=f"One of: {', '.join(URGENCY_VALUES)}")
-    summary: str = Field(max_length=100)
+    summary: str
+
+    _cap_summary = field_validator("summary", mode="before")(
+        _cap_text(MAX_SUMMARY_CHARS)
+    )
 
 
 class Finding(BaseModel):
     """A high-level finding summarizing patterns across feedback."""
 
-    title: str = Field(max_length=80)
-    description: str = Field(max_length=200)
+    title: str
+    description: str
     theme: str = Field(description=f"One of: {', '.join(THEME_VALUES)}")
     sentiment: str = Field(description=f"One of: {', '.join(SENTIMENT_VALUES)}")
-    evidence_ids: list[str] = Field(max_length=3)
+    evidence_ids: list[str]
     priority: str = Field(description=f"One of: {', '.join(URGENCY_VALUES)}")
+
+    _cap_title = field_validator("title", mode="before")(_cap_text(MAX_TITLE_CHARS))
+    _cap_description = field_validator("description", mode="before")(
+        _cap_text(MAX_DESCRIPTION_CHARS)
+    )
+    _cap_evidence = field_validator("evidence_ids", mode="before")(
+        _cap_list(MAX_EVIDENCE_IDS)
+    )
 
 
 class AIAnalysisResponse(BaseModel):
     """Complete structured response from the AI analysis."""
 
     classifications: list[Classification] = Field(default_factory=list)
-    findings: list[Finding] = Field(default_factory=list, max_length=MAX_FINDINGS)
+    findings: list[Finding] = Field(default_factory=list)
+
+    _cap_findings = field_validator("findings", mode="before")(_cap_list(MAX_FINDINGS))
 
 
 # --- Error types ---
@@ -125,12 +172,16 @@ def _create_client() -> Any:
             "OpenAI SDK is not installed. Please install it with: pip install openai"
         ) from exc
 
-    import os
+    # Read through config so secrets.toml and the environment are both
+    # honoured. Streamlit currently mirrors secrets into os.environ, but that
+    # is deprecated behaviour and must not be the only path to the key.
+    from src.config import get_openai_api_key
 
-    api_key = os.environ.get("OPENAI_API_KEY")
+    api_key = get_openai_api_key()
     if not api_key:
         raise AIAuthenticationError(
-            "OpenAI API key is not configured. Set the OPENAI_API_KEY environment variable."
+            "OpenAI API key is not configured. Set OPENAI_API_KEY in "
+            ".streamlit/secrets.toml or as an environment variable."
         )
 
     client = OpenAI(
@@ -293,6 +344,8 @@ def _get_response_schema() -> dict[str, Any]:
                                 "evidence_ids": {
                                     "type": "array",
                                     "items": {"type": "string"},
+                                    "minItems": 1,
+                                    "maxItems": MAX_EVIDENCE_IDS,
                                 },
                                 "priority": {
                                     "type": "string",
