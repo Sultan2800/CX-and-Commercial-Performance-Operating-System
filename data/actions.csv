@@ -1,0 +1,23 @@
+action_id,issue,asset,source,owner,priority,status,due_date,days_open,expected_impact,benefit_value,kpi_affected,review_status
+ACT-001,Implement queue time display boards at entry,Aquatic Park,AI Finding: Queue deterioration,Head of Operations,Critical,Overdue,2026-01-10,35,Reduce perceived wait time by 20%,85000,"CSAT, NPS",Approved
+ACT-002,Replace ticket scanning hardware at main gate,Aquatic Park,AI Finding: Scanning failures,Digital Lead,Critical,In Progress,2026-01-20,28,Reduce entry time by 40%,120000,"Queue Time, CSAT",Approved
+ACT-003,Deploy additional entry staff during peak hours,Aquatic Park,Operational Review,Head of Operations,High,Assigned,2026-01-25,20,Reduce queue time by 30%,65000,Queue Time,Approved
+ACT-004,Rebuild checkout payment flow for mobile,Aquatic Park,AI Finding: Checkout abandonment,Digital Lead,High,In Progress,2026-02-01,18,Increase conversion by 8pp,95000,B2C Conversion,Approved
+ACT-005,Launch guest communication on wait times,Aquatic Park,CX Review,CX Manager,High,Overdue,2026-01-12,32,Improve perceived experience,45000,CSAT,Approved
+ACT-006,Staff refresher training on queue management,Aquatic Park,Training Audit,Training Manager,Medium,Assigned,2026-02-05,14,Improve staff responsiveness,30000,Training Compliance,Approved
+ACT-007,Implement upsell prompts at digital checkout,Aquatic Park,Commercial Review,Commercial Director,Medium,Assigned,2026-02-10,10,Increase upsell by 5pp,55000,Upsell Rate,Approved
+ACT-008,Upgrade ride safety inspection schedule,Adventure Park,Safety Audit,Head of Operations,High,Implemented,2025-12-15,45,Maintain safety compliance,25000,Operational Compliance,Verified
+ACT-009,Refresh food court menu and pricing,Adventure Park,Guest Feedback,Commercial Director,Medium,In Progress,2026-01-30,22,Increase F&B revenue by 10%,40000,Revenue per Guest,Approved
+ACT-010,Install additional shade structures at queue areas,Sports Arena,Guest Feedback,Facilities Manager,Medium,Assigned,2026-02-15,8,Improve queue comfort,20000,CSAT,Approved
+ACT-011,Digital signage upgrade for wayfinding,Entertainment District,CX Review,Digital Lead,Low,In Progress,2026-02-20,12,Reduce guest confusion,15000,CSAT,Approved
+ACT-012,Launch VIP fast-track entry product,Motorsport Venue,Commercial Strategy,Commercial Director,Medium,Assigned,2026-02-25,5,New revenue stream,70000,Revenue per Guest,Pending
+ACT-013,Complaint handling process redesign,Aquatic Park,AI Finding: SLA breaches,CX Manager,High,Overdue,2026-01-08,38,Improve SLA compliance by 15pp,50000,Complaint SLA,Approved
+ACT-014,Implement real-time queue monitoring system,Aquatic Park,Technology Review,Digital Lead,High,AI Suggested,2026-02-28,3,Proactive queue management,90000,"Queue Time, CSAT",Pending
+ACT-015,Staff recognition programme for service excellence,Entertainment District,HR Review,Training Manager,Low,Implemented,2025-12-20,40,Improve staff engagement,10000,Staff Service,Verified
+ACT-016,Accessibility audit and improvement plan,Sports Arena,Compliance Review,Facilities Manager,Medium,In Progress,2026-02-10,15,Meet accessibility standards,20000,Accessibility,Approved
+ACT-017,Seasonal pricing optimization,Motorsport Venue,Revenue Analysis,Commercial Director,Medium,Manager Reviewed,2026-02-15,7,Optimize yield by 8%,60000,Revenue per Guest,Pending
+ACT-018,Deep clean and maintenance blitz,Aquatic Park,Facility Audit,Facilities Manager,Medium,Assigned,2026-01-28,16,Improve cleanliness scores,25000,CSAT,Approved
+ACT-019,Mobile app push notifications for queue updates,Adventure Park,Digital Strategy,Digital Lead,Low,Assigned,2026-03-01,4,Improve guest communication,18000,Digital Engagement,Pending
+ACT-020,Review and update emergency procedures,Motorsport Venue,Safety Audit,Head of Operations,High,Implemented,2025-12-10,50,Compliance requirement,15000,Operational Compliance,Verified
+ACT-021,Guest feedback response time improvement,Sports Arena,CX Review,CX Manager,Medium,In Progress,2026-02-05,11,Improve FCR by 5pp,22000,First Contact Resolution,Approved
+ACT-022,Parking flow optimization for peak days,Entertainment District,Operational Review,Head of Operations,Low,Manager Reviewed,2026-03-01,3,Reduce arrival friction,12000,CSAT,Pending

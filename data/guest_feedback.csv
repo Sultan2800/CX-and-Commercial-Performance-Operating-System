@@ -1,0 +1,1209 @@
+feedback_id,date,asset,channel,rating,text,journey_stage,sentiment,theme
+FB-01001,2025-11-01,Adventure Park,Frontline report,1,performances was poor. Waited too long and felt ignored.,Ticket search,negative,entertainment_quality
+FB-01002,2025-11-01,Adventure Park,Social feedback,3,It was fine. ticket scanning could be improved but acceptable.,Food and retail,neutral,ticket_scanning
+FB-01003,2025-11-01,Adventure Park,Mobile application,4,Smooth experience from start to finish. ride experience stood out.,Upgrade and upsell,positive,ride_experience
+FB-01004,2025-11-01,Aquatic Park,Mobile application,4,Would definitely come back. The performances exceeded expectations.,In-asset experience,positive,entertainment_quality
+FB-01005,2025-11-01,Aquatic Park,Social feedback,2,The queue snaked around three times. At least 20 minute wait with no shade.,Arrival,negative,queue_management
+FB-01006,2025-11-01,Aquatic Park,Website,4,Impressive entertainment offerings. Much better than I expected.,Food and retail,positive,ride_experience
+FB-01007,2025-11-01,Aquatic Park,Frontline report,1,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-01008,2025-11-01,Sports Arena,Post-visit survey,2,Terrible dining options. Staff seemed overwhelmed and unhelpful.,Discovery,negative,food_quality
+FB-01009,2025-11-01,Sports Arena,Post-visit survey,2,Unhappy with team helpfulness. Management needs to address this.,Discovery,negative,staff_service
+FB-01010,2025-11-01,Entertainment District,Social feedback,1,inclusive facilities ruined our day. Very poor planning.,Checkout,negative,accessibility
+FB-01011,2025-11-01,Entertainment District,Mobile application,5,Fantastic day out. Everything was clean and food and drink was brilliant.,Food and retail,positive,food_quality
+FB-01012,2025-11-01,Entertainment District,Website,2,Terrible accessibility features. Staff seemed overwhelmed and unhelpful.,Upgrade and upsell,negative,accessibility
+FB-01013,2025-11-01,Entertainment District,Post-visit survey,3,Reasonable overall. app functionality needs a bit of attention.,Arrival,neutral,digital_experience
+FB-01014,2025-11-01,Motorsport Venue,Frontline report,3,Average experience. The entertainment quality was okay but nothing special.,Ticket search,neutral,entertainment_quality
+FB-01015,2025-11-01,Motorsport Venue,Frontline report,3,Average experience. The dining options was okay but nothing special.,Post-visit support,neutral,food_quality
+FB-01016,2025-11-01,Motorsport Venue,Post-visit survey,4,Pleasantly surprised by shows. Will recommend to friends.,Ticket search,positive,entertainment_quality
+FB-01017,2025-11-02,Adventure Park,Website,5,Smooth experience from start to finish. team helpfulness stood out.,Arrival,positive,staff_service
+FB-01018,2025-11-02,Adventure Park,Social feedback,5,Impressive queue times. Much better than I expected.,Exit,positive,queue_management
+FB-01019,2025-11-02,Aquatic Park,Frontline report,2,Payment page timed out after I entered all my details. Had to start over.,Ticket search,negative,digital_experience
+FB-01020,2025-11-02,Aquatic Park,Frontline report,2,Entry team seemed understaffed and overwhelmed. No manager visible.,In-asset experience,negative,staff_service
+FB-01021,2025-11-02,Aquatic Park,Social feedback,1,QR code wouldn't scan. Tried four different staff members before it worked.,Entry,negative,ticket_scanning
+FB-01022,2025-11-02,Aquatic Park,Post-visit survey,2,The sheer length of the queue put us off before we even got inside.,Entry,negative,queue_management
+FB-01023,2025-11-02,Aquatic Park,Website,5,Five stars for ride experience. Keep up the good work.,In-asset experience,positive,ride_experience
+FB-01024,2025-11-02,Aquatic Park,Website,4,Smooth experience from start to finish. entertainment quality stood out.,Food and retail,positive,entertainment_quality
+FB-01025,2025-11-02,Sports Arena,Contact center,3,Average experience. The team helpfulness was okay but nothing special.,Food and retail,neutral,staff_service
+FB-01026,2025-11-02,Sports Arena,Contact center,1,Unhappy with team helpfulness. Management needs to address this.,Food and retail,negative,staff_service
+FB-01027,2025-11-02,Entertainment District,Mobile application,5,Pleasantly surprised by equipment condition. Will recommend to friends.,Ticket search,positive,facility_maintenance
+FB-01028,2025-11-02,Entertainment District,Post-visit survey,1,The attractions let the whole visit down. Frustrating experience.,Upgrade and upsell,negative,ride_experience
+FB-01029,2025-11-02,Entertainment District,Website,3,"Not bad, not great. cost met basic expectations.",Arrival,neutral,value_for_money
+FB-01030,2025-11-02,Motorsport Venue,Contact center,5,Love the maintenance standards. Made the whole visit worthwhile.,Discovery,positive,facility_maintenance
+FB-01031,2025-11-02,Motorsport Venue,Website,3,"Not bad, not great. customer service met basic expectations.",Food and retail,neutral,staff_service
+FB-01032,2025-11-02,Motorsport Venue,Social feedback,2,Shocking queue times. Never experienced anything like it.,Exit,negative,queue_management
+FB-01033,2025-11-03,Adventure Park,Mobile application,4,Love the ride experience. Made the whole visit worthwhile.,Discovery,positive,ride_experience
+FB-01034,2025-11-03,Adventure Park,Contact center,4,Fantastic day out. Everything was clean and tidiness was brilliant.,Checkout,positive,cleanliness
+FB-01035,2025-11-03,Adventure Park,Mobile application,5,Pleasantly surprised by online booking. Will recommend to friends.,Food and retail,positive,digital_experience
+FB-01036,2025-11-03,Adventure Park,Mobile application,4,Impressive accessibility. Much better than I expected.,Exit,positive,accessibility
+FB-01037,2025-11-03,Aquatic Park,Mobile application,3,It was fine. entertainment offerings could be improved but acceptable.,In-asset experience,neutral,ride_experience
+FB-01038,2025-11-03,Aquatic Park,Frontline report,5,Would definitely come back. The main activities exceeded expectations.,Food and retail,positive,ride_experience
+FB-01039,2025-11-03,Aquatic Park,Mobile application,2,Entry scanners are unreliable. Watched multiple families have issues before us.,Entry,negative,ticket_scanning
+FB-01040,2025-11-03,Aquatic Park,Mobile application,1,QR code wouldn't scan. Tried four different staff members before it worked.,Entry,negative,ticket_scanning
+FB-01041,2025-11-03,Aquatic Park,Contact center,4,Would definitely come back. The live entertainment exceeded expectations.,Food and retail,positive,entertainment_quality
+FB-01042,2025-11-03,Sports Arena,Social feedback,3,Average experience. The equipment condition was okay but nothing special.,Checkout,neutral,facility_maintenance
+FB-01043,2025-11-03,Sports Arena,Frontline report,5,Would definitely come back. The performances exceeded expectations.,Food and retail,positive,entertainment_quality
+FB-01044,2025-11-03,Entertainment District,Contact center,5,Smooth experience from start to finish. live entertainment stood out.,Checkout,positive,entertainment_quality
+FB-01045,2025-11-03,Entertainment District,Social feedback,5,Pleasantly surprised by ride experience. Will recommend to friends.,Arrival,positive,ride_experience
+FB-01046,2025-11-03,Entertainment District,Social feedback,4,Five stars for dining options. Keep up the good work.,Food and retail,positive,food_quality
+FB-01047,2025-11-03,Motorsport Venue,Contact center,1,Shocking digital ticket process. Never experienced anything like it.,Food and retail,negative,ticket_scanning
+FB-01048,2025-11-04,Adventure Park,Post-visit survey,3,"Not bad, not great. ride experience met basic expectations.",Upgrade and upsell,neutral,ride_experience
+FB-01049,2025-11-04,Adventure Park,Website,4,Five stars for queue organization. Keep up the good work.,Ticket search,positive,queue_management
+FB-01050,2025-11-04,Adventure Park,Mobile application,3,It was fine. live entertainment could be improved but acceptable.,Arrival,neutral,entertainment_quality
+FB-01051,2025-11-04,Adventure Park,Contact center,4,Pleasantly surprised by shows. Will recommend to friends.,Food and retail,positive,entertainment_quality
+FB-01052,2025-11-04,Aquatic Park,Website,4,The family had an amazing time. customer service was the highlight.,Food and retail,positive,staff_service
+FB-01053,2025-11-04,Aquatic Park,Mobile application,3,Would not recommend based on value for money. Below standard.,In-asset experience,negative,value_for_money
+FB-01054,2025-11-04,Aquatic Park,Contact center,2,Asked for help with the scanner and was told to wait. No urgency from anyone.,Entry,negative,staff_service
+FB-01055,2025-11-04,Aquatic Park,Post-visit survey,2,The sheer length of the queue put us off before we even got inside.,Arrival,negative,queue_management
+FB-01056,2025-11-04,Aquatic Park,Post-visit survey,4,Great experience overall. Staff were helpful and main activities was well managed.,In-asset experience,positive,ride_experience
+FB-01057,2025-11-04,Sports Arena,Mobile application,1,Disappointed with website experience. Expected much better.,Post-visit support,negative,digital_experience
+FB-01058,2025-11-04,Sports Arena,Post-visit survey,1,Shocking main activities. Never experienced anything like it.,In-asset experience,negative,ride_experience
+FB-01059,2025-11-04,Entertainment District,Social feedback,1,team helpfulness was poor. Waited too long and felt ignored.,Post-visit support,negative,staff_service
+FB-01060,2025-11-04,Entertainment District,Post-visit survey,5,Really enjoyed our visit today. The food and drink was excellent.,Ticket search,positive,food_quality
+FB-01061,2025-11-04,Entertainment District,Website,4,Great experience overall. Staff were helpful and ride experience was well managed.,Arrival,positive,ride_experience
+FB-01062,2025-11-04,Motorsport Venue,Contact center,1,Unhappy with safety measures. Management needs to address this.,Upgrade and upsell,negative,safety
+FB-01063,2025-11-04,Motorsport Venue,Contact center,5,Impressive inclusive facilities. Much better than I expected.,Discovery,positive,accessibility
+FB-01064,2025-11-04,Motorsport Venue,Website,5,Pleasantly surprised by accessibility features. Will recommend to friends.,Entry,positive,accessibility
+FB-01065,2025-11-05,Adventure Park,Frontline report,2,equipment condition ruined our day. Very poor planning.,Ticket search,negative,facility_maintenance
+FB-01066,2025-11-05,Adventure Park,Contact center,4,Pleasantly surprised by pricing. Will recommend to friends.,Ticket search,positive,value_for_money
+FB-01067,2025-11-05,Adventure Park,Contact center,5,Love the website experience. Made the whole visit worthwhile.,Arrival,positive,digital_experience
+FB-01068,2025-11-05,Aquatic Park,Contact center,4,Love the staff attitude. Made the whole visit worthwhile.,In-asset experience,positive,staff_service
+FB-01069,2025-11-05,Aquatic Park,Frontline report,1,Entry scanners are unreliable. Watched multiple families have issues before us.,Entry,negative,ticket_scanning
+FB-01070,2025-11-05,Aquatic Park,Frontline report,2,pricing ruined our day. Very poor planning.,Discovery,negative,value_for_money
+FB-01071,2025-11-05,Aquatic Park,Social feedback,4,Smooth experience from start to finish. team helpfulness stood out.,In-asset experience,positive,staff_service
+FB-01072,2025-11-05,Aquatic Park,Website,2,Website kept crashing during payment. Took three attempts to book.,Ticket search,negative,digital_experience
+FB-01073,2025-11-05,Aquatic Park,Social feedback,2,Checkout process froze twice. Nearly gave up and went elsewhere.,Checkout,negative,digital_experience
+FB-01074,2025-11-05,Sports Arena,Mobile application,5,Love the accessibility. Made the whole visit worthwhile.,Exit,positive,accessibility
+FB-01075,2025-11-05,Sports Arena,Contact center,3,Reasonable overall. digital experience needs a bit of attention.,Arrival,neutral,digital_experience
+FB-01076,2025-11-05,Sports Arena,Contact center,5,Fantastic day out. Everything was clean and cleanliness was brilliant.,Discovery,positive,cleanliness
+FB-01077,2025-11-05,Entertainment District,Mobile application,4,Smooth experience from start to finish. infrastructure stood out.,Discovery,positive,facility_maintenance
+FB-01078,2025-11-05,Entertainment District,Mobile application,5,Pleasantly surprised by flow management. Will recommend to friends.,Discovery,positive,queue_management
+FB-01079,2025-11-05,Entertainment District,Post-visit survey,1,Shocking entertainment quality. Never experienced anything like it.,Upgrade and upsell,negative,entertainment_quality
+FB-01080,2025-11-05,Entertainment District,Contact center,3,"Not bad, not great. website experience met basic expectations.",Exit,neutral,digital_experience
+FB-01081,2025-11-05,Motorsport Venue,Mobile application,3,"Not bad, not great. equipment condition met basic expectations.",Discovery,neutral,facility_maintenance
+FB-01082,2025-11-06,Adventure Park,Mobile application,3,Average experience. The tidiness was okay but nothing special.,Exit,neutral,cleanliness
+FB-01083,2025-11-06,Adventure Park,Post-visit survey,3,It was fine. value for money could be improved but acceptable.,Entry,neutral,value_for_money
+FB-01084,2025-11-06,Aquatic Park,Website,2,Asked for help with the scanner and was told to wait. No urgency from anyone.,In-asset experience,negative,staff_service
+FB-01085,2025-11-06,Aquatic Park,Frontline report,4,Really enjoyed our visit today. The staff service was excellent.,In-asset experience,positive,staff_service
+FB-01086,2025-11-06,Aquatic Park,Post-visit survey,5,Five stars for performances. Keep up the good work.,Food and retail,positive,entertainment_quality
+FB-01087,2025-11-06,Aquatic Park,Mobile application,3,Decent visit. digital experience was standard for this type of venue.,Upgrade and upsell,neutral,digital_experience
+FB-01088,2025-11-06,Aquatic Park,Contact center,4,Five stars for ride experience. Keep up the good work.,In-asset experience,positive,ride_experience
+FB-01089,2025-11-06,Sports Arena,Social feedback,4,Five stars for what you get for the price. Keep up the good work.,Arrival,positive,value_for_money
+FB-01090,2025-11-06,Sports Arena,Social feedback,4,Fantastic day out. Everything was clean and disabled access was brilliant.,In-asset experience,positive,accessibility
+FB-01091,2025-11-06,Sports Arena,Post-visit survey,4,Five stars for ride experience. Keep up the good work.,Checkout,positive,ride_experience
+FB-01092,2025-11-06,Entertainment District,Mobile application,3,Average experience. The online booking was okay but nothing special.,Checkout,neutral,digital_experience
+FB-01093,2025-11-06,Entertainment District,Social feedback,4,Great experience overall. Staff were helpful and dining options was well managed.,Food and retail,positive,food_quality
+FB-01094,2025-11-06,Entertainment District,Frontline report,5,Fantastic day out. Everything was clean and cleanliness was brilliant.,In-asset experience,positive,cleanliness
+FB-01095,2025-11-06,Motorsport Venue,Post-visit survey,3,"Not bad, not great. maintenance standards met basic expectations.",In-asset experience,neutral,facility_maintenance
+FB-01096,2025-11-06,Motorsport Venue,Frontline report,3,"Not bad, not great. entry technology met basic expectations.",Entry,neutral,ticket_scanning
+FB-01097,2025-11-07,Adventure Park,Contact center,4,Smooth experience from start to finish. main activities stood out.,Food and retail,positive,ride_experience
+FB-01098,2025-11-07,Adventure Park,Contact center,2,Unhappy with inclusive facilities. Management needs to address this.,Entry,negative,accessibility
+FB-01099,2025-11-07,Aquatic Park,Contact center,5,Pleasantly surprised by live entertainment. Will recommend to friends.,Food and retail,positive,entertainment_quality
+FB-01100,2025-11-07,Aquatic Park,Mobile application,5,The family had an amazing time. entertainment offerings was the highlight.,Food and retail,positive,ride_experience
+FB-01101,2025-11-07,Aquatic Park,Social feedback,3,Decent visit. security presence was standard for this type of venue.,Arrival,neutral,safety
+FB-01102,2025-11-07,Sports Arena,Mobile application,1,Shocking website experience. Never experienced anything like it.,Post-visit support,negative,digital_experience
+FB-01103,2025-11-07,Entertainment District,Website,4,Impressive facility cleanliness. Much better than I expected.,Discovery,positive,cleanliness
+FB-01104,2025-11-07,Entertainment District,Frontline report,1,Unhappy with what you get for the price. Management needs to address this.,Arrival,negative,value_for_money
+FB-01105,2025-11-07,Motorsport Venue,Frontline report,1,Disappointed with ride experience. Expected much better.,In-asset experience,negative,ride_experience
+FB-01106,2025-11-07,Motorsport Venue,Mobile application,1,Shocking food and drink. Never experienced anything like it.,Food and retail,negative,food_quality
+FB-01107,2025-11-07,Motorsport Venue,Frontline report,5,Pleasantly surprised by pricing. Will recommend to friends.,Upgrade and upsell,positive,value_for_money
+FB-01108,2025-11-08,Adventure Park,Mobile application,3,It was fine. safety measures could be improved but acceptable.,Arrival,neutral,safety
+FB-01109,2025-11-08,Adventure Park,Website,1,Would not recommend based on accessibility. Below standard.,Discovery,negative,accessibility
+FB-01110,2025-11-08,Aquatic Park,Contact center,2,Entry team seemed understaffed and overwhelmed. No manager visible.,In-asset experience,negative,staff_service
+FB-01111,2025-11-08,Aquatic Park,Frontline report,2,Unhappy with value for money. Management needs to address this.,In-asset experience,negative,value_for_money
+FB-01112,2025-11-08,Aquatic Park,Mobile application,5,Smooth experience from start to finish. staff attitude stood out.,Food and retail,positive,staff_service
+FB-01113,2025-11-08,Aquatic Park,Post-visit survey,5,Fantastic day out. Everything was clean and staff attitude was brilliant.,Food and retail,positive,staff_service
+FB-01114,2025-11-08,Aquatic Park,Mobile application,3,Average experience. The app functionality was okay but nothing special.,Discovery,neutral,digital_experience
+FB-01115,2025-11-08,Sports Arena,Contact center,5,Five stars for cleanliness. Keep up the good work.,Entry,positive,cleanliness
+FB-01116,2025-11-08,Sports Arena,Contact center,4,Would definitely come back. The entry technology exceeded expectations.,Checkout,positive,ticket_scanning
+FB-01117,2025-11-08,Entertainment District,Contact center,4,Great experience overall. Staff were helpful and facility cleanliness was well managed.,Exit,positive,cleanliness
+FB-01118,2025-11-08,Entertainment District,Post-visit survey,5,Fantastic day out. Everything was clean and inclusive facilities was brilliant.,Upgrade and upsell,positive,accessibility
+FB-01119,2025-11-08,Entertainment District,Contact center,2,facility condition was poor. Waited too long and felt ignored.,Upgrade and upsell,negative,facility_maintenance
+FB-01120,2025-11-08,Motorsport Venue,Post-visit survey,5,Love the entertainment offerings. Made the whole visit worthwhile.,Post-visit support,positive,ride_experience
+FB-01121,2025-11-08,Motorsport Venue,Post-visit survey,3,Average experience. The performances was okay but nothing special.,Food and retail,neutral,entertainment_quality
+FB-01122,2025-11-08,Motorsport Venue,Post-visit survey,1,Terrible ride experience. Staff seemed overwhelmed and unhelpful.,Arrival,negative,ride_experience
+FB-01123,2025-11-09,Adventure Park,Social feedback,5,The family had an amazing time. shows was the highlight.,In-asset experience,positive,entertainment_quality
+FB-01124,2025-11-09,Adventure Park,Website,3,It was fine. cleanliness could be improved but acceptable.,Food and retail,neutral,cleanliness
+FB-01125,2025-11-09,Aquatic Park,Frontline report,2,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-01126,2025-11-09,Aquatic Park,Frontline report,5,Impressive entertainment quality. Much better than I expected.,In-asset experience,positive,entertainment_quality
+FB-01127,2025-11-09,Aquatic Park,Social feedback,1,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-01128,2025-11-09,Aquatic Park,Website,2,maintenance standards was poor. Waited too long and felt ignored.,Entry,negative,facility_maintenance
+FB-01129,2025-11-09,Aquatic Park,Post-visit survey,5,Pleasantly surprised by staff attitude. Will recommend to friends.,In-asset experience,positive,staff_service
+FB-01130,2025-11-09,Aquatic Park,Contact center,4,Pleasantly surprised by ride experience. Will recommend to friends.,In-asset experience,positive,ride_experience
+FB-01131,2025-11-09,Sports Arena,Social feedback,3,Average experience. The website experience was okay but nothing special.,Checkout,neutral,digital_experience
+FB-01132,2025-11-09,Sports Arena,Mobile application,5,Great experience overall. Staff were helpful and ticket scanning was well managed.,Checkout,positive,ticket_scanning
+FB-01133,2025-11-09,Sports Arena,Frontline report,4,Fantastic day out. Everything was clean and infrastructure was brilliant.,Post-visit support,positive,facility_maintenance
+FB-01134,2025-11-09,Entertainment District,Frontline report,3,Decent visit. live entertainment was standard for this type of venue.,In-asset experience,neutral,entertainment_quality
+FB-01135,2025-11-09,Entertainment District,Contact center,3,It was fine. online booking could be improved but acceptable.,Arrival,neutral,digital_experience
+FB-01136,2025-11-09,Entertainment District,Contact center,3,Average experience. The customer service was okay but nothing special.,Upgrade and upsell,neutral,staff_service
+FB-01137,2025-11-09,Motorsport Venue,Contact center,3,Reasonable overall. food and drink needs a bit of attention.,Checkout,neutral,food_quality
+FB-01138,2025-11-09,Motorsport Venue,Social feedback,4,Would definitely come back. The facility condition exceeded expectations.,Exit,positive,facility_maintenance
+FB-01139,2025-11-10,Adventure Park,Website,5,Five stars for shows. Keep up the good work.,Post-visit support,positive,entertainment_quality
+FB-01140,2025-11-10,Adventure Park,Contact center,3,Reasonable overall. what you get for the price needs a bit of attention.,Food and retail,neutral,value_for_money
+FB-01141,2025-11-10,Adventure Park,Social feedback,5,Impressive food quality. Much better than I expected.,Post-visit support,positive,food_quality
+FB-01142,2025-11-10,Aquatic Park,Post-visit survey,2,Checkout process froze twice. Nearly gave up and went elsewhere.,Checkout,negative,digital_experience
+FB-01143,2025-11-10,Aquatic Park,Frontline report,1,Ticket scanning was painfully slow. The machines need replacing urgently.,Entry,negative,ticket_scanning
+FB-01144,2025-11-10,Aquatic Park,Frontline report,1,"Queue management is non-existent here. No staff directing, no communication on wait times.",Arrival,very_negative,queue_management
+FB-01145,2025-11-10,Aquatic Park,Frontline report,4,Impressive performances. Much better than I expected.,In-asset experience,positive,entertainment_quality
+FB-01146,2025-11-10,Aquatic Park,Website,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,negative,queue_management
+FB-01147,2025-11-10,Sports Arena,Frontline report,3,"Not bad, not great. digital experience met basic expectations.",Entry,neutral,digital_experience
+FB-01148,2025-11-10,Sports Arena,Social feedback,5,Pleasantly surprised by team helpfulness. Will recommend to friends.,Checkout,positive,staff_service
+FB-01149,2025-11-10,Sports Arena,Website,5,Smooth experience from start to finish. facility condition stood out.,Checkout,positive,facility_maintenance
+FB-01150,2025-11-10,Entertainment District,Mobile application,4,Smooth experience from start to finish. gate scanning stood out.,Ticket search,positive,ticket_scanning
+FB-01151,2025-11-10,Entertainment District,Frontline report,5,Smooth experience from start to finish. gate scanning stood out.,Post-visit support,positive,ticket_scanning
+FB-01152,2025-11-10,Entertainment District,Frontline report,3,Decent visit. live entertainment was standard for this type of venue.,Ticket search,neutral,entertainment_quality
+FB-01153,2025-11-10,Motorsport Venue,Social feedback,3,Decent visit. gate scanning was standard for this type of venue.,Ticket search,neutral,ticket_scanning
+FB-01154,2025-11-11,Adventure Park,Website,5,Would definitely come back. The facility cleanliness exceeded expectations.,Food and retail,positive,cleanliness
+FB-01155,2025-11-11,Adventure Park,Website,1,Would not recommend based on main activities. Below standard.,Arrival,negative,ride_experience
+FB-01156,2025-11-11,Adventure Park,Post-visit survey,3,"Not bad, not great. food quality met basic expectations.",Ticket search,neutral,food_quality
+FB-01157,2025-11-11,Adventure Park,Frontline report,4,Really enjoyed our visit today. The queue times was excellent.,In-asset experience,positive,queue_management
+FB-01158,2025-11-11,Aquatic Park,Mobile application,4,Fantastic day out. Everything was clean and ride experience was brilliant.,In-asset experience,positive,ride_experience
+FB-01159,2025-11-11,Aquatic Park,Mobile application,2,Checkout process froze twice. Nearly gave up and went elsewhere.,Checkout,negative,digital_experience
+FB-01160,2025-11-11,Aquatic Park,Website,5,Pleasantly surprised by main activities. Will recommend to friends.,In-asset experience,positive,ride_experience
+FB-01161,2025-11-11,Sports Arena,Website,4,Great experience overall. Staff were helpful and cleanliness was well managed.,Checkout,positive,cleanliness
+FB-01162,2025-11-11,Sports Arena,Frontline report,3,It was fine. dining options could be improved but acceptable.,Exit,neutral,food_quality
+FB-01163,2025-11-11,Sports Arena,Mobile application,5,Five stars for infrastructure. Keep up the good work.,Arrival,positive,facility_maintenance
+FB-01164,2025-11-11,Entertainment District,Website,5,Impressive dining options. Much better than I expected.,Food and retail,positive,food_quality
+FB-01165,2025-11-11,Entertainment District,Mobile application,5,Pleasantly surprised by flow management. Will recommend to friends.,Arrival,positive,queue_management
+FB-01166,2025-11-11,Motorsport Venue,Mobile application,4,Would definitely come back. The safety protocols exceeded expectations.,Discovery,positive,safety
+FB-01167,2025-11-11,Motorsport Venue,Contact center,3,Average experience. The safety measures was okay but nothing special.,Food and retail,neutral,safety
+FB-01168,2025-11-12,Adventure Park,Frontline report,3,It was fine. tidiness could be improved but acceptable.,Exit,neutral,cleanliness
+FB-01169,2025-11-12,Adventure Park,Contact center,3,Average experience. The entry technology was okay but nothing special.,Upgrade and upsell,neutral,ticket_scanning
+FB-01170,2025-11-12,Adventure Park,Post-visit survey,2,The attractions let the whole visit down. Frustrating experience.,In-asset experience,negative,ride_experience
+FB-01171,2025-11-12,Aquatic Park,Contact center,4,Would definitely come back. The attractions exceeded expectations.,Food and retail,positive,ride_experience
+FB-01172,2025-11-12,Aquatic Park,Website,1,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,very_negative,queue_management
+FB-01173,2025-11-12,Aquatic Park,Mobile application,1,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,very_negative,queue_management
+FB-01174,2025-11-12,Sports Arena,Website,5,Great experience overall. Staff were helpful and queue times was well managed.,Food and retail,positive,queue_management
+FB-01175,2025-11-12,Entertainment District,Frontline report,5,Smooth experience from start to finish. value for money stood out.,Upgrade and upsell,positive,value_for_money
+FB-01176,2025-11-12,Entertainment District,Website,4,Really enjoyed our visit today. The what you get for the price was excellent.,Ticket search,positive,value_for_money
+FB-01177,2025-11-12,Entertainment District,Post-visit survey,5,Love the dining options. Made the whole visit worthwhile.,Exit,positive,food_quality
+FB-01178,2025-11-12,Motorsport Venue,Contact center,3,Reasonable overall. safety standards needs a bit of attention.,In-asset experience,neutral,safety
+FB-01179,2025-11-12,Motorsport Venue,Social feedback,5,Fantastic day out. Everything was clean and digital ticket process was brilliant.,Ticket search,positive,ticket_scanning
+FB-01180,2025-11-12,Motorsport Venue,Post-visit survey,4,Love the online booking. Made the whole visit worthwhile.,Arrival,positive,digital_experience
+FB-01181,2025-11-13,Adventure Park,Contact center,5,Really enjoyed our visit today. The attractions was excellent.,Upgrade and upsell,positive,ride_experience
+FB-01182,2025-11-13,Adventure Park,Contact center,3,Decent visit. what you get for the price was standard for this type of venue.,Discovery,neutral,value_for_money
+FB-01183,2025-11-13,Adventure Park,Contact center,3,Decent visit. staff attitude was standard for this type of venue.,Exit,neutral,staff_service
+FB-01184,2025-11-13,Adventure Park,Website,3,Decent visit. accessibility was standard for this type of venue.,Exit,neutral,accessibility
+FB-01185,2025-11-13,Aquatic Park,Frontline report,4,Smooth experience from start to finish. live entertainment stood out.,In-asset experience,positive,entertainment_quality
+FB-01186,2025-11-13,Aquatic Park,Contact center,1,"Queue management is non-existent here. No staff directing, no communication on wait times.",Entry,very_negative,queue_management
+FB-01187,2025-11-13,Aquatic Park,Post-visit survey,1,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Arrival,very_negative,queue_management
+FB-01188,2025-11-13,Aquatic Park,Post-visit survey,3,Payment page timed out after I entered all my details. Had to start over.,Ticket search,negative,digital_experience
+FB-01189,2025-11-13,Aquatic Park,Website,5,Impressive staff service. Much better than I expected.,Food and retail,positive,staff_service
+FB-01190,2025-11-13,Aquatic Park,Post-visit survey,2,Shocking maintenance standards. Never experienced anything like it.,Food and retail,negative,facility_maintenance
+FB-01191,2025-11-13,Sports Arena,Post-visit survey,4,Five stars for entry technology. Keep up the good work.,Upgrade and upsell,positive,ticket_scanning
+FB-01192,2025-11-13,Sports Arena,Post-visit survey,3,"Not bad, not great. staff service met basic expectations.",Entry,neutral,staff_service
+FB-01193,2025-11-13,Sports Arena,Social feedback,4,Would definitely come back. The safety measures exceeded expectations.,Ticket search,positive,safety
+FB-01194,2025-11-13,Entertainment District,Post-visit survey,5,Five stars for live entertainment. Keep up the good work.,Exit,positive,entertainment_quality
+FB-01195,2025-11-13,Entertainment District,Mobile application,5,Impressive main activities. Much better than I expected.,Upgrade and upsell,positive,ride_experience
+FB-01196,2025-11-13,Entertainment District,Website,5,Great experience overall. Staff were helpful and app functionality was well managed.,Food and retail,positive,digital_experience
+FB-01197,2025-11-13,Motorsport Venue,Website,5,Pleasantly surprised by cleanliness. Will recommend to friends.,Upgrade and upsell,positive,cleanliness
+FB-01198,2025-11-14,Adventure Park,Website,5,Smooth experience from start to finish. accessibility stood out.,Discovery,positive,accessibility
+FB-01199,2025-11-14,Adventure Park,Mobile application,2,Terrible maintenance standards. Staff seemed overwhelmed and unhelpful.,Exit,negative,facility_maintenance
+FB-01200,2025-11-14,Aquatic Park,Frontline report,5,Fantastic day out. Everything was clean and shows was brilliant.,Food and retail,positive,entertainment_quality
+FB-01201,2025-11-14,Aquatic Park,Social feedback,4,Five stars for main activities. Keep up the good work.,Food and retail,positive,ride_experience
+FB-01202,2025-11-14,Aquatic Park,Website,3,Error messages during checkout with no explanation. Very frustrating.,Ticket search,negative,digital_experience
+FB-01203,2025-11-14,Aquatic Park,Social feedback,5,Pleasantly surprised by main activities. Will recommend to friends.,Food and retail,positive,ride_experience
+FB-01204,2025-11-14,Sports Arena,Contact center,5,Really enjoyed our visit today. The online booking was excellent.,In-asset experience,positive,digital_experience
+FB-01205,2025-11-14,Entertainment District,Frontline report,4,Would definitely come back. The flow management exceeded expectations.,In-asset experience,positive,queue_management
+FB-01206,2025-11-14,Entertainment District,Contact center,5,Fantastic day out. Everything was clean and safety measures was brilliant.,Discovery,positive,safety
+FB-01207,2025-11-14,Entertainment District,Post-visit survey,5,Really enjoyed our visit today. The website experience was excellent.,Arrival,positive,digital_experience
+FB-01208,2025-11-14,Motorsport Venue,Contact center,3,Average experience. The accessibility features was okay but nothing special.,Upgrade and upsell,neutral,accessibility
+FB-01209,2025-11-14,Motorsport Venue,Social feedback,4,Smooth experience from start to finish. ticket scanning stood out.,Checkout,positive,ticket_scanning
+FB-01210,2025-11-15,Adventure Park,Website,5,Pleasantly surprised by cleanliness. Will recommend to friends.,Exit,positive,cleanliness
+FB-01211,2025-11-15,Adventure Park,Social feedback,4,Fantastic day out. Everything was clean and entertainment offerings was brilliant.,Checkout,positive,ride_experience
+FB-01212,2025-11-15,Adventure Park,Social feedback,3,"Not bad, not great. entertainment quality met basic expectations.",Discovery,neutral,entertainment_quality
+FB-01213,2025-11-15,Aquatic Park,Website,1,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-01214,2025-11-15,Aquatic Park,Frontline report,3,Average experience. The entry technology was okay but nothing special.,Exit,neutral,ticket_scanning
+FB-01215,2025-11-15,Aquatic Park,Post-visit survey,2,Took nearly half an hour from joining the queue to entering. Kids were crying.,Arrival,negative,queue_management
+FB-01216,2025-11-15,Aquatic Park,Post-visit survey,1,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01217,2025-11-15,Sports Arena,Mobile application,3,Average experience. The facility condition was okay but nothing special.,Ticket search,neutral,facility_maintenance
+FB-01218,2025-11-15,Sports Arena,Website,5,Five stars for flow management. Keep up the good work.,Checkout,positive,queue_management
+FB-01219,2025-11-15,Sports Arena,Contact center,4,Smooth experience from start to finish. inclusive facilities stood out.,Discovery,positive,accessibility
+FB-01220,2025-11-15,Entertainment District,Mobile application,4,Would definitely come back. The main activities exceeded expectations.,Ticket search,positive,ride_experience
+FB-01221,2025-11-15,Entertainment District,Frontline report,4,Great experience overall. Staff were helpful and entertainment quality was well managed.,Ticket search,positive,entertainment_quality
+FB-01222,2025-11-15,Entertainment District,Website,3,It was fine. shows could be improved but acceptable.,Food and retail,neutral,entertainment_quality
+FB-01223,2025-11-15,Entertainment District,Social feedback,5,Five stars for cost. Keep up the good work.,Discovery,positive,value_for_money
+FB-01224,2025-11-15,Motorsport Venue,Contact center,4,The family had an amazing time. tidiness was the highlight.,In-asset experience,positive,cleanliness
+FB-01225,2025-11-15,Motorsport Venue,Contact center,4,Impressive equipment condition. Much better than I expected.,Checkout,positive,facility_maintenance
+FB-01226,2025-11-16,Adventure Park,Mobile application,2,safety standards ruined our day. Very poor planning.,Entry,negative,safety
+FB-01227,2025-11-16,Adventure Park,Contact center,4,The family had an amazing time. pricing was the highlight.,Food and retail,positive,value_for_money
+FB-01228,2025-11-16,Adventure Park,Website,3,It was fine. safety protocols could be improved but acceptable.,Post-visit support,neutral,safety
+FB-01229,2025-11-16,Adventure Park,Contact center,3,Average experience. The pricing was okay but nothing special.,Exit,neutral,value_for_money
+FB-01230,2025-11-16,Aquatic Park,Frontline report,4,Pleasantly surprised by customer service. Will recommend to friends.,In-asset experience,positive,staff_service
+FB-01231,2025-11-16,Aquatic Park,Social feedback,2,The value for money let the whole visit down. Frustrating experience.,Food and retail,negative,value_for_money
+FB-01232,2025-11-16,Aquatic Park,Mobile application,5,Love the entertainment offerings. Made the whole visit worthwhile.,Food and retail,positive,ride_experience
+FB-01233,2025-11-16,Sports Arena,Post-visit survey,3,Average experience. The pricing was okay but nothing special.,Entry,neutral,value_for_money
+FB-01234,2025-11-16,Sports Arena,Mobile application,4,Pleasantly surprised by food quality. Will recommend to friends.,Arrival,positive,food_quality
+FB-01235,2025-11-16,Sports Arena,Contact center,4,The family had an amazing time. customer service was the highlight.,Food and retail,positive,staff_service
+FB-01236,2025-11-16,Entertainment District,Post-visit survey,3,It was fine. cost could be improved but acceptable.,Checkout,neutral,value_for_money
+FB-01237,2025-11-16,Entertainment District,Mobile application,3,Average experience. The safety standards was okay but nothing special.,Food and retail,neutral,safety
+FB-01238,2025-11-16,Entertainment District,Mobile application,4,Smooth experience from start to finish. facility cleanliness stood out.,Upgrade and upsell,positive,cleanliness
+FB-01239,2025-11-16,Motorsport Venue,Website,5,Really enjoyed our visit today. The infrastructure was excellent.,Exit,positive,facility_maintenance
+FB-01240,2025-11-16,Motorsport Venue,Post-visit survey,4,Pleasantly surprised by queue times. Will recommend to friends.,Discovery,positive,queue_management
+FB-01241,2025-11-17,Adventure Park,Contact center,3,"Not bad, not great. accessibility features met basic expectations.",In-asset experience,neutral,accessibility
+FB-01242,2025-11-17,Adventure Park,Mobile application,2,food and drink ruined our day. Very poor planning.,In-asset experience,negative,food_quality
+FB-01243,2025-11-17,Adventure Park,Frontline report,1,Would not recommend based on queue times. Below standard.,Discovery,negative,queue_management
+FB-01244,2025-11-17,Adventure Park,Post-visit survey,5,Fantastic day out. Everything was clean and accessibility features was brilliant.,Ticket search,positive,accessibility
+FB-01245,2025-11-17,Aquatic Park,Website,4,Love the attractions. Made the whole visit worthwhile.,Food and retail,positive,ride_experience
+FB-01246,2025-11-17,Aquatic Park,Social feedback,3,It was fine. safety measures could be improved but acceptable.,Exit,neutral,safety
+FB-01247,2025-11-17,Aquatic Park,Post-visit survey,2,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Entry,negative,queue_management
+FB-01248,2025-11-17,Sports Arena,Post-visit survey,5,The family had an amazing time. safety measures was the highlight.,Food and retail,positive,safety
+FB-01249,2025-11-17,Sports Arena,Website,3,It was fine. queue times could be improved but acceptable.,Exit,neutral,queue_management
+FB-01250,2025-11-17,Sports Arena,Mobile application,2,Would not recommend based on staff service. Below standard.,Food and retail,negative,staff_service
+FB-01251,2025-11-17,Entertainment District,Contact center,2,Unhappy with facility cleanliness. Management needs to address this.,Checkout,negative,cleanliness
+FB-01252,2025-11-17,Entertainment District,Social feedback,5,Would definitely come back. The security presence exceeded expectations.,Checkout,positive,safety
+FB-01253,2025-11-17,Entertainment District,Contact center,2,queue times was poor. Waited too long and felt ignored.,Food and retail,negative,queue_management
+FB-01254,2025-11-17,Motorsport Venue,Frontline report,5,Love the entry technology. Made the whole visit worthwhile.,Exit,positive,ticket_scanning
+FB-01255,2025-11-17,Motorsport Venue,Post-visit survey,1,facility cleanliness was poor. Waited too long and felt ignored.,In-asset experience,negative,cleanliness
+FB-01256,2025-11-18,Adventure Park,Post-visit survey,4,Smooth experience from start to finish. entry technology stood out.,Upgrade and upsell,positive,ticket_scanning
+FB-01257,2025-11-18,Adventure Park,Frontline report,4,Really enjoyed our visit today. The waiting experience was excellent.,Entry,positive,queue_management
+FB-01258,2025-11-18,Aquatic Park,Website,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,negative,queue_management
+FB-01259,2025-11-18,Aquatic Park,Post-visit survey,5,Fantastic day out. Everything was clean and customer service was brilliant.,In-asset experience,positive,staff_service
+FB-01260,2025-11-18,Aquatic Park,Frontline report,5,Love the entertainment quality. Made the whole visit worthwhile.,In-asset experience,positive,entertainment_quality
+FB-01261,2025-11-18,Aquatic Park,Social feedback,5,Great experience overall. Staff were helpful and team helpfulness was well managed.,In-asset experience,positive,staff_service
+FB-01262,2025-11-18,Sports Arena,Mobile application,3,"Not bad, not great. tidiness met basic expectations.",Arrival,neutral,cleanliness
+FB-01263,2025-11-18,Entertainment District,Contact center,5,The family had an amazing time. team helpfulness was the highlight.,Discovery,positive,staff_service
+FB-01264,2025-11-18,Entertainment District,Frontline report,3,Average experience. The staff attitude was okay but nothing special.,Upgrade and upsell,neutral,staff_service
+FB-01265,2025-11-18,Entertainment District,Website,3,Reasonable overall. accessibility needs a bit of attention.,Upgrade and upsell,neutral,accessibility
+FB-01266,2025-11-18,Entertainment District,Website,5,Five stars for value for money. Keep up the good work.,Exit,positive,value_for_money
+FB-01267,2025-11-18,Motorsport Venue,Social feedback,4,Five stars for main activities. Keep up the good work.,Checkout,positive,ride_experience
+FB-01268,2025-11-19,Adventure Park,Frontline report,5,Fantastic day out. Everything was clean and online booking was brilliant.,Discovery,positive,digital_experience
+FB-01269,2025-11-19,Adventure Park,Post-visit survey,4,Five stars for staff attitude. Keep up the good work.,Exit,positive,staff_service
+FB-01270,2025-11-19,Aquatic Park,Post-visit survey,3,It was fine. cost could be improved but acceptable.,Checkout,neutral,value_for_money
+FB-01271,2025-11-19,Aquatic Park,Mobile application,3,Decent visit. team helpfulness was standard for this type of venue.,Entry,neutral,staff_service
+FB-01272,2025-11-19,Aquatic Park,Frontline report,4,Impressive staff service. Much better than I expected.,In-asset experience,positive,staff_service
+FB-01273,2025-11-19,Aquatic Park,Mobile application,2,dining options ruined our day. Very poor planning.,Discovery,negative,food_quality
+FB-01274,2025-11-19,Sports Arena,Website,4,Great experience overall. Staff were helpful and entertainment quality was well managed.,Ticket search,positive,entertainment_quality
+FB-01275,2025-11-19,Sports Arena,Frontline report,3,Decent visit. inclusive facilities was standard for this type of venue.,Exit,neutral,accessibility
+FB-01276,2025-11-19,Sports Arena,Mobile application,2,Shocking facility condition. Never experienced anything like it.,Arrival,negative,facility_maintenance
+FB-01277,2025-11-19,Entertainment District,Social feedback,4,Would definitely come back. The app functionality exceeded expectations.,Arrival,positive,digital_experience
+FB-01278,2025-11-19,Entertainment District,Frontline report,4,Great experience overall. Staff were helpful and safety standards was well managed.,Discovery,positive,safety
+FB-01279,2025-11-19,Entertainment District,Frontline report,4,Five stars for safety standards. Keep up the good work.,Ticket search,positive,safety
+FB-01280,2025-11-19,Motorsport Venue,Contact center,4,Pleasantly surprised by digital experience. Will recommend to friends.,Entry,positive,digital_experience
+FB-01281,2025-11-19,Motorsport Venue,Contact center,3,Reasonable overall. staff service needs a bit of attention.,In-asset experience,neutral,staff_service
+FB-01282,2025-11-20,Adventure Park,Website,4,Great experience overall. Staff were helpful and queue times was well managed.,Arrival,positive,queue_management
+FB-01283,2025-11-20,Adventure Park,Post-visit survey,4,Pleasantly surprised by safety measures. Will recommend to friends.,In-asset experience,positive,safety
+FB-01284,2025-11-20,Adventure Park,Contact center,1,Disappointed with safety measures. Expected much better.,Entry,negative,safety
+FB-01285,2025-11-20,Adventure Park,Mobile application,4,Five stars for queue organization. Keep up the good work.,Arrival,positive,queue_management
+FB-01286,2025-11-20,Aquatic Park,Contact center,3,It was fine. value for money could be improved but acceptable.,Entry,neutral,value_for_money
+FB-01287,2025-11-20,Aquatic Park,Social feedback,1,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Arrival,very_negative,queue_management
+FB-01288,2025-11-20,Aquatic Park,Mobile application,4,Would definitely come back. The ride experience exceeded expectations.,In-asset experience,positive,ride_experience
+FB-01289,2025-11-20,Sports Arena,Social feedback,1,Unhappy with dining options. Management needs to address this.,Discovery,negative,food_quality
+FB-01290,2025-11-20,Sports Arena,Contact center,4,The family had an amazing time. food quality was the highlight.,Food and retail,positive,food_quality
+FB-01291,2025-11-20,Entertainment District,Contact center,3,"Not bad, not great. infrastructure met basic expectations.",Ticket search,neutral,facility_maintenance
+FB-01292,2025-11-20,Entertainment District,Contact center,3,Decent visit. pricing was standard for this type of venue.,Upgrade and upsell,neutral,value_for_money
+FB-01293,2025-11-20,Entertainment District,Frontline report,4,Would definitely come back. The equipment condition exceeded expectations.,In-asset experience,positive,facility_maintenance
+FB-01294,2025-11-20,Motorsport Venue,Website,4,Would definitely come back. The ride experience exceeded expectations.,Checkout,positive,ride_experience
+FB-01295,2025-11-20,Motorsport Venue,Mobile application,4,Smooth experience from start to finish. digital ticket process stood out.,In-asset experience,positive,ticket_scanning
+FB-01296,2025-11-20,Motorsport Venue,Website,4,Pleasantly surprised by queue organization. Will recommend to friends.,Upgrade and upsell,positive,queue_management
+FB-01297,2025-11-21,Adventure Park,Social feedback,4,Pleasantly surprised by staff service. Will recommend to friends.,Upgrade and upsell,positive,staff_service
+FB-01298,2025-11-21,Adventure Park,Contact center,4,Really enjoyed our visit today. The food quality was excellent.,Ticket search,positive,food_quality
+FB-01299,2025-11-21,Adventure Park,Contact center,2,Shocking facility condition. Never experienced anything like it.,Post-visit support,negative,facility_maintenance
+FB-01300,2025-11-21,Aquatic Park,Post-visit survey,4,Fantastic day out. Everything was clean and staff service was brilliant.,In-asset experience,positive,staff_service
+FB-01301,2025-11-21,Aquatic Park,Contact center,2,Entry team seemed understaffed and overwhelmed. No manager visible.,In-asset experience,negative,staff_service
+FB-01302,2025-11-21,Aquatic Park,Post-visit survey,4,Pleasantly surprised by team helpfulness. Will recommend to friends.,In-asset experience,positive,staff_service
+FB-01303,2025-11-21,Aquatic Park,Frontline report,3,Decent visit. accessibility features was standard for this type of venue.,Upgrade and upsell,neutral,accessibility
+FB-01304,2025-11-21,Aquatic Park,Post-visit survey,2,QR code wouldn't scan. Tried four different staff members before it worked.,Entry,negative,ticket_scanning
+FB-01305,2025-11-21,Sports Arena,Contact center,1,Unhappy with tidiness. Management needs to address this.,Exit,negative,cleanliness
+FB-01306,2025-11-21,Entertainment District,Contact center,4,Love the team helpfulness. Made the whole visit worthwhile.,In-asset experience,positive,staff_service
+FB-01307,2025-11-21,Entertainment District,Social feedback,3,It was fine. cost could be improved but acceptable.,Ticket search,neutral,value_for_money
+FB-01308,2025-11-21,Motorsport Venue,Post-visit survey,3,It was fine. cost could be improved but acceptable.,Exit,neutral,value_for_money
+FB-01309,2025-11-22,Adventure Park,Mobile application,4,Fantastic day out. Everything was clean and team helpfulness was brilliant.,Post-visit support,positive,staff_service
+FB-01310,2025-11-22,Adventure Park,Frontline report,1,restaurant experience ruined our day. Very poor planning.,Ticket search,negative,food_quality
+FB-01311,2025-11-22,Adventure Park,Mobile application,5,Love the staff service. Made the whole visit worthwhile.,Upgrade and upsell,positive,staff_service
+FB-01312,2025-11-22,Adventure Park,Contact center,2,Disappointed with tidiness. Expected much better.,Exit,negative,cleanliness
+FB-01313,2025-11-22,Aquatic Park,Contact center,4,The family had an amazing time. main activities was the highlight.,Food and retail,positive,ride_experience
+FB-01314,2025-11-22,Aquatic Park,Post-visit survey,5,Fantastic day out. Everything was clean and attractions was brilliant.,In-asset experience,positive,ride_experience
+FB-01315,2025-11-22,Aquatic Park,Social feedback,4,Love the attractions. Made the whole visit worthwhile.,Food and retail,positive,ride_experience
+FB-01316,2025-11-22,Aquatic Park,Mobile application,1,The sheer length of the queue put us off before we even got inside.,Arrival,very_negative,queue_management
+FB-01317,2025-11-22,Aquatic Park,Frontline report,1,The queue snaked around three times. At least 20 minute wait with no shade.,Arrival,very_negative,queue_management
+FB-01318,2025-11-22,Sports Arena,Contact center,5,Fantastic day out. Everything was clean and staff attitude was brilliant.,Ticket search,positive,staff_service
+FB-01319,2025-11-22,Sports Arena,Contact center,1,Disappointed with gate scanning. Expected much better.,Food and retail,negative,ticket_scanning
+FB-01320,2025-11-22,Sports Arena,Mobile application,5,Impressive digital ticket process. Much better than I expected.,Checkout,positive,ticket_scanning
+FB-01321,2025-11-22,Entertainment District,Post-visit survey,5,Impressive live entertainment. Much better than I expected.,In-asset experience,positive,entertainment_quality
+FB-01322,2025-11-22,Entertainment District,Website,3,"Not bad, not great. inclusive facilities met basic expectations.",Checkout,neutral,accessibility
+FB-01323,2025-11-22,Entertainment District,Post-visit survey,3,It was fine. cleanliness could be improved but acceptable.,Upgrade and upsell,neutral,cleanliness
+FB-01324,2025-11-22,Motorsport Venue,Website,5,Really enjoyed our visit today. The facility condition was excellent.,Upgrade and upsell,positive,facility_maintenance
+FB-01325,2025-11-22,Motorsport Venue,Post-visit survey,5,The family had an amazing time. dining options was the highlight.,Ticket search,positive,food_quality
+FB-01326,2025-11-22,Motorsport Venue,Social feedback,4,Really enjoyed our visit today. The food and drink was excellent.,In-asset experience,positive,food_quality
+FB-01327,2025-11-23,Adventure Park,Post-visit survey,3,Average experience. The waiting experience was okay but nothing special.,Food and retail,neutral,queue_management
+FB-01328,2025-11-23,Adventure Park,Social feedback,3,Average experience. The what you get for the price was okay but nothing special.,Arrival,neutral,value_for_money
+FB-01329,2025-11-23,Adventure Park,Contact center,5,The family had an amazing time. main activities was the highlight.,Discovery,positive,ride_experience
+FB-01330,2025-11-23,Aquatic Park,Mobile application,2,Asked for help with the scanner and was told to wait. No urgency from anyone.,Entry,negative,staff_service
+FB-01331,2025-11-23,Aquatic Park,Mobile application,3,It was fine. queue times could be improved but acceptable.,In-asset experience,neutral,queue_management
+FB-01332,2025-11-23,Aquatic Park,Mobile application,5,Really enjoyed our visit today. The staff service was excellent.,Food and retail,positive,staff_service
+FB-01333,2025-11-23,Aquatic Park,Website,3,Checkout process froze twice. Nearly gave up and went elsewhere.,Ticket search,negative,digital_experience
+FB-01334,2025-11-23,Sports Arena,Mobile application,1,Shocking online booking. Never experienced anything like it.,In-asset experience,negative,digital_experience
+FB-01335,2025-11-23,Entertainment District,Contact center,4,Impressive flow management. Much better than I expected.,Food and retail,positive,queue_management
+FB-01336,2025-11-23,Entertainment District,Post-visit survey,5,Five stars for pricing. Keep up the good work.,Upgrade and upsell,positive,value_for_money
+FB-01337,2025-11-23,Motorsport Venue,Contact center,3,Average experience. The customer service was okay but nothing special.,Exit,neutral,staff_service
+FB-01338,2025-11-23,Motorsport Venue,Post-visit survey,2,The entertainment offerings let the whole visit down. Frustrating experience.,In-asset experience,negative,ride_experience
+FB-01339,2025-11-23,Motorsport Venue,Frontline report,5,Great experience overall. Staff were helpful and ticket scanning was well managed.,Arrival,positive,ticket_scanning
+FB-01340,2025-11-24,Adventure Park,Website,5,Really enjoyed our visit today. The food and drink was excellent.,Entry,positive,food_quality
+FB-01341,2025-11-24,Adventure Park,Website,5,Would definitely come back. The live entertainment exceeded expectations.,Arrival,positive,entertainment_quality
+FB-01342,2025-11-24,Adventure Park,Mobile application,4,Would definitely come back. The website experience exceeded expectations.,Entry,positive,digital_experience
+FB-01343,2025-11-24,Adventure Park,Frontline report,4,Fantastic day out. Everything was clean and security presence was brilliant.,Checkout,positive,safety
+FB-01344,2025-11-24,Aquatic Park,Social feedback,5,Great experience overall. Staff were helpful and staff attitude was well managed.,Food and retail,positive,staff_service
+FB-01345,2025-11-24,Aquatic Park,Frontline report,2,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01346,2025-11-24,Aquatic Park,Contact center,3,Average experience. The inclusive facilities was okay but nothing special.,Entry,neutral,accessibility
+FB-01347,2025-11-24,Aquatic Park,Website,3,Decent visit. safety standards was standard for this type of venue.,Food and retail,neutral,safety
+FB-01348,2025-11-24,Aquatic Park,Website,3,Unhappy with infrastructure. Management needs to address this.,Exit,negative,facility_maintenance
+FB-01349,2025-11-24,Sports Arena,Website,5,Really enjoyed our visit today. The food quality was excellent.,Post-visit support,positive,food_quality
+FB-01350,2025-11-24,Sports Arena,Website,3,It was fine. queue times could be improved but acceptable.,Entry,neutral,queue_management
+FB-01351,2025-11-24,Entertainment District,Social feedback,5,The family had an amazing time. staff service was the highlight.,Entry,positive,staff_service
+FB-01352,2025-11-24,Entertainment District,Website,5,Impressive safety protocols. Much better than I expected.,Checkout,positive,safety
+FB-01353,2025-11-24,Entertainment District,Frontline report,3,Reasonable overall. restaurant experience needs a bit of attention.,Ticket search,neutral,food_quality
+FB-01354,2025-11-24,Motorsport Venue,Frontline report,5,Impressive ride experience. Much better than I expected.,Ticket search,positive,ride_experience
+FB-01355,2025-11-25,Adventure Park,Social feedback,3,Decent visit. pricing was standard for this type of venue.,Checkout,neutral,value_for_money
+FB-01356,2025-11-25,Adventure Park,Website,4,Would definitely come back. The safety standards exceeded expectations.,In-asset experience,positive,safety
+FB-01357,2025-11-25,Aquatic Park,Website,4,Five stars for main activities. Keep up the good work.,In-asset experience,positive,ride_experience
+FB-01358,2025-11-25,Aquatic Park,Contact center,1,"Queue management is non-existent here. No staff directing, no communication on wait times.",Arrival,very_negative,queue_management
+FB-01359,2025-11-25,Aquatic Park,Mobile application,3,Reasonable overall. pricing needs a bit of attention.,Post-visit support,neutral,value_for_money
+FB-01360,2025-11-25,Aquatic Park,Website,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Entry,negative,queue_management
+FB-01361,2025-11-25,Sports Arena,Mobile application,5,Impressive online booking. Much better than I expected.,Post-visit support,positive,digital_experience
+FB-01362,2025-11-25,Entertainment District,Frontline report,5,Really enjoyed our visit today. The digital ticket process was excellent.,Discovery,positive,ticket_scanning
+FB-01363,2025-11-25,Entertainment District,Social feedback,1,Shocking safety protocols. Never experienced anything like it.,In-asset experience,negative,safety
+FB-01364,2025-11-25,Motorsport Venue,Mobile application,3,It was fine. equipment condition could be improved but acceptable.,Post-visit support,neutral,facility_maintenance
+FB-01365,2025-11-25,Motorsport Venue,Social feedback,3,Reasonable overall. equipment condition needs a bit of attention.,Food and retail,neutral,facility_maintenance
+FB-01366,2025-11-26,Adventure Park,Social feedback,5,Pleasantly surprised by digital ticket process. Will recommend to friends.,Post-visit support,positive,ticket_scanning
+FB-01367,2025-11-26,Adventure Park,Frontline report,1,Unhappy with entry technology. Management needs to address this.,Exit,negative,ticket_scanning
+FB-01368,2025-11-26,Aquatic Park,Post-visit survey,2,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Arrival,negative,queue_management
+FB-01369,2025-11-26,Aquatic Park,Social feedback,3,Couldn't complete my booking on mobile. Desktop worked but only just.,Ticket search,negative,digital_experience
+FB-01370,2025-11-26,Aquatic Park,Frontline report,2,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-01371,2025-11-26,Aquatic Park,Website,2,Website kept crashing during payment. Took three attempts to book.,Ticket search,negative,digital_experience
+FB-01372,2025-11-26,Aquatic Park,Post-visit survey,2,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Arrival,negative,queue_management
+FB-01373,2025-11-26,Sports Arena,Mobile application,2,shows was poor. Waited too long and felt ignored.,Entry,negative,entertainment_quality
+FB-01374,2025-11-26,Sports Arena,Mobile application,5,Five stars for performances. Keep up the good work.,Exit,positive,entertainment_quality
+FB-01375,2025-11-26,Entertainment District,Contact center,5,Impressive facility condition. Much better than I expected.,In-asset experience,positive,facility_maintenance
+FB-01376,2025-11-26,Entertainment District,Post-visit survey,1,Unhappy with entry technology. Management needs to address this.,Checkout,negative,ticket_scanning
+FB-01377,2025-11-26,Motorsport Venue,Frontline report,1,Shocking food and drink. Never experienced anything like it.,Discovery,negative,food_quality
+FB-01378,2025-11-27,Adventure Park,Website,5,Really enjoyed our visit today. The staff service was excellent.,Upgrade and upsell,positive,staff_service
+FB-01379,2025-11-27,Adventure Park,Post-visit survey,2,Unhappy with tidiness. Management needs to address this.,Entry,negative,cleanliness
+FB-01380,2025-11-27,Adventure Park,Post-visit survey,5,The family had an amazing time. facility cleanliness was the highlight.,Food and retail,positive,cleanliness
+FB-01381,2025-11-27,Aquatic Park,Frontline report,2,value for money ruined our day. Very poor planning.,Ticket search,negative,value_for_money
+FB-01382,2025-11-27,Aquatic Park,Post-visit survey,1,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,very_negative,queue_management
+FB-01383,2025-11-27,Aquatic Park,Frontline report,2,Couldn't complete my booking on mobile. Desktop worked but only just.,Ticket search,negative,digital_experience
+FB-01384,2025-11-27,Aquatic Park,Post-visit survey,3,Couldn't complete my booking on mobile. Desktop worked but only just.,Ticket search,negative,digital_experience
+FB-01385,2025-11-27,Sports Arena,Website,1,cleanliness ruined our day. Very poor planning.,Discovery,negative,cleanliness
+FB-01386,2025-11-27,Sports Arena,Frontline report,3,It was fine. entry technology could be improved but acceptable.,Arrival,neutral,ticket_scanning
+FB-01387,2025-11-27,Entertainment District,Contact center,3,Average experience. The queue times was okay but nothing special.,Food and retail,neutral,queue_management
+FB-01388,2025-11-27,Entertainment District,Contact center,5,Would definitely come back. The flow management exceeded expectations.,Checkout,positive,queue_management
+FB-01389,2025-11-27,Entertainment District,Post-visit survey,5,Fantastic day out. Everything was clean and accessibility features was brilliant.,Post-visit support,positive,accessibility
+FB-01390,2025-11-27,Entertainment District,Social feedback,4,Pleasantly surprised by entertainment offerings. Will recommend to friends.,Exit,positive,ride_experience
+FB-01391,2025-11-27,Motorsport Venue,Contact center,5,The family had an amazing time. entry technology was the highlight.,Post-visit support,positive,ticket_scanning
+FB-01392,2025-11-28,Adventure Park,Website,4,The family had an amazing time. team helpfulness was the highlight.,Exit,positive,staff_service
+FB-01393,2025-11-28,Adventure Park,Contact center,4,Would definitely come back. The ride experience exceeded expectations.,Upgrade and upsell,positive,ride_experience
+FB-01394,2025-11-28,Adventure Park,Contact center,5,Love the customer service. Made the whole visit worthwhile.,In-asset experience,positive,staff_service
+FB-01395,2025-11-28,Adventure Park,Frontline report,5,The family had an amazing time. maintenance standards was the highlight.,Checkout,positive,facility_maintenance
+FB-01396,2025-11-28,Aquatic Park,Mobile application,3,It was fine. safety measures could be improved but acceptable.,Entry,neutral,safety
+FB-01397,2025-11-28,Aquatic Park,Post-visit survey,1,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Arrival,very_negative,queue_management
+FB-01398,2025-11-28,Aquatic Park,Frontline report,4,Smooth experience from start to finish. main activities stood out.,In-asset experience,positive,ride_experience
+FB-01399,2025-11-28,Aquatic Park,Social feedback,5,Smooth experience from start to finish. staff service stood out.,Food and retail,positive,staff_service
+FB-01400,2025-11-28,Aquatic Park,Mobile application,3,Shocking infrastructure. Never experienced anything like it.,Food and retail,negative,facility_maintenance
+FB-01401,2025-11-28,Aquatic Park,Social feedback,1,Arrived at opening time and still waited 15 minutes to get in. Poor flow management.,Entry,very_negative,queue_management
+FB-01402,2025-11-28,Sports Arena,Social feedback,2,website experience was poor. Waited too long and felt ignored.,Food and retail,negative,digital_experience
+FB-01403,2025-11-28,Entertainment District,Contact center,5,Five stars for entertainment quality. Keep up the good work.,Post-visit support,positive,entertainment_quality
+FB-01404,2025-11-28,Entertainment District,Social feedback,5,Would definitely come back. The restaurant experience exceeded expectations.,Discovery,positive,food_quality
+FB-01405,2025-11-28,Entertainment District,Mobile application,4,Fantastic day out. Everything was clean and live entertainment was brilliant.,Exit,positive,entertainment_quality
+FB-01406,2025-11-28,Entertainment District,Post-visit survey,3,Reasonable overall. waiting experience needs a bit of attention.,Exit,neutral,queue_management
+FB-01407,2025-11-28,Motorsport Venue,Website,5,The family had an amazing time. maintenance standards was the highlight.,In-asset experience,positive,facility_maintenance
+FB-01408,2025-11-29,Adventure Park,Website,5,Really enjoyed our visit today. The what you get for the price was excellent.,Exit,positive,value_for_money
+FB-01409,2025-11-29,Adventure Park,Social feedback,2,Terrible maintenance standards. Staff seemed overwhelmed and unhelpful.,Post-visit support,negative,facility_maintenance
+FB-01410,2025-11-29,Adventure Park,Contact center,5,Pleasantly surprised by staff attitude. Will recommend to friends.,Post-visit support,positive,staff_service
+FB-01411,2025-11-29,Aquatic Park,Frontline report,1,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Entry,very_negative,queue_management
+FB-01412,2025-11-29,Aquatic Park,Contact center,2,Entry scanners are unreliable. Watched multiple families have issues before us.,Entry,negative,ticket_scanning
+FB-01413,2025-11-29,Aquatic Park,Mobile application,4,The family had an amazing time. attractions was the highlight.,Food and retail,positive,ride_experience
+FB-01414,2025-11-29,Aquatic Park,Social feedback,4,Love the entertainment offerings. Made the whole visit worthwhile.,Food and retail,positive,ride_experience
+FB-01415,2025-11-29,Aquatic Park,Post-visit survey,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01416,2025-11-29,Sports Arena,Post-visit survey,4,Would definitely come back. The pricing exceeded expectations.,Exit,positive,value_for_money
+FB-01417,2025-11-29,Sports Arena,Website,4,The family had an amazing time. staff service was the highlight.,Arrival,positive,staff_service
+FB-01418,2025-11-29,Sports Arena,Post-visit survey,1,tidiness was poor. Waited too long and felt ignored.,In-asset experience,negative,cleanliness
+FB-01419,2025-11-29,Entertainment District,Website,2,Unhappy with safety standards. Management needs to address this.,Upgrade and upsell,negative,safety
+FB-01420,2025-11-29,Entertainment District,Frontline report,5,Smooth experience from start to finish. waiting experience stood out.,Exit,positive,queue_management
+FB-01421,2025-11-29,Motorsport Venue,Post-visit survey,4,The family had an amazing time. cleanliness was the highlight.,Food and retail,positive,cleanliness
+FB-01422,2025-11-29,Motorsport Venue,Social feedback,4,Really enjoyed our visit today. The safety protocols was excellent.,Exit,positive,safety
+FB-01423,2025-11-29,Motorsport Venue,Website,4,Really enjoyed our visit today. The website experience was excellent.,Post-visit support,positive,digital_experience
+FB-01424,2025-11-30,Adventure Park,Mobile application,3,Decent visit. facility cleanliness was standard for this type of venue.,Upgrade and upsell,neutral,cleanliness
+FB-01425,2025-11-30,Adventure Park,Mobile application,5,Really enjoyed our visit today. The facility condition was excellent.,Arrival,positive,facility_maintenance
+FB-01426,2025-11-30,Aquatic Park,Frontline report,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,negative,queue_management
+FB-01427,2025-11-30,Aquatic Park,Mobile application,1,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01428,2025-11-30,Aquatic Park,Frontline report,3,Decent visit. safety measures was standard for this type of venue.,Exit,neutral,safety
+FB-01429,2025-11-30,Sports Arena,Frontline report,1,The entertainment quality let the whole visit down. Frustrating experience.,Food and retail,negative,entertainment_quality
+FB-01430,2025-11-30,Entertainment District,Social feedback,5,The family had an amazing time. accessibility features was the highlight.,Discovery,positive,accessibility
+FB-01431,2025-11-30,Entertainment District,Frontline report,3,Reasonable overall. restaurant experience needs a bit of attention.,Discovery,neutral,food_quality
+FB-01432,2025-11-30,Entertainment District,Post-visit survey,5,Really enjoyed our visit today. The entertainment quality was excellent.,Entry,positive,entertainment_quality
+FB-01433,2025-11-30,Entertainment District,Contact center,5,Pleasantly surprised by restaurant experience. Will recommend to friends.,Discovery,positive,food_quality
+FB-01434,2025-11-30,Motorsport Venue,Social feedback,3,Reasonable overall. digital experience needs a bit of attention.,Entry,neutral,digital_experience
+FB-01435,2025-12-01,Adventure Park,Frontline report,3,"Not bad, not great. security presence met basic expectations.",Arrival,neutral,safety
+FB-01436,2025-12-01,Adventure Park,Contact center,4,Five stars for gate scanning. Keep up the good work.,Checkout,positive,ticket_scanning
+FB-01437,2025-12-01,Adventure Park,Contact center,1,staff attitude was poor. Waited too long and felt ignored.,Upgrade and upsell,negative,staff_service
+FB-01438,2025-12-01,Aquatic Park,Contact center,2,The booking system is slow and unreliable. Needs significant investment.,Checkout,negative,digital_experience
+FB-01439,2025-12-01,Aquatic Park,Frontline report,2,Shocking facility condition. Never experienced anything like it.,Food and retail,negative,facility_maintenance
+FB-01440,2025-12-01,Aquatic Park,Mobile application,2,"Queue management is non-existent here. No staff directing, no communication on wait times.",Entry,negative,queue_management
+FB-01441,2025-12-01,Aquatic Park,Contact center,1,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Entry,very_negative,queue_management
+FB-01442,2025-12-01,Aquatic Park,Mobile application,3,Average experience. The flow management was okay but nothing special.,Ticket search,neutral,queue_management
+FB-01443,2025-12-01,Sports Arena,Mobile application,1,Disappointed with ride experience. Expected much better.,Food and retail,negative,ride_experience
+FB-01444,2025-12-01,Sports Arena,Post-visit survey,3,"Not bad, not great. dining options met basic expectations.",Upgrade and upsell,neutral,food_quality
+FB-01445,2025-12-01,Sports Arena,Website,3,Reasonable overall. app functionality needs a bit of attention.,Discovery,neutral,digital_experience
+FB-01446,2025-12-01,Entertainment District,Mobile application,5,Really enjoyed our visit today. The waiting experience was excellent.,In-asset experience,positive,queue_management
+FB-01447,2025-12-01,Entertainment District,Social feedback,2,performances ruined our day. Very poor planning.,Upgrade and upsell,negative,entertainment_quality
+FB-01448,2025-12-01,Entertainment District,Website,4,Love the queue organization. Made the whole visit worthwhile.,Exit,positive,queue_management
+FB-01449,2025-12-01,Motorsport Venue,Social feedback,4,Would definitely come back. The cleanliness exceeded expectations.,Upgrade and upsell,positive,cleanliness
+FB-01450,2025-12-01,Motorsport Venue,Contact center,3,"Not bad, not great. safety protocols met basic expectations.",Discovery,neutral,safety
+FB-01451,2025-12-02,Adventure Park,Frontline report,4,Pleasantly surprised by flow management. Will recommend to friends.,Exit,positive,queue_management
+FB-01452,2025-12-02,Adventure Park,Website,5,The family had an amazing time. live entertainment was the highlight.,Ticket search,positive,entertainment_quality
+FB-01453,2025-12-02,Aquatic Park,Mobile application,2,Asked for help with the scanner and was told to wait. No urgency from anyone.,Entry,negative,staff_service
+FB-01454,2025-12-02,Aquatic Park,Website,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01455,2025-12-02,Aquatic Park,Frontline report,1,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Entry,very_negative,queue_management
+FB-01456,2025-12-02,Aquatic Park,Social feedback,3,Average experience. The online booking was okay but nothing special.,Arrival,neutral,digital_experience
+FB-01457,2025-12-02,Aquatic Park,Frontline report,1,QR code wouldn't scan. Tried four different staff members before it worked.,Entry,negative,ticket_scanning
+FB-01458,2025-12-02,Sports Arena,Social feedback,5,Fantastic day out. Everything was clean and food quality was brilliant.,In-asset experience,positive,food_quality
+FB-01459,2025-12-02,Sports Arena,Contact center,4,Pleasantly surprised by facility condition. Will recommend to friends.,Exit,positive,facility_maintenance
+FB-01460,2025-12-02,Entertainment District,Website,5,Fantastic day out. Everything was clean and safety standards was brilliant.,Checkout,positive,safety
+FB-01461,2025-12-02,Entertainment District,Post-visit survey,2,attractions was poor. Waited too long and felt ignored.,Ticket search,negative,ride_experience
+FB-01462,2025-12-02,Entertainment District,Social feedback,4,Fantastic day out. Everything was clean and maintenance standards was brilliant.,Food and retail,positive,facility_maintenance
+FB-01463,2025-12-02,Entertainment District,Website,1,Shocking staff attitude. Never experienced anything like it.,Upgrade and upsell,negative,staff_service
+FB-01464,2025-12-02,Motorsport Venue,Post-visit survey,1,Disappointed with main activities. Expected much better.,Upgrade and upsell,negative,ride_experience
+FB-01465,2025-12-02,Motorsport Venue,Post-visit survey,1,Unhappy with entertainment offerings. Management needs to address this.,Post-visit support,negative,ride_experience
+FB-01466,2025-12-02,Motorsport Venue,Frontline report,3,Reasonable overall. pricing needs a bit of attention.,Food and retail,neutral,value_for_money
+FB-01467,2025-12-03,Adventure Park,Mobile application,5,The family had an amazing time. security presence was the highlight.,Exit,positive,safety
+FB-01468,2025-12-03,Adventure Park,Frontline report,3,Decent visit. queue organization was standard for this type of venue.,In-asset experience,neutral,queue_management
+FB-01469,2025-12-03,Aquatic Park,Mobile application,5,The family had an amazing time. performances was the highlight.,In-asset experience,positive,entertainment_quality
+FB-01470,2025-12-03,Aquatic Park,Social feedback,1,Spent more time queuing than actually enjoying the park. Entry took forever.,Entry,very_negative,queue_management
+FB-01471,2025-12-03,Aquatic Park,Frontline report,1,The sheer length of the queue put us off before we even got inside.,Arrival,very_negative,queue_management
+FB-01472,2025-12-03,Aquatic Park,Mobile application,1,Scanning technology is outdated and unreliable. Causing massive bottlenecks.,Entry,negative,ticket_scanning
+FB-01473,2025-12-03,Aquatic Park,Post-visit survey,4,The family had an amazing time. main activities was the highlight.,Food and retail,positive,ride_experience
+FB-01474,2025-12-03,Sports Arena,Contact center,5,Love the flow management. Made the whole visit worthwhile.,Upgrade and upsell,positive,queue_management
+FB-01475,2025-12-03,Entertainment District,Post-visit survey,1,ticket scanning was poor. Waited too long and felt ignored.,Checkout,negative,ticket_scanning
+FB-01476,2025-12-03,Entertainment District,Post-visit survey,3,Decent visit. hygiene standards was standard for this type of venue.,Arrival,neutral,cleanliness
+FB-01477,2025-12-03,Entertainment District,Social feedback,5,Love the inclusive facilities. Made the whole visit worthwhile.,Arrival,positive,accessibility
+FB-01478,2025-12-03,Motorsport Venue,Mobile application,1,digital experience ruined our day. Very poor planning.,Checkout,negative,digital_experience
+FB-01479,2025-12-04,Adventure Park,Frontline report,5,Five stars for infrastructure. Keep up the good work.,Arrival,positive,facility_maintenance
+FB-01480,2025-12-04,Adventure Park,Website,3,Decent visit. digital experience was standard for this type of venue.,Entry,neutral,digital_experience
+FB-01481,2025-12-04,Aquatic Park,Post-visit survey,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01482,2025-12-04,Aquatic Park,Website,2,Disappointed with equipment condition. Expected much better.,Discovery,negative,facility_maintenance
+FB-01483,2025-12-04,Aquatic Park,Website,3,"Not bad, not great. accessibility met basic expectations.",Ticket search,neutral,accessibility
+FB-01484,2025-12-04,Sports Arena,Contact center,5,The family had an amazing time. maintenance standards was the highlight.,In-asset experience,positive,facility_maintenance
+FB-01485,2025-12-04,Sports Arena,Frontline report,5,Really enjoyed our visit today. The safety protocols was excellent.,Arrival,positive,safety
+FB-01486,2025-12-04,Sports Arena,Post-visit survey,4,Fantastic day out. Everything was clean and cleanliness was brilliant.,Food and retail,positive,cleanliness
+FB-01487,2025-12-04,Entertainment District,Website,3,Decent visit. website experience was standard for this type of venue.,Upgrade and upsell,neutral,digital_experience
+FB-01488,2025-12-04,Entertainment District,Contact center,2,Would not recommend based on pricing. Below standard.,In-asset experience,negative,value_for_money
+FB-01489,2025-12-04,Entertainment District,Mobile application,5,Fantastic day out. Everything was clean and value for money was brilliant.,Entry,positive,value_for_money
+FB-01490,2025-12-04,Entertainment District,Website,4,Great experience overall. Staff were helpful and cleanliness was well managed.,Upgrade and upsell,positive,cleanliness
+FB-01491,2025-12-04,Motorsport Venue,Website,3,"Not bad, not great. restaurant experience met basic expectations.",Checkout,neutral,food_quality
+FB-01492,2025-12-04,Motorsport Venue,Mobile application,5,Fantastic day out. Everything was clean and cleanliness was brilliant.,Arrival,positive,cleanliness
+FB-01493,2025-12-05,Adventure Park,Mobile application,5,Smooth experience from start to finish. attractions stood out.,Arrival,positive,ride_experience
+FB-01494,2025-12-05,Adventure Park,Post-visit survey,5,Pleasantly surprised by entry technology. Will recommend to friends.,Ticket search,positive,ticket_scanning
+FB-01495,2025-12-05,Adventure Park,Social feedback,3,"Not bad, not great. digital ticket process met basic expectations.",In-asset experience,neutral,ticket_scanning
+FB-01496,2025-12-05,Aquatic Park,Frontline report,1,The sheer length of the queue put us off before we even got inside.,Arrival,very_negative,queue_management
+FB-01497,2025-12-05,Aquatic Park,Post-visit survey,2,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Arrival,negative,queue_management
+FB-01498,2025-12-05,Aquatic Park,Mobile application,5,Impressive main activities. Much better than I expected.,In-asset experience,positive,ride_experience
+FB-01499,2025-12-05,Aquatic Park,Mobile application,5,The family had an amazing time. staff service was the highlight.,Food and retail,positive,staff_service
+FB-01500,2025-12-05,Sports Arena,Social feedback,2,online booking was poor. Waited too long and felt ignored.,Upgrade and upsell,negative,digital_experience
+FB-01501,2025-12-05,Sports Arena,Frontline report,4,Fantastic day out. Everything was clean and restaurant experience was brilliant.,Arrival,positive,food_quality
+FB-01502,2025-12-05,Entertainment District,Post-visit survey,4,Love the safety standards. Made the whole visit worthwhile.,Food and retail,positive,safety
+FB-01503,2025-12-05,Entertainment District,Social feedback,3,Decent visit. facility condition was standard for this type of venue.,Entry,neutral,facility_maintenance
+FB-01504,2025-12-05,Entertainment District,Post-visit survey,3,Reasonable overall. accessibility features needs a bit of attention.,Entry,neutral,accessibility
+FB-01505,2025-12-05,Motorsport Venue,Mobile application,5,Love the what you get for the price. Made the whole visit worthwhile.,Upgrade and upsell,positive,value_for_money
+FB-01506,2025-12-05,Motorsport Venue,Social feedback,1,Would not recommend based on food and drink. Below standard.,Post-visit support,negative,food_quality
+FB-01507,2025-12-06,Adventure Park,Mobile application,2,Terrible entry technology. Staff seemed overwhelmed and unhelpful.,Arrival,negative,ticket_scanning
+FB-01508,2025-12-06,Adventure Park,Post-visit survey,4,Pleasantly surprised by online booking. Will recommend to friends.,In-asset experience,positive,digital_experience
+FB-01509,2025-12-06,Aquatic Park,Mobile application,4,Smooth experience from start to finish. performances stood out.,In-asset experience,positive,entertainment_quality
+FB-01510,2025-12-06,Aquatic Park,Frontline report,2,Couldn't complete my booking on mobile. Desktop worked but only just.,Ticket search,negative,digital_experience
+FB-01511,2025-12-06,Aquatic Park,Frontline report,1,Took nearly half an hour from joining the queue to entering. Kids were crying.,Entry,very_negative,queue_management
+FB-01512,2025-12-06,Aquatic Park,Frontline report,5,Five stars for live entertainment. Keep up the good work.,Food and retail,positive,entertainment_quality
+FB-01513,2025-12-06,Sports Arena,Mobile application,3,Average experience. The food quality was okay but nothing special.,Upgrade and upsell,neutral,food_quality
+FB-01514,2025-12-06,Entertainment District,Frontline report,2,Disappointed with facility cleanliness. Expected much better.,Food and retail,negative,cleanliness
+FB-01515,2025-12-06,Entertainment District,Social feedback,5,Pleasantly surprised by pricing. Will recommend to friends.,Checkout,positive,value_for_money
+FB-01516,2025-12-06,Motorsport Venue,Contact center,2,Disappointed with inclusive facilities. Expected much better.,Exit,negative,accessibility
+FB-01517,2025-12-06,Motorsport Venue,Mobile application,4,Would definitely come back. The infrastructure exceeded expectations.,Entry,positive,facility_maintenance
+FB-01518,2025-12-06,Motorsport Venue,Website,4,Love the tidiness. Made the whole visit worthwhile.,Exit,positive,cleanliness
+FB-01519,2025-12-07,Adventure Park,Website,4,Impressive digital experience. Much better than I expected.,Post-visit support,positive,digital_experience
+FB-01520,2025-12-07,Adventure Park,Mobile application,4,Would definitely come back. The flow management exceeded expectations.,Discovery,positive,queue_management
+FB-01521,2025-12-07,Adventure Park,Mobile application,4,Fantastic day out. Everything was clean and value for money was brilliant.,Ticket search,positive,value_for_money
+FB-01522,2025-12-07,Adventure Park,Mobile application,1,Would not recommend based on safety standards. Below standard.,Ticket search,negative,safety
+FB-01523,2025-12-07,Aquatic Park,Social feedback,2,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01524,2025-12-07,Aquatic Park,Mobile application,3,The booking system is slow and unreliable. Needs significant investment.,Ticket search,negative,digital_experience
+FB-01525,2025-12-07,Aquatic Park,Contact center,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Entry,negative,queue_management
+FB-01526,2025-12-07,Aquatic Park,Contact center,1,Ticket scanning was painfully slow. The machines need replacing urgently.,Entry,negative,ticket_scanning
+FB-01527,2025-12-07,Aquatic Park,Social feedback,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01528,2025-12-07,Aquatic Park,Contact center,2,value for money was poor. Waited too long and felt ignored.,Discovery,negative,value_for_money
+FB-01529,2025-12-07,Sports Arena,Post-visit survey,4,Fantastic day out. Everything was clean and waiting experience was brilliant.,Upgrade and upsell,positive,queue_management
+FB-01530,2025-12-07,Sports Arena,Social feedback,5,Fantastic day out. Everything was clean and waiting experience was brilliant.,In-asset experience,positive,queue_management
+FB-01531,2025-12-07,Entertainment District,Frontline report,5,Love the infrastructure. Made the whole visit worthwhile.,Exit,positive,facility_maintenance
+FB-01532,2025-12-07,Entertainment District,Contact center,1,Terrible gate scanning. Staff seemed overwhelmed and unhelpful.,Entry,negative,ticket_scanning
+FB-01533,2025-12-07,Entertainment District,Mobile application,2,staff service ruined our day. Very poor planning.,Checkout,negative,staff_service
+FB-01534,2025-12-07,Motorsport Venue,Website,3,"Not bad, not great. entry technology met basic expectations.",Entry,neutral,ticket_scanning
+FB-01535,2025-12-07,Motorsport Venue,Frontline report,1,digital experience was poor. Waited too long and felt ignored.,Exit,negative,digital_experience
+FB-01536,2025-12-07,Motorsport Venue,Post-visit survey,5,Pleasantly surprised by gate scanning. Will recommend to friends.,Food and retail,positive,ticket_scanning
+FB-01537,2025-12-08,Adventure Park,Website,4,Great experience overall. Staff were helpful and gate scanning was well managed.,Post-visit support,positive,ticket_scanning
+FB-01538,2025-12-08,Adventure Park,Frontline report,4,Pleasantly surprised by disabled access. Will recommend to friends.,Discovery,positive,accessibility
+FB-01539,2025-12-08,Adventure Park,Website,3,Average experience. The gate scanning was okay but nothing special.,Post-visit support,neutral,ticket_scanning
+FB-01540,2025-12-08,Aquatic Park,Contact center,4,Impressive shows. Much better than I expected.,In-asset experience,positive,entertainment_quality
+FB-01541,2025-12-08,Aquatic Park,Frontline report,1,Scanning technology is outdated and unreliable. Causing massive bottlenecks.,Entry,negative,ticket_scanning
+FB-01542,2025-12-08,Aquatic Park,Mobile application,1,Scanning technology is outdated and unreliable. Causing massive bottlenecks.,Entry,negative,ticket_scanning
+FB-01543,2025-12-08,Aquatic Park,Website,1,Scanner rejected my valid ticket twice. Very stressful with kids waiting.,Entry,negative,ticket_scanning
+FB-01544,2025-12-08,Aquatic Park,Contact center,2,Website kept crashing during payment. Took three attempts to book.,Ticket search,negative,digital_experience
+FB-01545,2025-12-08,Aquatic Park,Post-visit survey,3,Decent visit. dining options was standard for this type of venue.,Exit,neutral,food_quality
+FB-01546,2025-12-08,Sports Arena,Frontline report,3,Decent visit. safety standards was standard for this type of venue.,Upgrade and upsell,neutral,safety
+FB-01547,2025-12-08,Sports Arena,Social feedback,5,Fantastic day out. Everything was clean and food quality was brilliant.,Discovery,positive,food_quality
+FB-01548,2025-12-08,Entertainment District,Frontline report,3,It was fine. restaurant experience could be improved but acceptable.,Arrival,neutral,food_quality
+FB-01549,2025-12-08,Entertainment District,Social feedback,5,Great experience overall. Staff were helpful and digital experience was well managed.,Exit,positive,digital_experience
+FB-01550,2025-12-08,Entertainment District,Frontline report,4,Really enjoyed our visit today. The maintenance standards was excellent.,Checkout,positive,facility_maintenance
+FB-01551,2025-12-08,Motorsport Venue,Mobile application,4,Pleasantly surprised by facility cleanliness. Will recommend to friends.,In-asset experience,positive,cleanliness
+FB-01552,2025-12-09,Adventure Park,Social feedback,4,Smooth experience from start to finish. digital experience stood out.,Post-visit support,positive,digital_experience
+FB-01553,2025-12-09,Adventure Park,Post-visit survey,2,shows ruined our day. Very poor planning.,Arrival,negative,entertainment_quality
+FB-01554,2025-12-09,Aquatic Park,Mobile application,5,Fantastic day out. Everything was clean and attractions was brilliant.,In-asset experience,positive,ride_experience
+FB-01555,2025-12-09,Aquatic Park,Social feedback,4,Really enjoyed our visit today. The ride experience was excellent.,Food and retail,positive,ride_experience
+FB-01556,2025-12-09,Aquatic Park,Mobile application,1,The scanning equipment is clearly broken. Staff had to manually enter every ticket.,Entry,negative,ticket_scanning
+FB-01557,2025-12-09,Sports Arena,Mobile application,3,Decent visit. online booking was standard for this type of venue.,Checkout,neutral,digital_experience
+FB-01558,2025-12-09,Entertainment District,Social feedback,3,Average experience. The tidiness was okay but nothing special.,Arrival,neutral,cleanliness
+FB-01559,2025-12-09,Entertainment District,Mobile application,3,"Not bad, not great. entry technology met basic expectations.",Ticket search,neutral,ticket_scanning
+FB-01560,2025-12-09,Motorsport Venue,Contact center,3,Decent visit. infrastructure was standard for this type of venue.,Checkout,neutral,facility_maintenance
+FB-01561,2025-12-10,Adventure Park,Contact center,5,Five stars for tidiness. Keep up the good work.,Ticket search,positive,cleanliness
+FB-01562,2025-12-10,Adventure Park,Mobile application,5,Fantastic day out. Everything was clean and ride experience was brilliant.,Ticket search,positive,ride_experience
+FB-01563,2025-12-10,Adventure Park,Post-visit survey,2,Disappointed with live entertainment. Expected much better.,Arrival,negative,entertainment_quality
+FB-01564,2025-12-10,Aquatic Park,Frontline report,3,"Not bad, not great. shows met basic expectations.",Entry,neutral,entertainment_quality
+FB-01565,2025-12-10,Aquatic Park,Social feedback,1,Staff struggled with the scanner for five minutes before letting us through manually.,Entry,negative,ticket_scanning
+FB-01566,2025-12-10,Aquatic Park,Frontline report,2,Unhappy with facility condition. Management needs to address this.,Food and retail,negative,facility_maintenance
+FB-01567,2025-12-10,Aquatic Park,Post-visit survey,3,Average experience. The staff service was okay but nothing special.,Ticket search,neutral,staff_service
+FB-01568,2025-12-10,Sports Arena,Website,3,Decent visit. ride experience was standard for this type of venue.,Post-visit support,neutral,ride_experience
+FB-01569,2025-12-10,Sports Arena,Post-visit survey,5,Pleasantly surprised by entry technology. Will recommend to friends.,In-asset experience,positive,ticket_scanning
+FB-01570,2025-12-10,Entertainment District,Website,2,Shocking ride experience. Never experienced anything like it.,Exit,negative,ride_experience
+FB-01571,2025-12-10,Entertainment District,Frontline report,5,Fantastic day out. Everything was clean and queue times was brilliant.,Upgrade and upsell,positive,queue_management
+FB-01572,2025-12-10,Motorsport Venue,Website,1,Shocking accessibility. Never experienced anything like it.,Arrival,negative,accessibility
+FB-01573,2025-12-11,Adventure Park,Frontline report,4,Impressive customer service. Much better than I expected.,Food and retail,positive,staff_service
+FB-01574,2025-12-11,Adventure Park,Frontline report,1,Would not recommend based on hygiene standards. Below standard.,Checkout,negative,cleanliness
+FB-01575,2025-12-11,Adventure Park,Contact center,2,Disappointed with queue organization. Expected much better.,Post-visit support,negative,queue_management
+FB-01576,2025-12-11,Adventure Park,Website,1,main activities ruined our day. Very poor planning.,Discovery,negative,ride_experience
+FB-01577,2025-12-11,Aquatic Park,Mobile application,1,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-01578,2025-12-11,Aquatic Park,Frontline report,3,Decent visit. staff attitude was standard for this type of venue.,Entry,neutral,staff_service
+FB-01579,2025-12-11,Aquatic Park,Contact center,3,Reasonable overall. restaurant experience needs a bit of attention.,Ticket search,neutral,food_quality
+FB-01580,2025-12-11,Aquatic Park,Contact center,5,Great experience overall. Staff were helpful and live entertainment was well managed.,Food and retail,positive,entertainment_quality
+FB-01581,2025-12-11,Sports Arena,Frontline report,4,Love the shows. Made the whole visit worthwhile.,Upgrade and upsell,positive,entertainment_quality
+FB-01582,2025-12-11,Sports Arena,Post-visit survey,1,Disappointed with website experience. Expected much better.,Checkout,negative,digital_experience
+FB-01583,2025-12-11,Sports Arena,Frontline report,4,Smooth experience from start to finish. facility cleanliness stood out.,Upgrade and upsell,positive,cleanliness
+FB-01584,2025-12-11,Entertainment District,Frontline report,5,Love the ride experience. Made the whole visit worthwhile.,In-asset experience,positive,ride_experience
+FB-01585,2025-12-11,Entertainment District,Contact center,3,Reasonable overall. accessibility features needs a bit of attention.,Discovery,neutral,accessibility
+FB-01586,2025-12-11,Entertainment District,Website,5,The family had an amazing time. digital ticket process was the highlight.,Food and retail,positive,ticket_scanning
+FB-01587,2025-12-11,Entertainment District,Contact center,4,Pleasantly surprised by entertainment offerings. Will recommend to friends.,Food and retail,positive,ride_experience
+FB-01588,2025-12-11,Motorsport Venue,Frontline report,3,"Not bad, not great. security presence met basic expectations.",Food and retail,neutral,safety
+FB-01589,2025-12-11,Motorsport Venue,Mobile application,4,Five stars for online booking. Keep up the good work.,Post-visit support,positive,digital_experience
+FB-01590,2025-12-12,Adventure Park,Social feedback,5,Really enjoyed our visit today. The main activities was excellent.,Post-visit support,positive,ride_experience
+FB-01591,2025-12-12,Adventure Park,Mobile application,4,Pleasantly surprised by inclusive facilities. Will recommend to friends.,Entry,positive,accessibility
+FB-01592,2025-12-12,Adventure Park,Frontline report,5,Great experience overall. Staff were helpful and ride experience was well managed.,Upgrade and upsell,positive,ride_experience
+FB-01593,2025-12-12,Aquatic Park,Contact center,2,maintenance standards ruined our day. Very poor planning.,Post-visit support,negative,facility_maintenance
+FB-01594,2025-12-12,Aquatic Park,Social feedback,3,Decent visit. queue times was standard for this type of venue.,Post-visit support,neutral,queue_management
+FB-01595,2025-12-12,Aquatic Park,Mobile application,1,Arrived at opening time and still waited 15 minutes to get in. Poor flow management.,Arrival,very_negative,queue_management
+FB-01596,2025-12-12,Sports Arena,Website,3,Reasonable overall. entry technology needs a bit of attention.,Entry,neutral,ticket_scanning
+FB-01597,2025-12-12,Sports Arena,Frontline report,5,Great experience overall. Staff were helpful and app functionality was well managed.,Food and retail,positive,digital_experience
+FB-01598,2025-12-12,Entertainment District,Contact center,1,Terrible staff service. Staff seemed overwhelmed and unhelpful.,Checkout,negative,staff_service
+FB-01599,2025-12-12,Entertainment District,Frontline report,5,Fantastic day out. Everything was clean and flow management was brilliant.,Arrival,positive,queue_management
+FB-01600,2025-12-12,Entertainment District,Post-visit survey,3,Decent visit. equipment condition was standard for this type of venue.,Post-visit support,neutral,facility_maintenance
+FB-01601,2025-12-12,Motorsport Venue,Contact center,5,Would definitely come back. The customer service exceeded expectations.,Discovery,positive,staff_service
+FB-01602,2025-12-13,Adventure Park,Website,1,Disappointed with accessibility. Expected much better.,Checkout,negative,accessibility
+FB-01603,2025-12-13,Adventure Park,Website,3,Average experience. The shows was okay but nothing special.,In-asset experience,neutral,entertainment_quality
+FB-01604,2025-12-13,Adventure Park,Social feedback,3,Decent visit. cost was standard for this type of venue.,Post-visit support,neutral,value_for_money
+FB-01605,2025-12-13,Aquatic Park,Post-visit survey,3,"Not bad, not great. waiting experience met basic expectations.",Upgrade and upsell,neutral,queue_management
+FB-01606,2025-12-13,Aquatic Park,Social feedback,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01607,2025-12-13,Aquatic Park,Mobile application,2,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-01608,2025-12-13,Aquatic Park,Contact center,1,The queue snaked around three times. At least 20 minute wait with no shade.,Arrival,very_negative,queue_management
+FB-01609,2025-12-13,Aquatic Park,Website,2,infrastructure was poor. Waited too long and felt ignored.,Ticket search,negative,facility_maintenance
+FB-01610,2025-12-13,Sports Arena,Contact center,3,Decent visit. accessibility features was standard for this type of venue.,Checkout,neutral,accessibility
+FB-01611,2025-12-13,Sports Arena,Post-visit survey,4,The family had an amazing time. cleanliness was the highlight.,Post-visit support,positive,cleanliness
+FB-01612,2025-12-13,Entertainment District,Mobile application,4,Five stars for maintenance standards. Keep up the good work.,Food and retail,positive,facility_maintenance
+FB-01613,2025-12-13,Entertainment District,Social feedback,1,Shocking what you get for the price. Never experienced anything like it.,Checkout,negative,value_for_money
+FB-01614,2025-12-13,Entertainment District,Frontline report,3,Average experience. The staff attitude was okay but nothing special.,Arrival,neutral,staff_service
+FB-01615,2025-12-13,Entertainment District,Social feedback,3,"Not bad, not great. customer service met basic expectations.",Exit,neutral,staff_service
+FB-01616,2025-12-13,Motorsport Venue,Website,5,Smooth experience from start to finish. what you get for the price stood out.,Discovery,positive,value_for_money
+FB-01617,2025-12-13,Motorsport Venue,Post-visit survey,3,Average experience. The ride experience was okay but nothing special.,Checkout,neutral,ride_experience
+FB-01618,2025-12-13,Motorsport Venue,Website,1,staff service was poor. Waited too long and felt ignored.,Food and retail,negative,staff_service
+FB-01619,2025-12-14,Adventure Park,Mobile application,2,hygiene standards ruined our day. Very poor planning.,Post-visit support,negative,cleanliness
+FB-01620,2025-12-14,Adventure Park,Mobile application,4,Love the tidiness. Made the whole visit worthwhile.,Exit,positive,cleanliness
+FB-01621,2025-12-14,Adventure Park,Contact center,3,Decent visit. facility condition was standard for this type of venue.,Ticket search,neutral,facility_maintenance
+FB-01622,2025-12-14,Aquatic Park,Post-visit survey,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,negative,queue_management
+FB-01623,2025-12-14,Aquatic Park,Mobile application,3,Checkout process froze twice. Nearly gave up and went elsewhere.,Checkout,negative,digital_experience
+FB-01624,2025-12-14,Aquatic Park,Post-visit survey,4,Would definitely come back. The live entertainment exceeded expectations.,Food and retail,positive,entertainment_quality
+FB-01625,2025-12-14,Aquatic Park,Contact center,3,Reasonable overall. ticket scanning needs a bit of attention.,Food and retail,neutral,ticket_scanning
+FB-01626,2025-12-14,Aquatic Park,Social feedback,2,The scanning equipment is clearly broken. Staff had to manually enter every ticket.,Entry,negative,ticket_scanning
+FB-01627,2025-12-14,Sports Arena,Frontline report,1,Disappointed with customer service. Expected much better.,Checkout,negative,staff_service
+FB-01628,2025-12-14,Sports Arena,Post-visit survey,3,It was fine. ride experience could be improved but acceptable.,Post-visit support,neutral,ride_experience
+FB-01629,2025-12-14,Entertainment District,Post-visit survey,1,Terrible shows. Staff seemed overwhelmed and unhelpful.,Entry,negative,entertainment_quality
+FB-01630,2025-12-14,Entertainment District,Frontline report,2,staff attitude was poor. Waited too long and felt ignored.,Food and retail,negative,staff_service
+FB-01631,2025-12-14,Entertainment District,Website,5,Would definitely come back. The disabled access exceeded expectations.,Post-visit support,positive,accessibility
+FB-01632,2025-12-14,Motorsport Venue,Website,5,Love the app functionality. Made the whole visit worthwhile.,Entry,positive,digital_experience
+FB-01633,2025-12-14,Motorsport Venue,Frontline report,3,It was fine. accessibility features could be improved but acceptable.,Entry,neutral,accessibility
+FB-01634,2025-12-14,Motorsport Venue,Website,5,Five stars for digital ticket process. Keep up the good work.,Checkout,positive,ticket_scanning
+FB-01635,2025-12-15,Adventure Park,Website,5,The family had an amazing time. team helpfulness was the highlight.,Entry,positive,staff_service
+FB-01636,2025-12-15,Adventure Park,Post-visit survey,2,Unhappy with website experience. Management needs to address this.,Ticket search,negative,digital_experience
+FB-01637,2025-12-15,Adventure Park,Frontline report,1,Would not recommend based on food and drink. Below standard.,Food and retail,negative,food_quality
+FB-01638,2025-12-15,Aquatic Park,Contact center,1,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,very_negative,queue_management
+FB-01639,2025-12-15,Aquatic Park,Post-visit survey,4,Smooth experience from start to finish. attractions stood out.,Food and retail,positive,ride_experience
+FB-01640,2025-12-15,Aquatic Park,Social feedback,4,Great experience overall. Staff were helpful and staff attitude was well managed.,In-asset experience,positive,staff_service
+FB-01641,2025-12-15,Aquatic Park,Website,5,Smooth experience from start to finish. customer service stood out.,Food and retail,positive,staff_service
+FB-01642,2025-12-15,Sports Arena,Contact center,1,Unhappy with gate scanning. Management needs to address this.,Ticket search,negative,ticket_scanning
+FB-01643,2025-12-15,Entertainment District,Website,4,Really enjoyed our visit today. The safety protocols was excellent.,Entry,positive,safety
+FB-01644,2025-12-15,Entertainment District,Contact center,5,Impressive food and drink. Much better than I expected.,In-asset experience,positive,food_quality
+FB-01645,2025-12-15,Motorsport Venue,Social feedback,3,Decent visit. food quality was standard for this type of venue.,Food and retail,neutral,food_quality
+FB-01646,2025-12-15,Motorsport Venue,Post-visit survey,2,Terrible digital experience. Staff seemed overwhelmed and unhelpful.,Food and retail,negative,digital_experience
+FB-01647,2025-12-16,Adventure Park,Contact center,3,"Not bad, not great. equipment condition met basic expectations.",Discovery,neutral,facility_maintenance
+FB-01648,2025-12-16,Adventure Park,Post-visit survey,1,Terrible performances. Staff seemed overwhelmed and unhelpful.,Exit,negative,entertainment_quality
+FB-01649,2025-12-16,Aquatic Park,Contact center,5,Impressive customer service. Much better than I expected.,Food and retail,positive,staff_service
+FB-01650,2025-12-16,Aquatic Park,Frontline report,2,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01651,2025-12-16,Aquatic Park,Contact center,1,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Arrival,very_negative,queue_management
+FB-01652,2025-12-16,Aquatic Park,Website,5,Fantastic day out. Everything was clean and performances was brilliant.,In-asset experience,positive,entertainment_quality
+FB-01653,2025-12-16,Sports Arena,Social feedback,3,Average experience. The safety standards was okay but nothing special.,Upgrade and upsell,neutral,safety
+FB-01654,2025-12-16,Entertainment District,Frontline report,3,It was fine. digital ticket process could be improved but acceptable.,In-asset experience,neutral,ticket_scanning
+FB-01655,2025-12-16,Entertainment District,Contact center,5,Five stars for app functionality. Keep up the good work.,In-asset experience,positive,digital_experience
+FB-01656,2025-12-16,Entertainment District,Post-visit survey,5,The family had an amazing time. ticket scanning was the highlight.,Upgrade and upsell,positive,ticket_scanning
+FB-01657,2025-12-16,Motorsport Venue,Social feedback,3,Average experience. The facility cleanliness was okay but nothing special.,Entry,neutral,cleanliness
+FB-01658,2025-12-16,Motorsport Venue,Frontline report,4,Love the accessibility. Made the whole visit worthwhile.,Food and retail,positive,accessibility
+FB-01659,2025-12-16,Motorsport Venue,Website,4,Five stars for accessibility features. Keep up the good work.,In-asset experience,positive,accessibility
+FB-01660,2025-12-17,Adventure Park,Social feedback,5,Five stars for staff attitude. Keep up the good work.,Exit,positive,staff_service
+FB-01661,2025-12-17,Adventure Park,Contact center,1,Unhappy with security presence. Management needs to address this.,Exit,negative,safety
+FB-01662,2025-12-17,Adventure Park,Post-visit survey,4,Great experience overall. Staff were helpful and flow management was well managed.,Upgrade and upsell,positive,queue_management
+FB-01663,2025-12-17,Adventure Park,Website,3,Average experience. The food and drink was okay but nothing special.,Arrival,neutral,food_quality
+FB-01664,2025-12-17,Aquatic Park,Post-visit survey,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,negative,queue_management
+FB-01665,2025-12-17,Aquatic Park,Contact center,3,Unhappy with what you get for the price. Management needs to address this.,Upgrade and upsell,negative,value_for_money
+FB-01666,2025-12-17,Aquatic Park,Website,4,Love the team helpfulness. Made the whole visit worthwhile.,Food and retail,positive,staff_service
+FB-01667,2025-12-17,Aquatic Park,Contact center,2,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Entry,negative,queue_management
+FB-01668,2025-12-17,Aquatic Park,Frontline report,1,Scanning technology is outdated and unreliable. Causing massive bottlenecks.,Entry,negative,ticket_scanning
+FB-01669,2025-12-17,Aquatic Park,Mobile application,1,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Arrival,very_negative,queue_management
+FB-01670,2025-12-17,Sports Arena,Frontline report,3,It was fine. equipment condition could be improved but acceptable.,Discovery,neutral,facility_maintenance
+FB-01671,2025-12-17,Sports Arena,Contact center,1,ride experience was poor. Waited too long and felt ignored.,In-asset experience,negative,ride_experience
+FB-01672,2025-12-17,Sports Arena,Contact center,2,Would not recommend based on tidiness. Below standard.,Entry,negative,cleanliness
+FB-01673,2025-12-17,Entertainment District,Social feedback,3,Decent visit. pricing was standard for this type of venue.,Food and retail,neutral,value_for_money
+FB-01674,2025-12-17,Entertainment District,Social feedback,3,Reasonable overall. online booking needs a bit of attention.,Discovery,neutral,digital_experience
+FB-01675,2025-12-17,Entertainment District,Social feedback,5,Five stars for entry technology. Keep up the good work.,Entry,positive,ticket_scanning
+FB-01676,2025-12-17,Motorsport Venue,Website,4,Pleasantly surprised by tidiness. Will recommend to friends.,Checkout,positive,cleanliness
+FB-01677,2025-12-17,Motorsport Venue,Contact center,5,Impressive app functionality. Much better than I expected.,In-asset experience,positive,digital_experience
+FB-01678,2025-12-17,Motorsport Venue,Social feedback,5,The family had an amazing time. infrastructure was the highlight.,Arrival,positive,facility_maintenance
+FB-01679,2025-12-18,Adventure Park,Social feedback,5,The family had an amazing time. entertainment quality was the highlight.,Exit,positive,entertainment_quality
+FB-01680,2025-12-18,Adventure Park,Post-visit survey,4,Five stars for main activities. Keep up the good work.,Entry,positive,ride_experience
+FB-01681,2025-12-18,Aquatic Park,Contact center,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01682,2025-12-18,Aquatic Park,Frontline report,1,The sheer length of the queue put us off before we even got inside.,Arrival,very_negative,queue_management
+FB-01683,2025-12-18,Aquatic Park,Website,3,"Not bad, not great. customer service met basic expectations.",Entry,neutral,staff_service
+FB-01684,2025-12-18,Sports Arena,Frontline report,5,Impressive customer service. Much better than I expected.,Post-visit support,positive,staff_service
+FB-01685,2025-12-18,Sports Arena,Social feedback,3,Average experience. The queue times was okay but nothing special.,Ticket search,neutral,queue_management
+FB-01686,2025-12-18,Sports Arena,Social feedback,1,Unhappy with facility cleanliness. Management needs to address this.,Exit,negative,cleanliness
+FB-01687,2025-12-18,Entertainment District,Social feedback,4,Great experience overall. Staff were helpful and ride experience was well managed.,Upgrade and upsell,positive,ride_experience
+FB-01688,2025-12-18,Entertainment District,Mobile application,1,Shocking entertainment quality. Never experienced anything like it.,Discovery,negative,entertainment_quality
+FB-01689,2025-12-18,Entertainment District,Mobile application,3,"Not bad, not great. entry technology met basic expectations.",Discovery,neutral,ticket_scanning
+FB-01690,2025-12-18,Entertainment District,Frontline report,5,Would definitely come back. The what you get for the price exceeded expectations.,Checkout,positive,value_for_money
+FB-01691,2025-12-18,Motorsport Venue,Social feedback,4,Really enjoyed our visit today. The app functionality was excellent.,Upgrade and upsell,positive,digital_experience
+FB-01692,2025-12-18,Motorsport Venue,Contact center,5,Really enjoyed our visit today. The flow management was excellent.,Food and retail,positive,queue_management
+FB-01693,2025-12-19,Adventure Park,Post-visit survey,4,Great experience overall. Staff were helpful and infrastructure was well managed.,Post-visit support,positive,facility_maintenance
+FB-01694,2025-12-19,Adventure Park,Mobile application,4,The family had an amazing time. safety measures was the highlight.,Checkout,positive,safety
+FB-01695,2025-12-19,Adventure Park,Frontline report,5,Love the infrastructure. Made the whole visit worthwhile.,Food and retail,positive,facility_maintenance
+FB-01696,2025-12-19,Adventure Park,Post-visit survey,5,The family had an amazing time. ticket scanning was the highlight.,Arrival,positive,ticket_scanning
+FB-01697,2025-12-19,Aquatic Park,Mobile application,2,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Entry,negative,queue_management
+FB-01698,2025-12-19,Aquatic Park,Post-visit survey,3,Decent visit. tidiness was standard for this type of venue.,Upgrade and upsell,neutral,cleanliness
+FB-01699,2025-12-19,Aquatic Park,Post-visit survey,5,The family had an amazing time. ride experience was the highlight.,In-asset experience,positive,ride_experience
+FB-01700,2025-12-19,Aquatic Park,Contact center,2,Staff at entry looked bored while guests were visibly frustrated.,In-asset experience,negative,staff_service
+FB-01701,2025-12-19,Aquatic Park,Frontline report,2,The scanning equipment is clearly broken. Staff had to manually enter every ticket.,Entry,negative,ticket_scanning
+FB-01702,2025-12-19,Sports Arena,Contact center,1,Disappointed with hygiene standards. Expected much better.,Checkout,negative,cleanliness
+FB-01703,2025-12-19,Entertainment District,Contact center,5,Smooth experience from start to finish. attractions stood out.,Arrival,positive,ride_experience
+FB-01704,2025-12-19,Entertainment District,Social feedback,4,Would definitely come back. The what you get for the price exceeded expectations.,In-asset experience,positive,value_for_money
+FB-01705,2025-12-19,Entertainment District,Mobile application,4,Pleasantly surprised by customer service. Will recommend to friends.,Food and retail,positive,staff_service
+FB-01706,2025-12-19,Entertainment District,Frontline report,4,Would definitely come back. The online booking exceeded expectations.,Exit,positive,digital_experience
+FB-01707,2025-12-19,Motorsport Venue,Social feedback,3,"Not bad, not great. queue organization met basic expectations.",Checkout,neutral,queue_management
+FB-01708,2025-12-19,Motorsport Venue,Mobile application,3,It was fine. value for money could be improved but acceptable.,Post-visit support,neutral,value_for_money
+FB-01709,2025-12-20,Adventure Park,Social feedback,2,The cost let the whole visit down. Frustrating experience.,Exit,negative,value_for_money
+FB-01710,2025-12-20,Adventure Park,Post-visit survey,2,Disappointed with digital ticket process. Expected much better.,Arrival,negative,ticket_scanning
+FB-01711,2025-12-20,Adventure Park,Contact center,4,Love the safety measures. Made the whole visit worthwhile.,Exit,positive,safety
+FB-01712,2025-12-20,Adventure Park,Mobile application,2,Shocking pricing. Never experienced anything like it.,Checkout,negative,value_for_money
+FB-01713,2025-12-20,Aquatic Park,Post-visit survey,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,negative,queue_management
+FB-01714,2025-12-20,Aquatic Park,Website,2,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Entry,negative,queue_management
+FB-01715,2025-12-20,Aquatic Park,Contact center,2,Entry team seemed understaffed and overwhelmed. No manager visible.,In-asset experience,negative,staff_service
+FB-01716,2025-12-20,Aquatic Park,Mobile application,3,Lost my basket twice during checkout. The website is not fit for purpose.,Ticket search,negative,digital_experience
+FB-01717,2025-12-20,Sports Arena,Social feedback,2,Shocking restaurant experience. Never experienced anything like it.,Food and retail,negative,food_quality
+FB-01718,2025-12-20,Sports Arena,Contact center,4,Great experience overall. Staff were helpful and main activities was well managed.,Exit,positive,ride_experience
+FB-01719,2025-12-20,Sports Arena,Contact center,5,Fantastic day out. Everything was clean and cleanliness was brilliant.,Food and retail,positive,cleanliness
+FB-01720,2025-12-20,Entertainment District,Frontline report,2,accessibility was poor. Waited too long and felt ignored.,Arrival,negative,accessibility
+FB-01721,2025-12-20,Entertainment District,Frontline report,3,Reasonable overall. inclusive facilities needs a bit of attention.,Ticket search,neutral,accessibility
+FB-01722,2025-12-20,Entertainment District,Website,5,Pleasantly surprised by inclusive facilities. Will recommend to friends.,Food and retail,positive,accessibility
+FB-01723,2025-12-20,Motorsport Venue,Post-visit survey,3,Reasonable overall. infrastructure needs a bit of attention.,Checkout,neutral,facility_maintenance
+FB-01724,2025-12-20,Motorsport Venue,Website,4,The family had an amazing time. infrastructure was the highlight.,Checkout,positive,facility_maintenance
+FB-01725,2025-12-21,Adventure Park,Frontline report,5,Fantastic day out. Everything was clean and cleanliness was brilliant.,Checkout,positive,cleanliness
+FB-01726,2025-12-21,Adventure Park,Social feedback,5,Pleasantly surprised by ride experience. Will recommend to friends.,Upgrade and upsell,positive,ride_experience
+FB-01727,2025-12-21,Adventure Park,Social feedback,2,Would not recommend based on digital experience. Below standard.,In-asset experience,negative,digital_experience
+FB-01728,2025-12-21,Adventure Park,Website,5,Pleasantly surprised by infrastructure. Will recommend to friends.,Ticket search,positive,facility_maintenance
+FB-01729,2025-12-21,Aquatic Park,Contact center,2,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Arrival,negative,queue_management
+FB-01730,2025-12-21,Aquatic Park,Social feedback,2,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-01731,2025-12-21,Aquatic Park,Mobile application,5,Love the team helpfulness. Made the whole visit worthwhile.,Food and retail,positive,staff_service
+FB-01732,2025-12-21,Aquatic Park,Website,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-01733,2025-12-21,Sports Arena,Frontline report,5,Smooth experience from start to finish. cleanliness stood out.,Arrival,positive,cleanliness
+FB-01734,2025-12-21,Sports Arena,Post-visit survey,3,Average experience. The shows was okay but nothing special.,Checkout,neutral,entertainment_quality
+FB-01735,2025-12-21,Sports Arena,Website,5,The family had an amazing time. what you get for the price was the highlight.,Exit,positive,value_for_money
+FB-01736,2025-12-21,Entertainment District,Contact center,3,Reasonable overall. attractions needs a bit of attention.,Ticket search,neutral,ride_experience
+FB-01737,2025-12-21,Entertainment District,Post-visit survey,5,Impressive ticket scanning. Much better than I expected.,Upgrade and upsell,positive,ticket_scanning
+FB-01738,2025-12-21,Entertainment District,Post-visit survey,2,Terrible main activities. Staff seemed overwhelmed and unhelpful.,Discovery,negative,ride_experience
+FB-01739,2025-12-21,Entertainment District,Mobile application,3,"Not bad, not great. facility condition met basic expectations.",Arrival,neutral,facility_maintenance
+FB-01740,2025-12-21,Motorsport Venue,Frontline report,5,Impressive flow management. Much better than I expected.,Exit,positive,queue_management
+FB-01741,2025-12-21,Motorsport Venue,Frontline report,3,Decent visit. shows was standard for this type of venue.,Upgrade and upsell,neutral,entertainment_quality
+FB-01742,2025-12-21,Motorsport Venue,Social feedback,3,"Not bad, not great. safety protocols met basic expectations.",In-asset experience,neutral,safety
+FB-01743,2025-12-22,Adventure Park,Post-visit survey,3,Reasonable overall. attractions needs a bit of attention.,Entry,neutral,ride_experience
+FB-01744,2025-12-22,Adventure Park,Contact center,3,Decent visit. facility condition was standard for this type of venue.,In-asset experience,neutral,facility_maintenance
+FB-01745,2025-12-22,Aquatic Park,Frontline report,5,Great experience overall. Staff were helpful and attractions was well managed.,In-asset experience,positive,ride_experience
+FB-01746,2025-12-22,Aquatic Park,Mobile application,3,The equipment condition let the whole visit down. Frustrating experience.,Exit,negative,facility_maintenance
+FB-01747,2025-12-22,Aquatic Park,Mobile application,1,Staff struggled with the scanner for five minutes before letting us through manually.,Entry,negative,ticket_scanning
+FB-01748,2025-12-22,Aquatic Park,Frontline report,4,Fantastic day out. Everything was clean and shows was brilliant.,Food and retail,positive,entertainment_quality
+FB-01749,2025-12-22,Aquatic Park,Contact center,3,Error messages during checkout with no explanation. Very frustrating.,Ticket search,negative,digital_experience
+FB-01750,2025-12-22,Sports Arena,Frontline report,4,Great experience overall. Staff were helpful and security presence was well managed.,Checkout,positive,safety
+FB-01751,2025-12-22,Sports Arena,Post-visit survey,1,pricing was poor. Waited too long and felt ignored.,Entry,negative,value_for_money
+FB-01752,2025-12-22,Sports Arena,Social feedback,5,Pleasantly surprised by flow management. Will recommend to friends.,Checkout,positive,queue_management
+FB-01753,2025-12-22,Entertainment District,Post-visit survey,4,Impressive ride experience. Much better than I expected.,Ticket search,positive,ride_experience
+FB-01754,2025-12-22,Entertainment District,Mobile application,4,Five stars for cost. Keep up the good work.,Arrival,positive,value_for_money
+FB-01755,2025-12-22,Entertainment District,Website,5,Love the cost. Made the whole visit worthwhile.,Upgrade and upsell,positive,value_for_money
+FB-01756,2025-12-22,Motorsport Venue,Post-visit survey,5,Fantastic day out. Everything was clean and app functionality was brilliant.,Post-visit support,positive,digital_experience
+FB-01757,2025-12-23,Adventure Park,Post-visit survey,4,Great experience overall. Staff were helpful and customer service was well managed.,Food and retail,positive,staff_service
+FB-01758,2025-12-23,Adventure Park,Frontline report,3,Decent visit. security presence was standard for this type of venue.,Ticket search,neutral,safety
+FB-01759,2025-12-23,Adventure Park,Post-visit survey,1,Unhappy with staff attitude. Management needs to address this.,Upgrade and upsell,negative,staff_service
+FB-01760,2025-12-23,Adventure Park,Frontline report,3,Reasonable overall. performances needs a bit of attention.,Food and retail,neutral,entertainment_quality
+FB-01761,2025-12-23,Aquatic Park,Social feedback,2,Took nearly half an hour from joining the queue to entering. Kids were crying.,Arrival,negative,queue_management
+FB-01762,2025-12-23,Aquatic Park,Mobile application,3,Reasonable overall. queue times needs a bit of attention.,In-asset experience,neutral,queue_management
+FB-01763,2025-12-23,Aquatic Park,Website,5,The family had an amazing time. live entertainment was the highlight.,In-asset experience,positive,entertainment_quality
+FB-01764,2025-12-23,Sports Arena,Social feedback,5,Love the ticket scanning. Made the whole visit worthwhile.,Upgrade and upsell,positive,ticket_scanning
+FB-01765,2025-12-23,Sports Arena,Contact center,4,Impressive gate scanning. Much better than I expected.,Arrival,positive,ticket_scanning
+FB-01766,2025-12-23,Entertainment District,Post-visit survey,4,Love the app functionality. Made the whole visit worthwhile.,Ticket search,positive,digital_experience
+FB-01767,2025-12-23,Entertainment District,Post-visit survey,4,The family had an amazing time. restaurant experience was the highlight.,Post-visit support,positive,food_quality
+FB-01768,2025-12-23,Entertainment District,Social feedback,3,Average experience. The facility cleanliness was okay but nothing special.,Food and retail,neutral,cleanliness
+FB-01769,2025-12-23,Entertainment District,Post-visit survey,5,Would definitely come back. The ticket scanning exceeded expectations.,Arrival,positive,ticket_scanning
+FB-01770,2025-12-23,Motorsport Venue,Post-visit survey,3,It was fine. maintenance standards could be improved but acceptable.,Checkout,neutral,facility_maintenance
+FB-01771,2025-12-24,Adventure Park,Mobile application,1,accessibility features ruined our day. Very poor planning.,Checkout,negative,accessibility
+FB-01772,2025-12-24,Adventure Park,Social feedback,1,Shocking food quality. Never experienced anything like it.,Discovery,negative,food_quality
+FB-01773,2025-12-24,Adventure Park,Mobile application,4,Smooth experience from start to finish. safety measures stood out.,Discovery,positive,safety
+FB-01774,2025-12-24,Aquatic Park,Website,1,"Queue management is non-existent here. No staff directing, no communication on wait times.",Arrival,very_negative,queue_management
+FB-01775,2025-12-24,Aquatic Park,Frontline report,1,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,very_negative,queue_management
+FB-01776,2025-12-24,Aquatic Park,Contact center,2,The sheer length of the queue put us off before we even got inside.,Arrival,negative,queue_management
+FB-01777,2025-12-24,Sports Arena,Social feedback,4,Great experience overall. Staff were helpful and cleanliness was well managed.,Upgrade and upsell,positive,cleanliness
+FB-01778,2025-12-24,Entertainment District,Mobile application,1,Unhappy with entertainment offerings. Management needs to address this.,Exit,negative,ride_experience
+FB-01779,2025-12-24,Entertainment District,Contact center,1,Shocking entry technology. Never experienced anything like it.,Upgrade and upsell,negative,ticket_scanning
+FB-01780,2025-12-24,Entertainment District,Frontline report,3,Reasonable overall. queue organization needs a bit of attention.,Post-visit support,neutral,queue_management
+FB-01781,2025-12-24,Entertainment District,Social feedback,3,"Not bad, not great. cost met basic expectations.",In-asset experience,neutral,value_for_money
+FB-01782,2025-12-24,Motorsport Venue,Contact center,2,Shocking digital experience. Never experienced anything like it.,Ticket search,negative,digital_experience
+FB-01783,2025-12-24,Motorsport Venue,Post-visit survey,3,Average experience. The staff attitude was okay but nothing special.,Exit,neutral,staff_service
+FB-01784,2025-12-24,Motorsport Venue,Mobile application,1,The what you get for the price let the whole visit down. Frustrating experience.,In-asset experience,negative,value_for_money
+FB-01785,2025-12-25,Adventure Park,Website,5,Fantastic day out. Everything was clean and gate scanning was brilliant.,Upgrade and upsell,positive,ticket_scanning
+FB-01786,2025-12-25,Adventure Park,Frontline report,3,Average experience. The ticket scanning was okay but nothing special.,Food and retail,neutral,ticket_scanning
+FB-01787,2025-12-25,Adventure Park,Mobile application,4,Smooth experience from start to finish. customer service stood out.,Discovery,positive,staff_service
+FB-01788,2025-12-25,Aquatic Park,Post-visit survey,3,Average experience. The shows was okay but nothing special.,Ticket search,neutral,entertainment_quality
+FB-01789,2025-12-25,Aquatic Park,Website,3,Error messages during checkout with no explanation. Very frustrating.,Checkout,negative,digital_experience
+FB-01790,2025-12-25,Aquatic Park,Social feedback,2,No proactive communication from staff about wait times or issues.,Entry,negative,staff_service
+FB-01791,2025-12-25,Sports Arena,Website,4,Five stars for maintenance standards. Keep up the good work.,Discovery,positive,facility_maintenance
+FB-01792,2025-12-25,Entertainment District,Website,5,Fantastic day out. Everything was clean and disabled access was brilliant.,In-asset experience,positive,accessibility
+FB-01793,2025-12-25,Entertainment District,Frontline report,5,Fantastic day out. Everything was clean and food quality was brilliant.,Ticket search,positive,food_quality
+FB-01794,2025-12-25,Entertainment District,Mobile application,5,Love the security presence. Made the whole visit worthwhile.,Checkout,positive,safety
+FB-01795,2025-12-25,Entertainment District,Contact center,4,Pleasantly surprised by facility condition. Will recommend to friends.,In-asset experience,positive,facility_maintenance
+FB-01796,2025-12-25,Motorsport Venue,Frontline report,3,Average experience. The safety standards was okay but nothing special.,Post-visit support,neutral,safety
+FB-01797,2025-12-25,Motorsport Venue,Contact center,3,Decent visit. digital experience was standard for this type of venue.,Ticket search,neutral,digital_experience
+FB-01798,2025-12-25,Motorsport Venue,Social feedback,4,Five stars for cost. Keep up the good work.,Food and retail,positive,value_for_money
+FB-01799,2025-12-26,Adventure Park,Website,5,Pleasantly surprised by dining options. Will recommend to friends.,In-asset experience,positive,food_quality
+FB-01800,2025-12-26,Adventure Park,Frontline report,4,Smooth experience from start to finish. accessibility stood out.,Arrival,positive,accessibility
+FB-01801,2025-12-26,Aquatic Park,Contact center,1,The sheer length of the queue put us off before we even got inside.,Entry,very_negative,queue_management
+FB-01802,2025-12-26,Aquatic Park,Post-visit survey,2,Scanner rejected my valid ticket twice. Very stressful with kids waiting.,Entry,negative,ticket_scanning
+FB-01803,2025-12-26,Aquatic Park,Social feedback,1,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Arrival,very_negative,queue_management
+FB-01804,2025-12-26,Sports Arena,Social feedback,3,It was fine. ride experience could be improved but acceptable.,Checkout,neutral,ride_experience
+FB-01805,2025-12-26,Entertainment District,Mobile application,4,Would definitely come back. The ticket scanning exceeded expectations.,Post-visit support,positive,ticket_scanning
+FB-01806,2025-12-26,Entertainment District,Website,4,Great experience overall. Staff were helpful and inclusive facilities was well managed.,Ticket search,positive,accessibility
+FB-01807,2025-12-26,Motorsport Venue,Website,5,Love the gate scanning. Made the whole visit worthwhile.,Checkout,positive,ticket_scanning
+FB-01808,2025-12-27,Adventure Park,Contact center,1,Terrible disabled access. Staff seemed overwhelmed and unhelpful.,Checkout,negative,accessibility
+FB-01809,2025-12-27,Adventure Park,Contact center,5,Five stars for entry technology. Keep up the good work.,Checkout,positive,ticket_scanning
+FB-01810,2025-12-27,Adventure Park,Mobile application,4,Love the website experience. Made the whole visit worthwhile.,In-asset experience,positive,digital_experience
+FB-01811,2025-12-27,Aquatic Park,Social feedback,3,Decent visit. safety protocols was standard for this type of venue.,Exit,neutral,safety
+FB-01812,2025-12-27,Aquatic Park,Mobile application,3,Shocking infrastructure. Never experienced anything like it.,In-asset experience,negative,facility_maintenance
+FB-01813,2025-12-27,Aquatic Park,Mobile application,2,Took nearly half an hour from joining the queue to entering. Kids were crying.,Arrival,negative,queue_management
+FB-01814,2025-12-27,Aquatic Park,Frontline report,1,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-01815,2025-12-27,Aquatic Park,Frontline report,2,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Arrival,negative,queue_management
+FB-01816,2025-12-27,Sports Arena,Post-visit survey,4,Would definitely come back. The customer service exceeded expectations.,Food and retail,positive,staff_service
+FB-01817,2025-12-27,Entertainment District,Website,5,The family had an amazing time. entertainment offerings was the highlight.,In-asset experience,positive,ride_experience
+FB-01818,2025-12-27,Entertainment District,Post-visit survey,4,Love the safety measures. Made the whole visit worthwhile.,Entry,positive,safety
+FB-01819,2025-12-27,Entertainment District,Contact center,2,website experience ruined our day. Very poor planning.,Post-visit support,negative,digital_experience
+FB-01820,2025-12-27,Motorsport Venue,Social feedback,4,Would definitely come back. The ride experience exceeded expectations.,Discovery,positive,ride_experience
+FB-01821,2025-12-27,Motorsport Venue,Frontline report,4,The family had an amazing time. maintenance standards was the highlight.,Checkout,positive,facility_maintenance
+FB-01822,2025-12-28,Adventure Park,Mobile application,4,Five stars for staff attitude. Keep up the good work.,Checkout,positive,staff_service
+FB-01823,2025-12-28,Adventure Park,Frontline report,3,"Not bad, not great. gate scanning met basic expectations.",Discovery,neutral,ticket_scanning
+FB-01824,2025-12-28,Aquatic Park,Social feedback,1,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-01825,2025-12-28,Aquatic Park,Website,2,The sheer length of the queue put us off before we even got inside.,Entry,negative,queue_management
+FB-01826,2025-12-28,Aquatic Park,Website,2,The sheer length of the queue put us off before we even got inside.,Arrival,negative,queue_management
+FB-01827,2025-12-28,Aquatic Park,Social feedback,5,Love the shows. Made the whole visit worthwhile.,In-asset experience,positive,entertainment_quality
+FB-01828,2025-12-28,Sports Arena,Social feedback,4,Impressive inclusive facilities. Much better than I expected.,Entry,positive,accessibility
+FB-01829,2025-12-28,Sports Arena,Contact center,5,Would definitely come back. The food quality exceeded expectations.,Exit,positive,food_quality
+FB-01830,2025-12-28,Sports Arena,Social feedback,5,Great experience overall. Staff were helpful and queue organization was well managed.,Ticket search,positive,queue_management
+FB-01831,2025-12-28,Entertainment District,Post-visit survey,5,Great experience overall. Staff were helpful and tidiness was well managed.,Food and retail,positive,cleanliness
+FB-01832,2025-12-28,Entertainment District,Website,4,Would definitely come back. The facility cleanliness exceeded expectations.,Arrival,positive,cleanliness
+FB-01833,2025-12-28,Motorsport Venue,Post-visit survey,3,It was fine. safety standards could be improved but acceptable.,Ticket search,neutral,safety
+FB-01834,2025-12-29,Adventure Park,Website,5,Five stars for safety standards. Keep up the good work.,Exit,positive,safety
+FB-01835,2025-12-29,Adventure Park,Social feedback,3,Decent visit. shows was standard for this type of venue.,Exit,neutral,entertainment_quality
+FB-01836,2025-12-29,Adventure Park,Website,1,Unhappy with infrastructure. Management needs to address this.,Upgrade and upsell,negative,facility_maintenance
+FB-01837,2025-12-29,Adventure Park,Contact center,4,Love the infrastructure. Made the whole visit worthwhile.,Food and retail,positive,facility_maintenance
+FB-01838,2025-12-29,Aquatic Park,Contact center,1,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-01839,2025-12-29,Aquatic Park,Post-visit survey,2,Nobody seemed to care about the queue length. Staff were just standing around.,Entry,negative,staff_service
+FB-01840,2025-12-29,Aquatic Park,Frontline report,5,Smooth experience from start to finish. main activities stood out.,Food and retail,positive,ride_experience
+FB-01841,2025-12-29,Aquatic Park,Frontline report,3,Decent visit. cost was standard for this type of venue.,Post-visit support,neutral,value_for_money
+FB-01842,2025-12-29,Sports Arena,Post-visit survey,3,Average experience. The infrastructure was okay but nothing special.,Ticket search,neutral,facility_maintenance
+FB-01843,2025-12-29,Sports Arena,Website,2,Disappointed with maintenance standards. Expected much better.,Ticket search,negative,facility_maintenance
+FB-01844,2025-12-29,Sports Arena,Contact center,5,Smooth experience from start to finish. team helpfulness stood out.,Discovery,positive,staff_service
+FB-01845,2025-12-29,Entertainment District,Social feedback,5,Love the attractions. Made the whole visit worthwhile.,Entry,positive,ride_experience
+FB-01846,2025-12-29,Entertainment District,Mobile application,3,It was fine. shows could be improved but acceptable.,Exit,neutral,entertainment_quality
+FB-01847,2025-12-29,Motorsport Venue,Mobile application,5,Love the waiting experience. Made the whole visit worthwhile.,Entry,positive,queue_management
+FB-01848,2025-12-30,Adventure Park,Website,5,Impressive dining options. Much better than I expected.,Food and retail,positive,food_quality
+FB-01849,2025-12-30,Adventure Park,Website,2,Disappointed with disabled access. Expected much better.,Arrival,negative,accessibility
+FB-01850,2025-12-30,Aquatic Park,Contact center,1,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Arrival,very_negative,queue_management
+FB-01851,2025-12-30,Aquatic Park,Social feedback,1,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01852,2025-12-30,Aquatic Park,Social feedback,2,Terrible equipment condition. Staff seemed overwhelmed and unhelpful.,Discovery,negative,facility_maintenance
+FB-01853,2025-12-30,Aquatic Park,Contact center,3,It was fine. cost could be improved but acceptable.,Arrival,neutral,value_for_money
+FB-01854,2025-12-30,Aquatic Park,Website,1,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Entry,very_negative,queue_management
+FB-01855,2025-12-30,Sports Arena,Website,4,Smooth experience from start to finish. equipment condition stood out.,Exit,positive,facility_maintenance
+FB-01856,2025-12-30,Entertainment District,Social feedback,3,Average experience. The dining options was okay but nothing special.,Food and retail,neutral,food_quality
+FB-01857,2025-12-30,Entertainment District,Social feedback,5,Pleasantly surprised by accessibility. Will recommend to friends.,In-asset experience,positive,accessibility
+FB-01858,2025-12-30,Entertainment District,Social feedback,5,Great experience overall. Staff were helpful and queue organization was well managed.,Upgrade and upsell,positive,queue_management
+FB-01859,2025-12-30,Entertainment District,Contact center,4,The family had an amazing time. maintenance standards was the highlight.,Ticket search,positive,facility_maintenance
+FB-01860,2025-12-30,Motorsport Venue,Website,4,Love the equipment condition. Made the whole visit worthwhile.,Checkout,positive,facility_maintenance
+FB-01861,2025-12-30,Motorsport Venue,Website,5,Smooth experience from start to finish. attractions stood out.,Post-visit support,positive,ride_experience
+FB-01862,2025-12-30,Motorsport Venue,Frontline report,1,Would not recommend based on tidiness. Below standard.,Arrival,negative,cleanliness
+FB-01863,2025-12-31,Adventure Park,Social feedback,5,Pleasantly surprised by disabled access. Will recommend to friends.,Checkout,positive,accessibility
+FB-01864,2025-12-31,Adventure Park,Social feedback,5,Fantastic day out. Everything was clean and equipment condition was brilliant.,Checkout,positive,facility_maintenance
+FB-01865,2025-12-31,Aquatic Park,Social feedback,1,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Arrival,very_negative,queue_management
+FB-01866,2025-12-31,Aquatic Park,Website,2,Terrible equipment condition. Staff seemed overwhelmed and unhelpful.,Discovery,negative,facility_maintenance
+FB-01867,2025-12-31,Aquatic Park,Contact center,3,Error messages during checkout with no explanation. Very frustrating.,Ticket search,negative,digital_experience
+FB-01868,2025-12-31,Aquatic Park,Frontline report,2,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Entry,negative,queue_management
+FB-01869,2025-12-31,Sports Arena,Post-visit survey,4,Great experience overall. Staff were helpful and attractions was well managed.,Entry,positive,ride_experience
+FB-01870,2025-12-31,Sports Arena,Frontline report,2,Disappointed with performances. Expected much better.,Exit,negative,entertainment_quality
+FB-01871,2025-12-31,Sports Arena,Website,1,website experience ruined our day. Very poor planning.,Arrival,negative,digital_experience
+FB-01872,2025-12-31,Entertainment District,Frontline report,4,Fantastic day out. Everything was clean and hygiene standards was brilliant.,Checkout,positive,cleanliness
+FB-01873,2025-12-31,Entertainment District,Post-visit survey,1,Terrible ride experience. Staff seemed overwhelmed and unhelpful.,Post-visit support,negative,ride_experience
+FB-01874,2025-12-31,Entertainment District,Contact center,5,Would definitely come back. The customer service exceeded expectations.,Arrival,positive,staff_service
+FB-01875,2025-12-31,Entertainment District,Contact center,3,"Not bad, not great. facility cleanliness met basic expectations.",Exit,neutral,cleanliness
+FB-01876,2025-12-31,Motorsport Venue,Website,4,Smooth experience from start to finish. entry technology stood out.,Food and retail,positive,ticket_scanning
+FB-01877,2026-01-01,Adventure Park,Contact center,5,Five stars for safety measures. Keep up the good work.,In-asset experience,positive,safety
+FB-01878,2026-01-01,Adventure Park,Mobile application,5,Five stars for staff attitude. Keep up the good work.,Post-visit support,positive,staff_service
+FB-01879,2026-01-01,Adventure Park,Contact center,4,The family had an amazing time. entertainment quality was the highlight.,Checkout,positive,entertainment_quality
+FB-01880,2026-01-01,Aquatic Park,Frontline report,2,Asked for help with the scanner and was told to wait. No urgency from anyone.,In-asset experience,negative,staff_service
+FB-01881,2026-01-01,Aquatic Park,Social feedback,5,The family had an amazing time. live entertainment was the highlight.,In-asset experience,positive,entertainment_quality
+FB-01882,2026-01-01,Aquatic Park,Frontline report,1,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Entry,very_negative,queue_management
+FB-01883,2026-01-01,Aquatic Park,Mobile application,4,The family had an amazing time. main activities was the highlight.,Food and retail,positive,ride_experience
+FB-01884,2026-01-01,Aquatic Park,Social feedback,2,QR code wouldn't scan. Tried four different staff members before it worked.,Entry,negative,ticket_scanning
+FB-01885,2026-01-01,Sports Arena,Contact center,1,infrastructure was poor. Waited too long and felt ignored.,Ticket search,negative,facility_maintenance
+FB-01886,2026-01-01,Sports Arena,Social feedback,5,The family had an amazing time. disabled access was the highlight.,Ticket search,positive,accessibility
+FB-01887,2026-01-01,Sports Arena,Post-visit survey,4,Really enjoyed our visit today. The what you get for the price was excellent.,Discovery,positive,value_for_money
+FB-01888,2026-01-01,Entertainment District,Frontline report,5,Love the accessibility features. Made the whole visit worthwhile.,Discovery,positive,accessibility
+FB-01889,2026-01-01,Entertainment District,Post-visit survey,4,Impressive entry technology. Much better than I expected.,Exit,positive,ticket_scanning
+FB-01890,2026-01-01,Motorsport Venue,Social feedback,5,The family had an amazing time. website experience was the highlight.,Entry,positive,digital_experience
+FB-01891,2026-01-02,Adventure Park,Contact center,4,Great experience overall. Staff were helpful and customer service was well managed.,Post-visit support,positive,staff_service
+FB-01892,2026-01-02,Adventure Park,Mobile application,3,"Not bad, not great. digital experience met basic expectations.",Food and retail,neutral,digital_experience
+FB-01893,2026-01-02,Aquatic Park,Mobile application,2,Scanning technology is outdated and unreliable. Causing massive bottlenecks.,Entry,negative,ticket_scanning
+FB-01894,2026-01-02,Aquatic Park,Post-visit survey,3,It was fine. accessibility features could be improved but acceptable.,Checkout,neutral,accessibility
+FB-01895,2026-01-02,Aquatic Park,Social feedback,3,"Not bad, not great. ride experience met basic expectations.",Discovery,neutral,ride_experience
+FB-01896,2026-01-02,Sports Arena,Frontline report,3,"Not bad, not great. team helpfulness met basic expectations.",Ticket search,neutral,staff_service
+FB-01897,2026-01-02,Entertainment District,Website,4,Smooth experience from start to finish. shows stood out.,In-asset experience,positive,entertainment_quality
+FB-01898,2026-01-02,Entertainment District,Frontline report,3,It was fine. customer service could be improved but acceptable.,In-asset experience,neutral,staff_service
+FB-01899,2026-01-02,Entertainment District,Mobile application,5,Great experience overall. Staff were helpful and main activities was well managed.,Food and retail,positive,ride_experience
+FB-01900,2026-01-02,Motorsport Venue,Social feedback,3,It was fine. queue times could be improved but acceptable.,Entry,neutral,queue_management
+FB-01901,2026-01-02,Motorsport Venue,Social feedback,3,Reasonable overall. what you get for the price needs a bit of attention.,Upgrade and upsell,neutral,value_for_money
+FB-01902,2026-01-03,Adventure Park,Frontline report,5,Love the attractions. Made the whole visit worthwhile.,Food and retail,positive,ride_experience
+FB-01903,2026-01-03,Adventure Park,Post-visit survey,5,Really enjoyed our visit today. The pricing was excellent.,Upgrade and upsell,positive,value_for_money
+FB-01904,2026-01-03,Adventure Park,Frontline report,4,Impressive entry technology. Much better than I expected.,Post-visit support,positive,ticket_scanning
+FB-01905,2026-01-03,Adventure Park,Contact center,4,Five stars for facility condition. Keep up the good work.,Entry,positive,facility_maintenance
+FB-01906,2026-01-03,Aquatic Park,Social feedback,3,Average experience. The cost was okay but nothing special.,Exit,neutral,value_for_money
+FB-01907,2026-01-03,Aquatic Park,Website,2,Couldn't complete my booking on mobile. Desktop worked but only just.,Checkout,negative,digital_experience
+FB-01908,2026-01-03,Aquatic Park,Post-visit survey,1,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Arrival,very_negative,queue_management
+FB-01909,2026-01-03,Aquatic Park,Frontline report,3,"Not bad, not great. performances met basic expectations.",Exit,neutral,entertainment_quality
+FB-01910,2026-01-03,Aquatic Park,Contact center,3,Decent visit. equipment condition was standard for this type of venue.,Arrival,neutral,facility_maintenance
+FB-01911,2026-01-03,Aquatic Park,Contact center,1,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Entry,very_negative,queue_management
+FB-01912,2026-01-03,Sports Arena,Frontline report,4,Really enjoyed our visit today. The restaurant experience was excellent.,Upgrade and upsell,positive,food_quality
+FB-01913,2026-01-03,Entertainment District,Social feedback,4,Five stars for online booking. Keep up the good work.,Arrival,positive,digital_experience
+FB-01914,2026-01-03,Entertainment District,Social feedback,5,Impressive food quality. Much better than I expected.,Upgrade and upsell,positive,food_quality
+FB-01915,2026-01-03,Entertainment District,Frontline report,5,Impressive flow management. Much better than I expected.,In-asset experience,positive,queue_management
+FB-01916,2026-01-03,Motorsport Venue,Mobile application,5,Pleasantly surprised by waiting experience. Will recommend to friends.,Food and retail,positive,queue_management
+FB-01917,2026-01-04,Adventure Park,Website,5,Fantastic day out. Everything was clean and food and drink was brilliant.,Exit,positive,food_quality
+FB-01918,2026-01-04,Adventure Park,Mobile application,5,Pleasantly surprised by customer service. Will recommend to friends.,Exit,positive,staff_service
+FB-01919,2026-01-04,Adventure Park,Post-visit survey,2,entertainment quality ruined our day. Very poor planning.,Arrival,negative,entertainment_quality
+FB-01920,2026-01-04,Adventure Park,Post-visit survey,5,Would definitely come back. The disabled access exceeded expectations.,Post-visit support,positive,accessibility
+FB-01921,2026-01-04,Aquatic Park,Website,5,Great experience overall. Staff were helpful and staff service was well managed.,In-asset experience,positive,staff_service
+FB-01922,2026-01-04,Aquatic Park,Mobile application,3,Average experience. The queue times was okay but nothing special.,Exit,neutral,queue_management
+FB-01923,2026-01-04,Aquatic Park,Contact center,3,Error messages during checkout with no explanation. Very frustrating.,Ticket search,negative,digital_experience
+FB-01924,2026-01-04,Aquatic Park,Website,2,"Queue management is non-existent here. No staff directing, no communication on wait times.",Arrival,negative,queue_management
+FB-01925,2026-01-04,Aquatic Park,Contact center,1,Took nearly half an hour from joining the queue to entering. Kids were crying.,Entry,very_negative,queue_management
+FB-01926,2026-01-04,Aquatic Park,Post-visit survey,1,Staff struggled with the scanner for five minutes before letting us through manually.,Entry,negative,ticket_scanning
+FB-01927,2026-01-04,Sports Arena,Contact center,4,Impressive safety measures. Much better than I expected.,Arrival,positive,safety
+FB-01928,2026-01-04,Sports Arena,Website,3,"Not bad, not great. value for money met basic expectations.",Entry,neutral,value_for_money
+FB-01929,2026-01-04,Sports Arena,Post-visit survey,5,Really enjoyed our visit today. The pricing was excellent.,Upgrade and upsell,positive,value_for_money
+FB-01930,2026-01-04,Entertainment District,Contact center,4,The family had an amazing time. facility condition was the highlight.,In-asset experience,positive,facility_maintenance
+FB-01931,2026-01-04,Entertainment District,Website,5,Fantastic day out. Everything was clean and flow management was brilliant.,Food and retail,positive,queue_management
+FB-01932,2026-01-04,Entertainment District,Post-visit survey,5,The family had an amazing time. food and drink was the highlight.,Upgrade and upsell,positive,food_quality
+FB-01933,2026-01-04,Entertainment District,Social feedback,5,Smooth experience from start to finish. queue organization stood out.,Food and retail,positive,queue_management
+FB-01934,2026-01-04,Motorsport Venue,Website,5,Love the entry technology. Made the whole visit worthwhile.,Entry,positive,ticket_scanning
+FB-01935,2026-01-04,Motorsport Venue,Contact center,5,Impressive security presence. Much better than I expected.,Post-visit support,positive,safety
+FB-01936,2026-01-05,Adventure Park,Mobile application,3,Decent visit. security presence was standard for this type of venue.,Ticket search,neutral,safety
+FB-01937,2026-01-05,Adventure Park,Mobile application,2,Terrible maintenance standards. Staff seemed overwhelmed and unhelpful.,Exit,negative,facility_maintenance
+FB-01938,2026-01-05,Adventure Park,Social feedback,1,restaurant experience was poor. Waited too long and felt ignored.,Post-visit support,negative,food_quality
+FB-01939,2026-01-05,Adventure Park,Frontline report,5,Really enjoyed our visit today. The waiting experience was excellent.,Post-visit support,positive,queue_management
+FB-01940,2026-01-05,Aquatic Park,Post-visit survey,3,Average experience. The hygiene standards was okay but nothing special.,Arrival,neutral,cleanliness
+FB-01941,2026-01-05,Aquatic Park,Contact center,1,Electronic gates crashed while I was going through. Had to wait for a reset.,Entry,negative,ticket_scanning
+FB-01942,2026-01-05,Aquatic Park,Social feedback,1,Took nearly half an hour from joining the queue to entering. Kids were crying.,Entry,very_negative,queue_management
+FB-01943,2026-01-05,Aquatic Park,Social feedback,2,Arrived at opening time and still waited 15 minutes to get in. Poor flow management.,Arrival,negative,queue_management
+FB-01944,2026-01-05,Aquatic Park,Social feedback,4,Smooth experience from start to finish. performances stood out.,In-asset experience,positive,entertainment_quality
+FB-01945,2026-01-05,Aquatic Park,Frontline report,3,Decent visit. performances was standard for this type of venue.,Post-visit support,neutral,entertainment_quality
+FB-01946,2026-01-05,Sports Arena,Website,4,Impressive disabled access. Much better than I expected.,Upgrade and upsell,positive,accessibility
+FB-01947,2026-01-05,Sports Arena,Mobile application,4,Would definitely come back. The shows exceeded expectations.,Ticket search,positive,entertainment_quality
+FB-01948,2026-01-05,Entertainment District,Website,1,Shocking team helpfulness. Never experienced anything like it.,Entry,negative,staff_service
+FB-01949,2026-01-05,Entertainment District,Mobile application,4,Love the online booking. Made the whole visit worthwhile.,Upgrade and upsell,positive,digital_experience
+FB-01950,2026-01-05,Motorsport Venue,Social feedback,2,performances was poor. Waited too long and felt ignored.,Exit,negative,entertainment_quality
+FB-01951,2026-01-05,Motorsport Venue,Contact center,5,Great experience overall. Staff were helpful and safety protocols was well managed.,Upgrade and upsell,positive,safety
+FB-01952,2026-01-05,Motorsport Venue,Social feedback,4,The family had an amazing time. staff attitude was the highlight.,Food and retail,positive,staff_service
+FB-01953,2026-01-06,Adventure Park,Post-visit survey,5,Great experience overall. Staff were helpful and cost was well managed.,Exit,positive,value_for_money
+FB-01954,2026-01-06,Adventure Park,Post-visit survey,5,Five stars for online booking. Keep up the good work.,Entry,positive,digital_experience
+FB-01955,2026-01-06,Adventure Park,Contact center,3,It was fine. entertainment offerings could be improved but acceptable.,Post-visit support,neutral,ride_experience
+FB-01956,2026-01-06,Aquatic Park,Website,4,Smooth experience from start to finish. staff service stood out.,In-asset experience,positive,staff_service
+FB-01957,2026-01-06,Aquatic Park,Post-visit survey,2,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Entry,negative,queue_management
+FB-01958,2026-01-06,Aquatic Park,Contact center,2,Spent more time queuing than actually enjoying the park. Entry took forever.,Entry,negative,queue_management
+FB-01959,2026-01-06,Aquatic Park,Mobile application,2,Would not recommend based on equipment condition. Below standard.,Ticket search,negative,facility_maintenance
+FB-01960,2026-01-06,Aquatic Park,Website,1,"Queue was backed up to the car park. No fast-track option, no apology, nothing.",Entry,very_negative,queue_management
+FB-01961,2026-01-06,Aquatic Park,Frontline report,3,Decent visit. queue times was standard for this type of venue.,Entry,neutral,queue_management
+FB-01962,2026-01-06,Sports Arena,Social feedback,1,maintenance standards was poor. Waited too long and felt ignored.,Ticket search,negative,facility_maintenance
+FB-01963,2026-01-06,Entertainment District,Contact center,3,Reasonable overall. inclusive facilities needs a bit of attention.,Food and retail,neutral,accessibility
+FB-01964,2026-01-06,Entertainment District,Social feedback,5,Pleasantly surprised by security presence. Will recommend to friends.,Post-visit support,positive,safety
+FB-01965,2026-01-06,Entertainment District,Contact center,3,It was fine. live entertainment could be improved but acceptable.,Ticket search,neutral,entertainment_quality
+FB-01966,2026-01-06,Entertainment District,Contact center,3,Average experience. The what you get for the price was okay but nothing special.,In-asset experience,neutral,value_for_money
+FB-01967,2026-01-06,Motorsport Venue,Website,3,"Not bad, not great. accessibility met basic expectations.",In-asset experience,neutral,accessibility
+FB-01968,2026-01-06,Motorsport Venue,Frontline report,1,Shocking website experience. Never experienced anything like it.,Ticket search,negative,digital_experience
+FB-01969,2026-01-06,Motorsport Venue,Social feedback,5,The family had an amazing time. security presence was the highlight.,Checkout,positive,safety
+FB-01970,2026-01-07,Adventure Park,Website,4,The family had an amazing time. tidiness was the highlight.,Ticket search,positive,cleanliness
+FB-01971,2026-01-07,Adventure Park,Website,4,Love the online booking. Made the whole visit worthwhile.,In-asset experience,positive,digital_experience
+FB-01972,2026-01-07,Adventure Park,Contact center,5,Pleasantly surprised by pricing. Will recommend to friends.,Discovery,positive,value_for_money
+FB-01973,2026-01-07,Aquatic Park,Social feedback,2,Nobody seemed to care about the queue length. Staff were just standing around.,Entry,negative,staff_service
+FB-01974,2026-01-07,Aquatic Park,Mobile application,1,Scanning technology is outdated and unreliable. Causing massive bottlenecks.,Entry,negative,ticket_scanning
+FB-01975,2026-01-07,Aquatic Park,Mobile application,3,It was fine. disabled access could be improved but acceptable.,Checkout,neutral,accessibility
+FB-01976,2026-01-07,Aquatic Park,Website,3,Reasonable overall. entry technology needs a bit of attention.,Post-visit support,neutral,ticket_scanning
+FB-01977,2026-01-07,Sports Arena,Mobile application,3,Decent visit. cleanliness was standard for this type of venue.,Upgrade and upsell,neutral,cleanliness
+FB-01978,2026-01-07,Sports Arena,Social feedback,4,Great experience overall. Staff were helpful and ticket scanning was well managed.,Post-visit support,positive,ticket_scanning
+FB-01979,2026-01-07,Entertainment District,Social feedback,4,Impressive online booking. Much better than I expected.,Exit,positive,digital_experience
+FB-01980,2026-01-07,Entertainment District,Mobile application,4,Great experience overall. Staff were helpful and waiting experience was well managed.,Ticket search,positive,queue_management
+FB-01981,2026-01-07,Motorsport Venue,Mobile application,5,Pleasantly surprised by customer service. Will recommend to friends.,Food and retail,positive,staff_service
+FB-01982,2026-01-07,Motorsport Venue,Contact center,2,facility cleanliness ruined our day. Very poor planning.,In-asset experience,negative,cleanliness
+FB-01983,2026-01-08,Adventure Park,Mobile application,1,Would not recommend based on entertainment offerings. Below standard.,Discovery,negative,ride_experience
+FB-01984,2026-01-08,Adventure Park,Website,3,Decent visit. inclusive facilities was standard for this type of venue.,Post-visit support,neutral,accessibility
+FB-01985,2026-01-08,Adventure Park,Website,4,Love the facility condition. Made the whole visit worthwhile.,Entry,positive,facility_maintenance
+FB-01986,2026-01-08,Aquatic Park,Frontline report,4,Really enjoyed our visit today. The entertainment offerings was excellent.,In-asset experience,positive,ride_experience
+FB-01987,2026-01-08,Aquatic Park,Contact center,2,Unhappy with food quality. Management needs to address this.,In-asset experience,negative,food_quality
+FB-01988,2026-01-08,Aquatic Park,Website,5,Impressive entertainment offerings. Much better than I expected.,In-asset experience,positive,ride_experience
+FB-01989,2026-01-08,Aquatic Park,Social feedback,2,QR code wouldn't scan. Tried four different staff members before it worked.,Entry,negative,ticket_scanning
+FB-01990,2026-01-08,Sports Arena,Contact center,3,Decent visit. flow management was standard for this type of venue.,In-asset experience,neutral,queue_management
+FB-01991,2026-01-08,Entertainment District,Mobile application,4,Great experience overall. Staff were helpful and equipment condition was well managed.,In-asset experience,positive,facility_maintenance
+FB-01992,2026-01-08,Entertainment District,Website,3,It was fine. digital experience could be improved but acceptable.,Ticket search,neutral,digital_experience
+FB-01993,2026-01-08,Entertainment District,Mobile application,1,main activities ruined our day. Very poor planning.,Checkout,negative,ride_experience
+FB-01994,2026-01-08,Entertainment District,Contact center,3,Reasonable overall. what you get for the price needs a bit of attention.,Discovery,neutral,value_for_money
+FB-01995,2026-01-08,Motorsport Venue,Social feedback,5,Love the gate scanning. Made the whole visit worthwhile.,Discovery,positive,ticket_scanning
+FB-01996,2026-01-08,Motorsport Venue,Frontline report,5,Fantastic day out. Everything was clean and main activities was brilliant.,In-asset experience,positive,ride_experience
+FB-01997,2026-01-09,Adventure Park,Frontline report,4,Pleasantly surprised by customer service. Will recommend to friends.,Entry,positive,staff_service
+FB-01998,2026-01-09,Adventure Park,Contact center,5,Fantastic day out. Everything was clean and accessibility features was brilliant.,Post-visit support,positive,accessibility
+FB-01999,2026-01-09,Adventure Park,Website,5,Smooth experience from start to finish. queue times stood out.,Upgrade and upsell,positive,queue_management
+FB-02000,2026-01-09,Aquatic Park,Contact center,1,Entry scanners are unreliable. Watched multiple families have issues before us.,Entry,negative,ticket_scanning
+FB-02001,2026-01-09,Aquatic Park,Contact center,3,Lost my basket twice during checkout. The website is not fit for purpose.,Ticket search,negative,digital_experience
+FB-02002,2026-01-09,Aquatic Park,Contact center,2,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Entry,negative,queue_management
+FB-02003,2026-01-09,Aquatic Park,Social feedback,2,Unhappy with food quality. Management needs to address this.,Ticket search,negative,food_quality
+FB-02004,2026-01-09,Sports Arena,Social feedback,1,Shocking hygiene standards. Never experienced anything like it.,Discovery,negative,cleanliness
+FB-02005,2026-01-09,Sports Arena,Social feedback,3,Average experience. The gate scanning was okay but nothing special.,Food and retail,neutral,ticket_scanning
+FB-02006,2026-01-09,Entertainment District,Post-visit survey,3,It was fine. digital ticket process could be improved but acceptable.,In-asset experience,neutral,ticket_scanning
+FB-02007,2026-01-09,Entertainment District,Frontline report,4,Fantastic day out. Everything was clean and value for money was brilliant.,Entry,positive,value_for_money
+FB-02008,2026-01-09,Motorsport Venue,Website,4,Smooth experience from start to finish. performances stood out.,Entry,positive,entertainment_quality
+FB-02009,2026-01-09,Motorsport Venue,Post-visit survey,5,Great experience overall. Staff were helpful and restaurant experience was well managed.,Entry,positive,food_quality
+FB-02010,2026-01-10,Adventure Park,Social feedback,3,It was fine. digital experience could be improved but acceptable.,Discovery,neutral,digital_experience
+FB-02011,2026-01-10,Adventure Park,Mobile application,5,The family had an amazing time. dining options was the highlight.,Ticket search,positive,food_quality
+FB-02012,2026-01-10,Adventure Park,Contact center,5,Great experience overall. Staff were helpful and app functionality was well managed.,Post-visit support,positive,digital_experience
+FB-02013,2026-01-10,Aquatic Park,Mobile application,1,Arrived at opening time and still waited 15 minutes to get in. Poor flow management.,Arrival,very_negative,queue_management
+FB-02014,2026-01-10,Aquatic Park,Frontline report,3,The food and drink let the whole visit down. Frustrating experience.,Entry,negative,food_quality
+FB-02015,2026-01-10,Aquatic Park,Social feedback,2,Arrived at opening time and still waited 15 minutes to get in. Poor flow management.,Entry,negative,queue_management
+FB-02016,2026-01-10,Aquatic Park,Post-visit survey,2,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Arrival,negative,queue_management
+FB-02017,2026-01-10,Sports Arena,Social feedback,5,Really enjoyed our visit today. The food and drink was excellent.,Entry,positive,food_quality
+FB-02018,2026-01-10,Entertainment District,Contact center,5,Five stars for entertainment offerings. Keep up the good work.,Food and retail,positive,ride_experience
+FB-02019,2026-01-10,Entertainment District,Post-visit survey,4,Love the ride experience. Made the whole visit worthwhile.,Discovery,positive,ride_experience
+FB-02020,2026-01-10,Entertainment District,Contact center,5,Really enjoyed our visit today. The staff attitude was excellent.,In-asset experience,positive,staff_service
+FB-02021,2026-01-10,Entertainment District,Website,2,restaurant experience ruined our day. Very poor planning.,In-asset experience,negative,food_quality
+FB-02022,2026-01-10,Motorsport Venue,Post-visit survey,1,Disappointed with safety measures. Expected much better.,In-asset experience,negative,safety
+FB-02023,2026-01-10,Motorsport Venue,Social feedback,4,Smooth experience from start to finish. digital experience stood out.,Post-visit support,positive,digital_experience
+FB-02024,2026-01-11,Adventure Park,Mobile application,4,Pleasantly surprised by digital ticket process. Will recommend to friends.,Entry,positive,ticket_scanning
+FB-02025,2026-01-11,Adventure Park,Frontline report,3,Decent visit. hygiene standards was standard for this type of venue.,Ticket search,neutral,cleanliness
+FB-02026,2026-01-11,Adventure Park,Social feedback,4,Pleasantly surprised by entertainment offerings. Will recommend to friends.,Ticket search,positive,ride_experience
+FB-02027,2026-01-11,Adventure Park,Mobile application,4,Impressive shows. Much better than I expected.,Upgrade and upsell,positive,entertainment_quality
+FB-02028,2026-01-11,Aquatic Park,Mobile application,3,Average experience. The facility cleanliness was okay but nothing special.,Food and retail,neutral,cleanliness
+FB-02029,2026-01-11,Aquatic Park,Frontline report,1,The scanning equipment is clearly broken. Staff had to manually enter every ticket.,Entry,negative,ticket_scanning
+FB-02030,2026-01-11,Aquatic Park,Website,2,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,negative,queue_management
+FB-02031,2026-01-11,Aquatic Park,Mobile application,1,The scanning equipment is clearly broken. Staff had to manually enter every ticket.,Entry,negative,ticket_scanning
+FB-02032,2026-01-11,Sports Arena,Mobile application,4,Impressive security presence. Much better than I expected.,Checkout,positive,safety
+FB-02033,2026-01-11,Entertainment District,Contact center,1,Would not recommend based on inclusive facilities. Below standard.,Arrival,negative,accessibility
+FB-02034,2026-01-11,Entertainment District,Social feedback,4,Really enjoyed our visit today. The app functionality was excellent.,Discovery,positive,digital_experience
+FB-02035,2026-01-11,Entertainment District,Mobile application,4,Love the digital ticket process. Made the whole visit worthwhile.,Upgrade and upsell,positive,ticket_scanning
+FB-02036,2026-01-11,Motorsport Venue,Post-visit survey,2,Disappointed with value for money. Expected much better.,Entry,negative,value_for_money
+FB-02037,2026-01-12,Adventure Park,Website,4,Fantastic day out. Everything was clean and equipment condition was brilliant.,Exit,positive,facility_maintenance
+FB-02038,2026-01-12,Adventure Park,Contact center,4,The family had an amazing time. security presence was the highlight.,Discovery,positive,safety
+FB-02039,2026-01-12,Adventure Park,Post-visit survey,4,Fantastic day out. Everything was clean and flow management was brilliant.,Upgrade and upsell,positive,queue_management
+FB-02040,2026-01-12,Adventure Park,Social feedback,3,Reasonable overall. gate scanning needs a bit of attention.,In-asset experience,neutral,ticket_scanning
+FB-02041,2026-01-12,Aquatic Park,Mobile application,3,dining options ruined our day. Very poor planning.,Post-visit support,negative,food_quality
+FB-02042,2026-01-12,Aquatic Park,Mobile application,5,The family had an amazing time. attractions was the highlight.,Food and retail,positive,ride_experience
+FB-02043,2026-01-12,Aquatic Park,Mobile application,2,Entry team seemed understaffed and overwhelmed. No manager visible.,Entry,negative,staff_service
+FB-02044,2026-01-12,Aquatic Park,Website,3,The booking system is slow and unreliable. Needs significant investment.,Ticket search,negative,digital_experience
+FB-02045,2026-01-12,Aquatic Park,Frontline report,2,The sheer length of the queue put us off before we even got inside.,Entry,negative,queue_management
+FB-02046,2026-01-12,Sports Arena,Post-visit survey,4,Five stars for performances. Keep up the good work.,Upgrade and upsell,positive,entertainment_quality
+FB-02047,2026-01-12,Sports Arena,Post-visit survey,5,The family had an amazing time. disabled access was the highlight.,Food and retail,positive,accessibility
+FB-02048,2026-01-12,Sports Arena,Website,4,Five stars for staff attitude. Keep up the good work.,Arrival,positive,staff_service
+FB-02049,2026-01-12,Entertainment District,Mobile application,5,Great experience overall. Staff were helpful and cleanliness was well managed.,Discovery,positive,cleanliness
+FB-02050,2026-01-12,Entertainment District,Contact center,5,Great experience overall. Staff were helpful and facility condition was well managed.,Checkout,positive,facility_maintenance
+FB-02051,2026-01-12,Motorsport Venue,Contact center,4,Love the equipment condition. Made the whole visit worthwhile.,Food and retail,positive,facility_maintenance
+FB-02052,2026-01-12,Motorsport Venue,Frontline report,3,Reasonable overall. accessibility features needs a bit of attention.,Discovery,neutral,accessibility
+FB-02053,2026-01-13,Adventure Park,Social feedback,5,Would definitely come back. The digital experience exceeded expectations.,Ticket search,positive,digital_experience
+FB-02054,2026-01-13,Adventure Park,Frontline report,3,It was fine. gate scanning could be improved but acceptable.,Post-visit support,neutral,ticket_scanning
+FB-02055,2026-01-13,Adventure Park,Website,3,Reasonable overall. safety measures needs a bit of attention.,In-asset experience,neutral,safety
+FB-02056,2026-01-13,Adventure Park,Frontline report,3,Reasonable overall. pricing needs a bit of attention.,Upgrade and upsell,neutral,value_for_money
+FB-02057,2026-01-13,Aquatic Park,Post-visit survey,2,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Arrival,negative,queue_management
+FB-02058,2026-01-13,Aquatic Park,Website,3,Decent visit. online booking was standard for this type of venue.,Entry,neutral,digital_experience
+FB-02059,2026-01-13,Aquatic Park,Post-visit survey,2,Entry team seemed understaffed and overwhelmed. No manager visible.,Entry,negative,staff_service
+FB-02060,2026-01-13,Aquatic Park,Frontline report,2,The dining options let the whole visit down. Frustrating experience.,Entry,negative,food_quality
+FB-02061,2026-01-13,Aquatic Park,Website,2,The scanning equipment is clearly broken. Staff had to manually enter every ticket.,Entry,negative,ticket_scanning
+FB-02062,2026-01-13,Aquatic Park,Contact center,2,Would not recommend based on maintenance standards. Below standard.,In-asset experience,negative,facility_maintenance
+FB-02063,2026-01-13,Sports Arena,Post-visit survey,5,Great experience overall. Staff were helpful and value for money was well managed.,Post-visit support,positive,value_for_money
+FB-02064,2026-01-13,Entertainment District,Contact center,4,Would definitely come back. The security presence exceeded expectations.,In-asset experience,positive,safety
+FB-02065,2026-01-13,Entertainment District,Mobile application,3,Average experience. The app functionality was okay but nothing special.,Ticket search,neutral,digital_experience
+FB-02066,2026-01-13,Entertainment District,Post-visit survey,4,Smooth experience from start to finish. gate scanning stood out.,Exit,positive,ticket_scanning
+FB-02067,2026-01-13,Motorsport Venue,Post-visit survey,5,Great experience overall. Staff were helpful and performances was well managed.,Post-visit support,positive,entertainment_quality
+FB-02068,2026-01-13,Motorsport Venue,Frontline report,2,The entertainment offerings let the whole visit down. Frustrating experience.,Entry,negative,ride_experience
+FB-02069,2026-01-13,Motorsport Venue,Website,1,Shocking equipment condition. Never experienced anything like it.,Checkout,negative,facility_maintenance
+FB-02070,2026-01-14,Adventure Park,Frontline report,5,The family had an amazing time. digital experience was the highlight.,Arrival,positive,digital_experience
+FB-02071,2026-01-14,Adventure Park,Website,1,customer service was poor. Waited too long and felt ignored.,Post-visit support,negative,staff_service
+FB-02072,2026-01-14,Adventure Park,Social feedback,4,Smooth experience from start to finish. ride experience stood out.,Discovery,positive,ride_experience
+FB-02073,2026-01-14,Adventure Park,Frontline report,1,Shocking live entertainment. Never experienced anything like it.,Arrival,negative,entertainment_quality
+FB-02074,2026-01-14,Aquatic Park,Mobile application,2,facility condition ruined our day. Very poor planning.,Upgrade and upsell,negative,facility_maintenance
+FB-02075,2026-01-14,Aquatic Park,Website,1,The entry queue was absolutely ridiculous. Children were getting restless and upset.,Entry,very_negative,queue_management
+FB-02076,2026-01-14,Aquatic Park,Frontline report,3,Average experience. The shows was okay but nothing special.,In-asset experience,neutral,entertainment_quality
+FB-02077,2026-01-14,Sports Arena,Post-visit survey,3,It was fine. dining options could be improved but acceptable.,Post-visit support,neutral,food_quality
+FB-02078,2026-01-14,Sports Arena,Frontline report,4,Smooth experience from start to finish. staff attitude stood out.,Checkout,positive,staff_service
+FB-02079,2026-01-14,Sports Arena,Contact center,3,"Not bad, not great. app functionality met basic expectations.",Arrival,neutral,digital_experience
+FB-02080,2026-01-14,Entertainment District,Contact center,4,Really enjoyed our visit today. The waiting experience was excellent.,Ticket search,positive,queue_management
+FB-02081,2026-01-14,Entertainment District,Mobile application,5,The family had an amazing time. gate scanning was the highlight.,Upgrade and upsell,positive,ticket_scanning
+FB-02082,2026-01-14,Motorsport Venue,Post-visit survey,3,Decent visit. disabled access was standard for this type of venue.,Checkout,neutral,accessibility
+FB-02083,2026-01-14,Motorsport Venue,Social feedback,3,It was fine. entertainment offerings could be improved but acceptable.,In-asset experience,neutral,ride_experience
+FB-02084,2026-01-14,Motorsport Venue,Social feedback,3,Average experience. The online booking was okay but nothing special.,Exit,neutral,digital_experience
+FB-02085,2026-01-15,Adventure Park,Contact center,2,Terrible queue organization. Staff seemed overwhelmed and unhelpful.,Food and retail,negative,queue_management
+FB-02086,2026-01-15,Adventure Park,Frontline report,5,Great experience overall. Staff were helpful and performances was well managed.,Food and retail,positive,entertainment_quality
+FB-02087,2026-01-15,Adventure Park,Social feedback,4,Really enjoyed our visit today. The facility condition was excellent.,Entry,positive,facility_maintenance
+FB-02088,2026-01-15,Adventure Park,Social feedback,4,Five stars for entertainment quality. Keep up the good work.,Food and retail,positive,entertainment_quality
+FB-02089,2026-01-15,Aquatic Park,Social feedback,1,The sheer length of the queue put us off before we even got inside.,Entry,very_negative,queue_management
+FB-02090,2026-01-15,Aquatic Park,Post-visit survey,5,Impressive staff service. Much better than I expected.,Food and retail,positive,staff_service
+FB-02091,2026-01-15,Aquatic Park,Post-visit survey,1,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-02092,2026-01-15,Aquatic Park,Contact center,2,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-02093,2026-01-15,Sports Arena,Post-visit survey,4,The family had an amazing time. pricing was the highlight.,Food and retail,positive,value_for_money
+FB-02094,2026-01-15,Entertainment District,Contact center,4,Impressive facility cleanliness. Much better than I expected.,Entry,positive,cleanliness
+FB-02095,2026-01-15,Entertainment District,Contact center,3,Reasonable overall. safety protocols needs a bit of attention.,In-asset experience,neutral,safety
+FB-02096,2026-01-15,Entertainment District,Post-visit survey,4,Great experience overall. Staff were helpful and hygiene standards was well managed.,Upgrade and upsell,positive,cleanliness
+FB-02097,2026-01-15,Motorsport Venue,Contact center,5,The family had an amazing time. ticket scanning was the highlight.,Exit,positive,ticket_scanning
+FB-02098,2026-01-16,Adventure Park,Frontline report,5,Would definitely come back. The tidiness exceeded expectations.,Ticket search,positive,cleanliness
+FB-02099,2026-01-16,Adventure Park,Contact center,3,Decent visit. staff service was standard for this type of venue.,In-asset experience,neutral,staff_service
+FB-02100,2026-01-16,Adventure Park,Mobile application,5,Fantastic day out. Everything was clean and online booking was brilliant.,Arrival,positive,digital_experience
+FB-02101,2026-01-16,Adventure Park,Frontline report,3,"Not bad, not great. disabled access met basic expectations.",Post-visit support,neutral,accessibility
+FB-02102,2026-01-16,Aquatic Park,Social feedback,2,The sheer length of the queue put us off before we even got inside.,Arrival,negative,queue_management
+FB-02103,2026-01-16,Aquatic Park,Frontline report,2,The queue snaked around three times. At least 20 minute wait with no shade.,Arrival,negative,queue_management
+FB-02104,2026-01-16,Aquatic Park,Social feedback,2,"Queue management is non-existent here. No staff directing, no communication on wait times.",Arrival,negative,queue_management
+FB-02105,2026-01-16,Aquatic Park,Website,3,Reasonable overall. accessibility needs a bit of attention.,Food and retail,neutral,accessibility
+FB-02106,2026-01-16,Sports Arena,Website,5,Pleasantly surprised by staff service. Will recommend to friends.,In-asset experience,positive,staff_service
+FB-02107,2026-01-16,Entertainment District,Website,4,Impressive value for money. Much better than I expected.,Exit,positive,value_for_money
+FB-02108,2026-01-16,Entertainment District,Website,3,It was fine. flow management could be improved but acceptable.,Post-visit support,neutral,queue_management
+FB-02109,2026-01-16,Entertainment District,Social feedback,3,It was fine. infrastructure could be improved but acceptable.,Discovery,neutral,facility_maintenance
+FB-02110,2026-01-16,Entertainment District,Website,3,"Not bad, not great. hygiene standards met basic expectations.",Entry,neutral,cleanliness
+FB-02111,2026-01-16,Motorsport Venue,Social feedback,5,Would definitely come back. The food quality exceeded expectations.,Ticket search,positive,food_quality
+FB-02112,2026-01-16,Motorsport Venue,Social feedback,3,Decent visit. cost was standard for this type of venue.,In-asset experience,neutral,value_for_money
+FB-02113,2026-01-16,Motorsport Venue,Mobile application,3,Decent visit. queue times was standard for this type of venue.,Ticket search,neutral,queue_management
+FB-02114,2026-01-17,Adventure Park,Post-visit survey,3,Average experience. The safety protocols was okay but nothing special.,Ticket search,neutral,safety
+FB-02115,2026-01-17,Adventure Park,Frontline report,5,Fantastic day out. Everything was clean and flow management was brilliant.,Entry,positive,queue_management
+FB-02116,2026-01-17,Adventure Park,Frontline report,5,Five stars for ticket scanning. Keep up the good work.,In-asset experience,positive,ticket_scanning
+FB-02117,2026-01-17,Aquatic Park,Frontline report,1,Ticket scanner kept failing. Had to restart the whole process three times.,Entry,negative,ticket_scanning
+FB-02118,2026-01-17,Aquatic Park,Frontline report,2,Staff at entry looked bored while guests were visibly frustrated.,In-asset experience,negative,staff_service
+FB-02119,2026-01-17,Aquatic Park,Social feedback,1,Spent more time queuing than actually enjoying the park. Entry took forever.,Arrival,very_negative,queue_management
+FB-02120,2026-01-17,Aquatic Park,Frontline report,2,The booking system is slow and unreliable. Needs significant investment.,Ticket search,negative,digital_experience
+FB-02121,2026-01-17,Sports Arena,Social feedback,4,The family had an amazing time. hygiene standards was the highlight.,Arrival,positive,cleanliness
+FB-02122,2026-01-17,Sports Arena,Website,4,Smooth experience from start to finish. food and drink stood out.,Arrival,positive,food_quality
+FB-02123,2026-01-17,Sports Arena,Mobile application,5,Love the ride experience. Made the whole visit worthwhile.,Ticket search,positive,ride_experience
+FB-02124,2026-01-17,Entertainment District,Website,2,restaurant experience ruined our day. Very poor planning.,Discovery,negative,food_quality
+FB-02125,2026-01-17,Entertainment District,Social feedback,3,Decent visit. gate scanning was standard for this type of venue.,Checkout,neutral,ticket_scanning
+FB-02126,2026-01-17,Entertainment District,Website,4,Would definitely come back. The entry technology exceeded expectations.,Post-visit support,positive,ticket_scanning
+FB-02127,2026-01-17,Entertainment District,Post-visit survey,4,The family had an amazing time. staff service was the highlight.,Ticket search,positive,staff_service
+FB-02128,2026-01-17,Motorsport Venue,Contact center,3,Average experience. The entry technology was okay but nothing special.,Arrival,neutral,ticket_scanning
+FB-02129,2026-01-18,Adventure Park,Website,5,Pleasantly surprised by inclusive facilities. Will recommend to friends.,Discovery,positive,accessibility
+FB-02130,2026-01-18,Adventure Park,Social feedback,3,Decent visit. accessibility features was standard for this type of venue.,Arrival,neutral,accessibility
+FB-02131,2026-01-18,Adventure Park,Contact center,2,performances ruined our day. Very poor planning.,Entry,negative,entertainment_quality
+FB-02132,2026-01-18,Aquatic Park,Website,2,The cost let the whole visit down. Frustrating experience.,Post-visit support,negative,value_for_money
+FB-02133,2026-01-18,Aquatic Park,Mobile application,3,Reasonable overall. attractions needs a bit of attention.,Food and retail,neutral,ride_experience
+FB-02134,2026-01-18,Aquatic Park,Post-visit survey,3,Reasonable overall. hygiene standards needs a bit of attention.,In-asset experience,neutral,cleanliness
+FB-02135,2026-01-18,Aquatic Park,Mobile application,3,Checkout process froze twice. Nearly gave up and went elsewhere.,Ticket search,negative,digital_experience
+FB-02136,2026-01-18,Aquatic Park,Contact center,1,Ticket scanning was painfully slow. The machines need replacing urgently.,Entry,negative,ticket_scanning
+FB-02137,2026-01-18,Aquatic Park,Frontline report,2,Staff at entry looked bored while guests were visibly frustrated.,In-asset experience,negative,staff_service
+FB-02138,2026-01-18,Sports Arena,Mobile application,2,Unhappy with safety standards. Management needs to address this.,In-asset experience,negative,safety
+FB-02139,2026-01-18,Sports Arena,Contact center,4,Fantastic day out. Everything was clean and gate scanning was brilliant.,Upgrade and upsell,positive,ticket_scanning
+FB-02140,2026-01-18,Sports Arena,Frontline report,2,Disappointed with entertainment quality. Expected much better.,Entry,negative,entertainment_quality
+FB-02141,2026-01-18,Entertainment District,Frontline report,5,Really enjoyed our visit today. The inclusive facilities was excellent.,Upgrade and upsell,positive,accessibility
+FB-02142,2026-01-18,Entertainment District,Website,3,It was fine. main activities could be improved but acceptable.,In-asset experience,neutral,ride_experience
+FB-02143,2026-01-18,Entertainment District,Frontline report,4,Great experience overall. Staff were helpful and security presence was well managed.,Exit,positive,safety
+FB-02144,2026-01-18,Motorsport Venue,Mobile application,5,The family had an amazing time. food quality was the highlight.,Checkout,positive,food_quality
+FB-02145,2026-01-18,Motorsport Venue,Contact center,4,Really enjoyed our visit today. The app functionality was excellent.,Ticket search,positive,digital_experience
+FB-02146,2026-01-18,Motorsport Venue,Website,4,Fantastic day out. Everything was clean and safety protocols was brilliant.,Entry,positive,safety
+FB-02147,2026-01-19,Adventure Park,Mobile application,5,Smooth experience from start to finish. digital experience stood out.,In-asset experience,positive,digital_experience
+FB-02148,2026-01-19,Adventure Park,Post-visit survey,4,The family had an amazing time. staff attitude was the highlight.,Discovery,positive,staff_service
+FB-02149,2026-01-19,Aquatic Park,Website,3,Reasonable overall. inclusive facilities needs a bit of attention.,Checkout,neutral,accessibility
+FB-02150,2026-01-19,Aquatic Park,Website,1,Waited over 25 minutes just to get through the gate. Unacceptable for the price we paid.,Entry,very_negative,queue_management
+FB-02151,2026-01-19,Aquatic Park,Website,2,Entry process needs a complete overhaul. Far too slow for the volume of guests.,Entry,negative,queue_management
+FB-02152,2026-01-19,Sports Arena,Social feedback,5,Great experience overall. Staff were helpful and queue times was well managed.,Post-visit support,positive,queue_management
+FB-02153,2026-01-19,Sports Arena,Post-visit survey,5,Great experience overall. Staff were helpful and safety standards was well managed.,Discovery,positive,safety
+FB-02154,2026-01-19,Sports Arena,Post-visit survey,3,"Not bad, not great. customer service met basic expectations.",Arrival,neutral,staff_service
+FB-02155,2026-01-19,Entertainment District,Social feedback,5,Would definitely come back. The entertainment offerings exceeded expectations.,Discovery,positive,ride_experience
+FB-02156,2026-01-19,Entertainment District,Contact center,3,"Not bad, not great. live entertainment met basic expectations.",Upgrade and upsell,neutral,entertainment_quality
+FB-02157,2026-01-19,Motorsport Venue,Frontline report,3,Decent visit. team helpfulness was standard for this type of venue.,Food and retail,neutral,staff_service
+FB-02158,2026-01-20,Adventure Park,Website,1,Terrible staff service. Staff seemed overwhelmed and unhelpful.,Entry,negative,staff_service
+FB-02159,2026-01-20,Adventure Park,Website,4,Five stars for digital experience. Keep up the good work.,Entry,positive,digital_experience
+FB-02160,2026-01-20,Adventure Park,Frontline report,5,Really enjoyed our visit today. The entry technology was excellent.,Exit,positive,ticket_scanning
+FB-02161,2026-01-20,Aquatic Park,Social feedback,1,The sheer length of the queue put us off before we even got inside.,Arrival,very_negative,queue_management
+FB-02162,2026-01-20,Aquatic Park,Mobile application,2,Terrible value for money. Staff seemed overwhelmed and unhelpful.,Ticket search,negative,value_for_money
+FB-02163,2026-01-20,Aquatic Park,Website,2,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-02164,2026-01-20,Aquatic Park,Frontline report,5,Would definitely come back. The shows exceeded expectations.,In-asset experience,positive,entertainment_quality
+FB-02165,2026-01-20,Aquatic Park,Social feedback,3,It was fine. performances could be improved but acceptable.,Post-visit support,neutral,entertainment_quality
+FB-02166,2026-01-20,Sports Arena,Social feedback,5,Five stars for safety protocols. Keep up the good work.,Exit,positive,safety
+FB-02167,2026-01-20,Entertainment District,Mobile application,3,Reasonable overall. customer service needs a bit of attention.,Exit,neutral,staff_service
+FB-02168,2026-01-20,Entertainment District,Post-visit survey,2,The pricing let the whole visit down. Frustrating experience.,Upgrade and upsell,negative,value_for_money
+FB-02169,2026-01-20,Motorsport Venue,Mobile application,5,Great experience overall. Staff were helpful and main activities was well managed.,In-asset experience,positive,ride_experience
+FB-02170,2026-01-20,Motorsport Venue,Website,3,Reasonable overall. facility condition needs a bit of attention.,Ticket search,neutral,facility_maintenance
+FB-02171,2026-01-21,Adventure Park,Frontline report,4,Impressive restaurant experience. Much better than I expected.,Exit,positive,food_quality
+FB-02172,2026-01-21,Adventure Park,Contact center,3,"Not bad, not great. dining options met basic expectations.",Exit,neutral,food_quality
+FB-02173,2026-01-21,Aquatic Park,Post-visit survey,2,Payment page timed out after I entered all my details. Had to start over.,Checkout,negative,digital_experience
+FB-02174,2026-01-21,Aquatic Park,Frontline report,2,Checkout process froze twice. Nearly gave up and went elsewhere.,Ticket search,negative,digital_experience
+FB-02175,2026-01-21,Aquatic Park,Mobile application,1,Spent more time queuing than actually enjoying the park. Entry took forever.,Entry,very_negative,queue_management
+FB-02176,2026-01-21,Sports Arena,Website,3,Decent visit. attractions was standard for this type of venue.,Ticket search,neutral,ride_experience
+FB-02177,2026-01-21,Entertainment District,Frontline report,5,Love the app functionality. Made the whole visit worthwhile.,In-asset experience,positive,digital_experience
+FB-02178,2026-01-21,Entertainment District,Contact center,3,It was fine. digital experience could be improved but acceptable.,Upgrade and upsell,neutral,digital_experience
+FB-02179,2026-01-21,Entertainment District,Mobile application,5,Really enjoyed our visit today. The customer service was excellent.,Entry,positive,staff_service
+FB-02180,2026-01-21,Motorsport Venue,Mobile application,3,Average experience. The safety measures was okay but nothing special.,Exit,neutral,safety
+FB-02181,2026-01-21,Motorsport Venue,Website,3,Average experience. The entertainment offerings was okay but nothing special.,Checkout,neutral,ride_experience
+FB-02182,2026-01-21,Motorsport Venue,Frontline report,5,Really enjoyed our visit today. The gate scanning was excellent.,In-asset experience,positive,ticket_scanning
+FB-02183,2026-01-22,Adventure Park,Mobile application,2,entertainment offerings was poor. Waited too long and felt ignored.,Post-visit support,negative,ride_experience
+FB-02184,2026-01-22,Adventure Park,Frontline report,3,Reasonable overall. safety measures needs a bit of attention.,Entry,neutral,safety
+FB-02185,2026-01-22,Aquatic Park,Social feedback,2,Shocking cost. Never experienced anything like it.,Upgrade and upsell,negative,value_for_money
+FB-02186,2026-01-22,Aquatic Park,Social feedback,1,Arrived at opening time and still waited 15 minutes to get in. Poor flow management.,Arrival,very_negative,queue_management
+FB-02187,2026-01-22,Aquatic Park,Frontline report,2,Staff at entry looked bored while guests were visibly frustrated.,In-asset experience,negative,staff_service
+FB-02188,2026-01-22,Aquatic Park,Social feedback,2,Website kept crashing during payment. Took three attempts to book.,Ticket search,negative,digital_experience
+FB-02189,2026-01-22,Sports Arena,Contact center,5,Would definitely come back. The facility cleanliness exceeded expectations.,Ticket search,positive,cleanliness
+FB-02190,2026-01-22,Sports Arena,Frontline report,1,Unhappy with online booking. Management needs to address this.,Checkout,negative,digital_experience
+FB-02191,2026-01-22,Entertainment District,Social feedback,3,Reasonable overall. flow management needs a bit of attention.,Entry,neutral,queue_management
+FB-02192,2026-01-22,Entertainment District,Contact center,4,Love the restaurant experience. Made the whole visit worthwhile.,In-asset experience,positive,food_quality
+FB-02193,2026-01-22,Motorsport Venue,Contact center,5,Great experience overall. Staff were helpful and online booking was well managed.,Food and retail,positive,digital_experience
+FB-02194,2026-01-22,Motorsport Venue,Social feedback,4,Would definitely come back. The customer service exceeded expectations.,Post-visit support,positive,staff_service
+FB-02195,2026-01-23,Adventure Park,Mobile application,4,Impressive entertainment quality. Much better than I expected.,Upgrade and upsell,positive,entertainment_quality
+FB-02196,2026-01-23,Adventure Park,Mobile application,2,The accessibility let the whole visit down. Frustrating experience.,Checkout,negative,accessibility
+FB-02197,2026-01-23,Adventure Park,Post-visit survey,2,gate scanning ruined our day. Very poor planning.,Checkout,negative,ticket_scanning
+FB-02198,2026-01-23,Aquatic Park,Post-visit survey,3,Disappointed with what you get for the price. Expected much better.,Ticket search,negative,value_for_money
+FB-02199,2026-01-23,Aquatic Park,Contact center,2,My mobile ticket wouldn't scan despite working fine at other venues.,Entry,negative,ticket_scanning
+FB-02200,2026-01-23,Aquatic Park,Mobile application,1,The queue snaked around three times. At least 20 minute wait with no shade.,Entry,very_negative,queue_management
+FB-02201,2026-01-23,Aquatic Park,Website,3,Disappointed with food and drink. Expected much better.,Food and retail,negative,food_quality
+FB-02202,2026-01-23,Sports Arena,Mobile application,5,Smooth experience from start to finish. shows stood out.,In-asset experience,positive,entertainment_quality
+FB-02203,2026-01-23,Entertainment District,Website,5,The family had an amazing time. queue times was the highlight.,Ticket search,positive,queue_management
+FB-02204,2026-01-23,Entertainment District,Social feedback,5,Smooth experience from start to finish. ticket scanning stood out.,In-asset experience,positive,ticket_scanning
+FB-02205,2026-01-23,Entertainment District,Website,4,Smooth experience from start to finish. waiting experience stood out.,Upgrade and upsell,positive,queue_management
+FB-02206,2026-01-23,Entertainment District,Frontline report,5,Smooth experience from start to finish. entry technology stood out.,Exit,positive,ticket_scanning
+FB-02207,2026-01-23,Motorsport Venue,Contact center,5,Would definitely come back. The flow management exceeded expectations.,Arrival,positive,queue_management
+FB-02208,2026-01-23,Motorsport Venue,Mobile application,5,Would definitely come back. The facility condition exceeded expectations.,Food and retail,positive,facility_maintenance

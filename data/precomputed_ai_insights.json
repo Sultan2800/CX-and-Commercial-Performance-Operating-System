@@ -1,0 +1,176 @@
+{
+  "executive_summary": "Aquatic Park requires immediate executive attention. Over the past 12 weeks, entry queue times have deteriorated from an average of 14 minutes to over 24 minutes, driving CSAT below 63 and NPS below 20. Ticket scanning failures are compounding the queue issue, with multiple guest reports of equipment malfunction. B2C conversion has dropped to 55%, suggesting the poor experience reputation is affecting pre-visit purchase decisions. Three overdue actions remain unresolved. Revenue per guest is $12 below target, representing approximately $180,000 monthly opportunity cost at current volumes.",
+  "generated_date": "2026-01-23",
+  "model_used": "precomputed",
+  "priority_issues": [
+    {
+      "title": "Critical Queue Deterioration at Aquatic Park",
+      "asset": "Aquatic Park",
+      "theme": "queue_management",
+      "journey_stage": "Entry",
+      "severity": "critical",
+      "priority": "P1",
+      "root_cause_hypothesis": "Combination of failing scanning hardware, insufficient staffing during peak hours, and lack of queue management technology is creating a compounding bottleneck at entry points.",
+      "customer_impact": "Guests reporting 20-30 minute waits, children distressed, negative word-of-mouth spreading",
+      "commercial_impact": "CSAT down 10 points, NPS down 12 points, estimated $85,000/month revenue at risk from reduced repeat visits",
+      "recommended_action": "Emergency deployment of additional entry staff and immediate scanner hardware replacement",
+      "suggested_owner": "Head of Operations",
+      "evidence_ids": [
+        "FB-01005",
+        "FB-01012",
+        "FB-01024",
+        "FB-01038",
+        "FB-01055"
+      ],
+      "confidence": "high",
+      "limitations": "Root cause is a hypothesis based on pattern analysis. Actual equipment diagnostics required.",
+      "description": "Queue times at Aquatic Park have increased by 75% over 12 weeks, now averaging 24+ minutes. Multiple feedback reports cite both queue length and scanning equipment failures as primary frustrations."
+    },
+    {
+      "title": "Ticket Scanning System Failures",
+      "asset": "Aquatic Park",
+      "theme": "ticket_scanning",
+      "journey_stage": "Entry",
+      "severity": "high",
+      "priority": "P1",
+      "root_cause_hypothesis": "Scanning hardware is outdated and struggling with newer mobile ticket formats. Software may need firmware update or hardware replacement.",
+      "customer_impact": "Multiple scan attempts per guest, manual overrides creating further delays, guest frustration compounding queue issues",
+      "commercial_impact": "Direct contributor to queue time increase, estimated 40% of queue delay attributable to scanning failures",
+      "recommended_action": "Replace scanning hardware at all entry points and implement backup manual verification process",
+      "suggested_owner": "Digital Lead",
+      "evidence_ids": [
+        "FB-01008",
+        "FB-01019",
+        "FB-01031",
+        "FB-01045"
+      ],
+      "confidence": "high",
+      "limitations": "Equipment failure rate estimated from guest reports, not technical diagnostics.",
+      "description": "Guest feedback consistently reports ticket scanning equipment failing, requiring multiple attempts or manual intervention. This is a primary contributor to entry queue times."
+    },
+    {
+      "title": "Checkout Conversion Drop on Mobile",
+      "asset": "Aquatic Park",
+      "theme": "digital_experience",
+      "journey_stage": "Checkout",
+      "severity": "high",
+      "priority": "P2",
+      "root_cause_hypothesis": "Mobile checkout flow has performance issues causing timeouts and lost baskets. Payment integration may be unreliable under load.",
+      "customer_impact": "Guests abandoning purchase, seeking alternative venues, negative reviews about booking process",
+      "commercial_impact": "B2C conversion at 55% vs 70% target, estimated $95,000/month in lost bookings",
+      "recommended_action": "Rebuild mobile checkout payment flow with focus on performance and reliability",
+      "suggested_owner": "Digital Lead",
+      "evidence_ids": [
+        "FB-01015",
+        "FB-01028",
+        "FB-01042"
+      ],
+      "confidence": "medium",
+      "limitations": "Conversion drop may also be influenced by reputation effects from poor on-site experience, not solely checkout UX.",
+      "description": "Multiple reports of mobile checkout failures including payment timeouts, lost baskets, and error messages. Conversion has dropped 15pp below target."
+    },
+    {
+      "title": "Staff Responsiveness Declining at Entry",
+      "asset": "Aquatic Park",
+      "theme": "staff_service",
+      "journey_stage": "Entry",
+      "severity": "medium",
+      "priority": "P2",
+      "root_cause_hypothesis": "Staff may be demoralized by persistent queue issues they cannot resolve, or training gaps exist in proactive guest communication during delays.",
+      "customer_impact": "Guests feel ignored during frustrating wait, compounding negative experience",
+      "commercial_impact": "Contributing to NPS decline and negative reviews",
+      "recommended_action": "Targeted training on queue communication and proactive guest engagement during delays",
+      "suggested_owner": "Training Manager",
+      "evidence_ids": [
+        "FB-01022",
+        "FB-01036",
+        "FB-01050"
+      ],
+      "confidence": "medium",
+      "limitations": "Staff behavior reports are subjective. Staffing levels and morale not directly measured in feedback data.",
+      "description": "Guests report staff appearing disengaged during queue periods, with no proactive communication about wait times or issues."
+    },
+    {
+      "title": "Complaint SLA Compliance Below Target",
+      "asset": "Aquatic Park",
+      "theme": "queue_management",
+      "journey_stage": "Post-visit support",
+      "severity": "medium",
+      "priority": "P2",
+      "root_cause_hypothesis": "Volume of complaints has increased significantly while resolution capacity has remained static, creating SLA breaches.",
+      "customer_impact": "Guests waiting longer for complaint resolution, repeat complaints increasing",
+      "commercial_impact": "Repeat complaint rate at 18% vs 10% target, each unresolved complaint risks permanent customer loss",
+      "recommended_action": "Redesign complaint handling process and increase resolution capacity",
+      "suggested_owner": "CX Manager",
+      "evidence_ids": [
+        "FB-01033",
+        "FB-01048"
+      ],
+      "confidence": "medium",
+      "limitations": "SLA compliance measured from structured data. Root cause hypothesis requires process audit to confirm.",
+      "description": "Complaint SLA compliance has dropped below 70% as complaint volumes have increased without proportional increase in resolution capacity."
+    }
+  ],
+  "classifications_sample": [
+    {
+      "feedback_id": "FB-01005",
+      "theme": "queue_management",
+      "sentiment": "very_negative",
+      "severity": "critical"
+    },
+    {
+      "feedback_id": "FB-01008",
+      "theme": "ticket_scanning",
+      "sentiment": "negative",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "FB-01012",
+      "theme": "queue_management",
+      "sentiment": "very_negative",
+      "severity": "critical"
+    },
+    {
+      "feedback_id": "FB-01015",
+      "theme": "digital_experience",
+      "sentiment": "negative",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "FB-01019",
+      "theme": "ticket_scanning",
+      "sentiment": "negative",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "FB-01022",
+      "theme": "staff_service",
+      "sentiment": "negative",
+      "severity": "medium"
+    },
+    {
+      "feedback_id": "FB-01024",
+      "theme": "queue_management",
+      "sentiment": "very_negative",
+      "severity": "critical"
+    },
+    {
+      "feedback_id": "FB-01028",
+      "theme": "digital_experience",
+      "sentiment": "negative",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "FB-01031",
+      "theme": "ticket_scanning",
+      "sentiment": "negative",
+      "severity": "high"
+    },
+    {
+      "feedback_id": "FB-01033",
+      "theme": "queue_management",
+      "sentiment": "negative",
+      "severity": "medium"
+    }
+  ]
+}
