@@ -103,14 +103,14 @@ def render_kpi_card(
     target_html = f'<div class="kpi-target">Target: {target}</div>' if target else ""
     delta_html = f'<div class="kpi-delta {delta_class}">{delta}</div>' if delta else ""
 
-    return f"""
-    <div class="kpi-card" style="border-left: 3px solid {status_color};">
-        <div class="kpi-title">{title}</div>
-        <div class="kpi-value">{value}</div>
-        {target_html}
-        {delta_html}
-    </div>
-    """
+    # Kept on one line so empty optional sections cannot introduce a blank line
+    # that terminates the HTML block early.
+    return (
+        f'<div class="kpi-card" style="border-left: 3px solid {status_color};">'
+        f'<div class="kpi-title">{title}</div>'
+        f'<div class="kpi-value">{value}</div>'
+        f"{target_html}{delta_html}</div>"
+    )
 
 
 def render_kpi_row(kpis: list[dict]) -> None:
@@ -135,3 +135,19 @@ def render_section_header(title: str, subtitle: str | None = None) -> None:
     st.markdown(f'<div class="section-header">{title}</div>', unsafe_allow_html=True)
     if subtitle:
         st.caption(subtitle)
+
+
+def render_page_header(title: str, subtitle: str, meta: str | None = None) -> None:
+    """Page title block used by every page.
+
+    Pages previously mixed ``st.header`` with a small custom ``section-header``
+    div, so the heading size changed as you moved through the navigation.
+    """
+    meta_html = f'<div class="page-meta">{meta}</div>' if meta else ""
+    # Single line on purpose: a whitespace-only line inside an HTML block ends
+    # the block in Streamlit's markdown renderer and leaks closing tags as text.
+    st.markdown(
+        f'<div class="page-header"><h1 class="page-title">{title}</h1>'
+        f'<p class="page-subtitle">{subtitle}</p>{meta_html}</div>',
+        unsafe_allow_html=True,
+    )

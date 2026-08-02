@@ -7,6 +7,7 @@ appropriate safeguards and cost controls.
 
 from __future__ import annotations
 
+import logging
 from typing import Any
 
 import pandas as pd
@@ -20,6 +21,10 @@ from src.config import (
     get_enable_live_ai,
     get_openai_api_key,
 )
+from src.ui import charts
+from src.ui.layout import render_page_header
+
+logger = logging.getLogger(__name__)
 
 # ---------------------------------------------------------------------------
 # Constants
@@ -117,6 +122,68 @@ def _validate_upload(uploaded_file) -> tuple[pd.DataFrame | None, list[str]]:
     return df, errors
 
 
+def _run_live_analysis(analysis_df: pd.DataFrame) -> None:
+    """Call the AI service and store the outcome in session state.
+
+    Errors are caught and surfaced as text: an unhandled exception here would
+    blank the page and lose the user's filter selection.
+    """
+    from src.ai_service import AIServiceError, analyze_feedback
+    from src.config import get_openai_model
+
+    records = [
+        {"id": str(row.get("feedback_id", idx)), "text": str(row.get("text", ""))}
+        for idx, row in analysis_df.iterrows()
+    ]
+
+    with st.spinner(f"Analysing {len(records)} records..."):
+        try:
+            response = analyze_feedback(records, model=get_openai_model())
+        except AIServiceError as exc:
+            st.session_state["live_ai_result"] = {"status": "error", "message": str(exc)}
+            return
+        except Exception:
+            logger.exception("Unexpected failure during live AI analysis")
+            st.session_state["live_ai_result"] = {
+                "status": "error",
+                "message": "AI analysis failed unexpectedly. Check the application logs.",
+            }
+            return
+
+    st.session_state["live_ai_result"] = {
+        "status": "complete",
+        "record_count": len(records),
+        "classifications": [c.model_dump() for c in response.classifications],
+        "findings": [f.model_dump() for f in response.findings],
+    }
+
+
+def _render_live_results(live_result: dict[str, Any]) -> None:
+    """Render classifications and findings returned by the AI service."""
+    findings = live_result.get("findings", [])
+    if findings:
+        st.markdown("**Findings**")
+        for i, finding in enumerate(findings, 1):
+            title = finding.get("title") or finding.get("summary") or f"Finding {i}"
+            with st.expander(f"{i}. {title}", expanded=(i == 1)):
+                for key, value in finding.items():
+                    if key in ("title", "summary") or value in (None, "", []):
+                        continue
+                    if isinstance(value, list):
+                        value = ", ".join(str(v) for v in value)
+                    st.markdown(f"**{charts.humanise(key)}:** {value}")
+
+    classifications = live_result.get("classifications", [])
+    if classifications:
+        st.markdown("**Per-record classifications**")
+        st.dataframe(pd.DataFrame(classifications), use_container_width=True, hide_index=True)
+
+    st.caption(
+        "AI output is a hypothesis for human review. Nothing here is applied "
+        "automatically."
+    )
+
+
 # ---------------------------------------------------------------------------
 # Main render function
 # ---------------------------------------------------------------------------
@@ -124,68 +191,87 @@ def _validate_upload(uploaded_file) -> tuple[pd.DataFrame | None, list[str]]:
 def render_guest_voice(
     feedback_df: pd.DataFrame,
     filters: dict[str, Any],
+    insights: dict[str, Any] | None = None,
 ) -> None:
     """Render the Guest Voice page."""
 
-    st.header("Guest Voice")
-    st.caption("Feedback analysis, theme identification, and AI-powered insight generation")
+    insights = insights or {}
+
+    render_page_header(
+        "Guest Voice & AI",
+        "Feedback analysis, theme identification, and AI-assisted insight generation",
+    )
 
     # ------------------------------------------------------------------
-    # Local Filters
+    # Apply the global sidebar filters first, then allow local narrowing.
     # ------------------------------------------------------------------
-    with st.expander("Filters", expanded=False):
-        filter_cols = st.columns(5)
+    df = feedback_df.copy()
+
+    if filters.get("assets") and "asset" in df.columns:
+        df = df[df["asset"].isin(filters["assets"])]
+    if filters.get("channels") and "channel" in df.columns:
+        df = df[df["channel"].isin(filters["channels"])]
+    if filters.get("date_range") and "date" in df.columns:
+        start, end = filters["date_range"]
+        df = df[(df["date"] >= pd.Timestamp(start)) & (df["date"] <= pd.Timestamp(end))]
+
+    # Options come from the data so a filter can never offer a value that
+    # matches nothing, or omit one that exists.
+    sentiment_options = (
+        [s for s in charts.SENTIMENT_ORDER if s in set(feedback_df.get("sentiment", []))]
+        if "sentiment" in feedback_df.columns else []
+    )
+    channel_options = (
+        sorted(feedback_df["channel"].unique().tolist())
+        if "channel" in feedback_df.columns else CHANNELS
+    )
+    asset_options = (
+        sorted(feedback_df["asset"].unique().tolist())
+        if "asset" in feedback_df.columns else ASSET_NAMES
+    )
+
+    with st.expander("Narrow further", expanded=False):
+        st.caption(
+            "Sidebar filters are already applied. These narrow the selection further."
+        )
+        filter_cols = st.columns(4)
 
         with filter_cols[0]:
             selected_assets = st.multiselect(
-                "Asset", options=ASSET_NAMES,
-                default=filters.get("assets", []),
-                key="gv_asset_filter",
+                "Asset", options=asset_options, default=[], key="gv_asset_filter",
             )
         with filter_cols[1]:
             selected_channels = st.multiselect(
-                "Channel", options=CHANNELS,
-                default=[],
-                key="gv_channel_filter",
+                "Channel", options=channel_options, default=[], key="gv_channel_filter",
             )
         with filter_cols[2]:
             selected_sentiments = st.multiselect(
-                "Sentiment", options=["positive", "negative", "neutral", "mixed"],
+                "Sentiment",
+                options=sentiment_options,
+                format_func=charts.humanise,
                 default=[],
                 key="gv_sentiment_filter",
             )
         with filter_cols[3]:
             selected_themes = st.multiselect(
                 "Theme",
-                options=sorted(feedback_df["theme"].unique().tolist()) if "theme" in feedback_df.columns else [],
+                options=(
+                    sorted(feedback_df["theme"].unique().tolist())
+                    if "theme" in feedback_df.columns else []
+                ),
+                format_func=charts.humanise,
                 default=[],
                 key="gv_theme_filter",
             )
-        with filter_cols[4]:
-            date_range = st.date_input(
-                "Date Range",
-                value=filters.get("date_range", []),
-                key="gv_date_filter",
-            )
 
-    # ------------------------------------------------------------------
-    # Apply filters
-    # ------------------------------------------------------------------
-    df = feedback_df.copy()
-
-    if selected_assets:
-        df = df[df["asset"].isin(selected_assets)] if "asset" in df.columns else df
-    if selected_channels:
-        df = df[df["channel"].isin(selected_channels)] if "channel" in df.columns else df
-    if selected_sentiments:
-        df = df[df["sentiment"].isin(selected_sentiments)] if "sentiment" in df.columns else df
-    if selected_themes:
-        df = df[df["theme"].isin(selected_themes)] if "theme" in df.columns else df
-    if date_range and len(date_range) == 2 and "date" in df.columns:
-        df = df[
-            (df["date"] >= pd.Timestamp(date_range[0]))
-            & (df["date"] <= pd.Timestamp(date_range[1]))
-        ]
+    if selected_assets and "asset" in df.columns:
+        df = df[df["asset"].isin(selected_assets)]
+    if selected_channels and "channel" in df.columns:
+        df = df[df["channel"].isin(selected_channels)]
+    if selected_sentiments and "sentiment" in df.columns:
+        df = df[df["sentiment"].isin(selected_sentiments)]
+    if selected_themes and "theme" in df.columns:
+        df = df[df["theme"].isin(selected_themes)]
 
     # ------------------------------------------------------------------
     # Feedback Overview
@@ -218,25 +304,29 @@ def render_guest_voice(
     # ------------------------------------------------------------------
     # Theme & Sentiment Distribution
     # ------------------------------------------------------------------
-    chart_cols = st.columns(2)
+    chart_cols = st.columns([3, 2])
 
     with chart_cols[0]:
         st.subheader("Theme Distribution")
         if "theme" in df.columns and len(df) > 0:
-            theme_counts = df["theme"].value_counts().reset_index()
-            theme_counts.columns = ["Theme", "Count"]
-            theme_counts = theme_counts.set_index("Theme")
-            st.bar_chart(theme_counts, use_container_width=True)
+            theme_counts = df["theme"].value_counts()
+            charts.show(
+                charts.chart_horizontal_bar(
+                    theme_counts.index.tolist(),
+                    theme_counts.values.tolist(),
+                    colors=charts.TEAL,
+                    x_title="Feedback items",
+                )
+            )
         else:
             st.info("No theme data available.")
 
     with chart_cols[1]:
         st.subheader("Sentiment Distribution")
         if "sentiment" in df.columns and len(df) > 0:
-            sent_counts = df["sentiment"].value_counts().reset_index()
-            sent_counts.columns = ["Sentiment", "Count"]
-            sent_counts = sent_counts.set_index("Sentiment")
-            st.bar_chart(sent_counts, use_container_width=True)
+            charts.show(
+                charts.chart_sentiment_distribution(df["sentiment"].value_counts(), height=420)
+            )
         else:
             st.info("No sentiment data available.")
 
@@ -248,11 +338,18 @@ def render_guest_voice(
     st.subheader("Theme Trend Over Time")
 
     if "date" in df.columns and "theme" in df.columns and len(df) > 0:
-        theme_trend = df.groupby([
-            pd.Grouper(key="date", freq="W"), "theme"
-        ]).size().reset_index(name="count")
+        # Plotting all twelve themes produced an unreadable tangle.
+        top_themes = df["theme"].value_counts().head(6).index.tolist()
+        theme_trend = (
+            df[df["theme"].isin(top_themes)]
+            .groupby([pd.Grouper(key="date", freq="W"), "theme"]).size()
+            .reset_index(name="count")
+        )
         theme_pivot = theme_trend.pivot(index="date", columns="theme", values="count").fillna(0)
-        st.line_chart(theme_pivot, use_container_width=True)
+        charts.show(
+            charts.chart_multi_series_trend(theme_pivot, y_title="Feedback items per week")
+        )
+        st.caption("Top 6 themes by volume, aggregated weekly.")
     else:
         st.info("Insufficient data for theme trend analysis.")
 
@@ -265,13 +362,16 @@ def render_guest_voice(
 
     if "journey_stage" in df.columns and "sentiment" in df.columns and len(df) > 0:
         heatmap_data = pd.crosstab(df["journey_stage"], df["sentiment"])
-        # Reorder rows by journey stage order
         ordered_stages = [s for s in JOURNEY_STAGES if s in heatmap_data.index]
         if ordered_stages:
             heatmap_data = heatmap_data.reindex(ordered_stages)
-        st.dataframe(
-            heatmap_data.style.background_gradient(cmap="RdYlGn", axis=1),
-            use_container_width=True,
+        ordered_sentiments = [s for s in charts.SENTIMENT_ORDER if s in heatmap_data.columns]
+        if ordered_sentiments:
+            heatmap_data = heatmap_data[ordered_sentiments]
+        charts.show(charts.chart_journey_heatmap(heatmap_data))
+        st.caption(
+            "Each row is normalised to that stage's own feedback volume, so "
+            "high-traffic stages do not dominate the colour scale."
         )
     else:
         st.info("Insufficient data for journey stage heatmap.")
@@ -289,19 +389,33 @@ def render_guest_voice(
                         if c in df.columns]
         # Show summary table (without text for compactness)
         summary_cols = [c for c in display_cols if c != "text"]
+        evidence_df = df[summary_cols].head(100).copy()
+        for col in ("theme", "sentiment"):
+            if col in evidence_df.columns:
+                evidence_df[col] = evidence_df[col].map(charts.humanise)
         st.dataframe(
-            df[summary_cols].head(100),
+            evidence_df,
             use_container_width=True,
             hide_index=True,
+            column_config={
+                "date": st.column_config.DateColumn("Date", format="DD MMM YYYY"),
+                "rating": st.column_config.NumberColumn("Rating", format="%d ⭐"),
+            },
         )
+        st.caption(f"Showing first 100 of {len(df):,} matching records.")
 
         # Expandable feedback text
         with st.expander("View Feedback Text (first 50 records)"):
             for _, row in df.head(50).iterrows():
                 feedback_id = row.get("feedback_id", "Unknown")
                 text = row.get("text", "No text available")
-                sentiment = row.get("sentiment", "unknown")
-                st.markdown(f"**[{feedback_id}]** ({sentiment}): {text}")
+                sentiment = str(row.get("sentiment", "unknown"))
+                colour = charts.SENTIMENT_COLORS.get(sentiment, charts.MUTED_TEXT)
+                st.markdown(
+                    f"**[{feedback_id}]** "
+                    f"<span style='color:{colour};'>● {charts.humanise(sentiment)}</span>: {text}",
+                    unsafe_allow_html=True,
+                )
                 st.markdown("---")
     else:
         st.info("No feedback records match the current filters.")
@@ -313,20 +427,68 @@ def render_guest_voice(
     # ------------------------------------------------------------------
     st.subheader("AI Analysis Findings")
 
-    precomputed_findings = st.session_state.get("precomputed_findings", None)
-    if precomputed_findings:
-        st.markdown("**Precomputed findings from batch analysis:**")
-        for i, finding in enumerate(precomputed_findings, 1):
-            with st.expander(f"Finding {i}: {finding.get('title', 'Unnamed')}"):
-                st.markdown(f"**Theme:** {finding.get('theme', 'N/A')}")
-                st.markdown(f"**Sentiment:** {finding.get('sentiment', 'N/A')}")
-                st.markdown(f"**Priority:** {finding.get('priority', 'N/A')}")
-                st.markdown(f"**Description:** {finding.get('description', 'N/A')}")
+    # These come from the precomputed insights file loaded at startup. Reading
+    # them from session state meant nothing ever populated them and the section
+    # was permanently empty.
+    findings = insights.get("priority_issues", [])
+    if findings:
+        st.caption(
+            f"Batch analysis generated {insights.get('generated_date', 'unknown date')} "
+            f"· source: {insights.get('model_used', 'precomputed')} "
+            "· hypotheses requiring human review, not conclusions"
+        )
+        severity_colors = {
+            "critical": charts.RED,
+            "high": charts.AMBER,
+            "medium": charts.TEAL_LIGHT,
+            "low": charts.GREEN,
+        }
+        for i, finding in enumerate(findings, 1):
+            severity = str(finding.get("severity", "medium")).lower()
+            colour = severity_colors.get(severity, charts.TEAL)
+            label = finding.get("priority", f"F{i}")
+            with st.expander(
+                f"{label} · {finding.get('title', 'Unnamed finding')}", expanded=(i == 1)
+            ):
+                st.markdown(
+                    f"<span style='color:{colour}; font-weight:600; "
+                    f"text-transform:uppercase; font-size:0.72rem;'>{severity}</span>",
+                    unsafe_allow_html=True,
+                )
+                meta_cols = st.columns(3)
+                meta_cols[0].markdown(f"**Asset:** {finding.get('asset', 'N/A')}")
+                meta_cols[1].markdown(
+                    f"**Theme:** {charts.humanise(finding.get('theme', 'N/A'))}"
+                )
+                meta_cols[2].markdown(
+                    f"**Journey stage:** {finding.get('journey_stage', 'N/A')}"
+                )
+                for heading, key in (
+                    ("Root cause hypothesis", "root_cause_hypothesis"),
+                    ("Customer impact", "customer_impact"),
+                    ("Commercial impact", "commercial_impact"),
+                    ("Recommended action", "recommended_action"),
+                ):
+                    if finding.get(key):
+                        st.markdown(f"**{heading}:** {finding[key]}")
                 evidence = finding.get("evidence_ids", [])
                 if evidence:
-                    st.markdown(f"**Evidence IDs:** {', '.join(evidence)}")
+                    st.markdown(f"**Evidence:** {', '.join(evidence)}")
     else:
-        st.info("No precomputed AI findings available. These are generated during data loading.")
+        st.info("No precomputed AI findings available in the loaded insights file.")
+
+    classifications = insights.get("classifications_sample", [])
+    if classifications:
+        with st.expander(f"Classification sample ({len(classifications)} records)"):
+            st.caption(
+                "A sample of per-record AI classifications, shown so the "
+                "labelling behind the findings can be inspected."
+            )
+            sample_df = pd.DataFrame(classifications)
+            for col in ("theme", "sentiment", "severity"):
+                if col in sample_df.columns:
+                    sample_df[col] = sample_df[col].map(charts.humanise)
+            st.dataframe(sample_df, use_container_width=True, hide_index=True)
 
     st.divider()
 
@@ -401,34 +563,19 @@ def render_guest_voice(
                         disabled=(len(analysis_df) == 0),
                     ):
                         _increment_ai_run_count()
-                        with st.spinner("Running AI analysis..."):
-                            # Placeholder for actual AI call
-                            # In production this would call the AI service
-                            st.session_state["live_ai_result"] = {
-                                "status": "complete",
-                                "message": (
-                                    "AI analysis would execute here with "
-                                    f"{len(analysis_df)} records. "
-                                    "Requires AI service integration."
-                                ),
-                                "record_count": len(analysis_df),
-                            }
+                        _run_live_analysis(analysis_df)
 
                 # Display cached results
                 live_result = st.session_state.get("live_ai_result", None)
                 if live_result:
-                    st.success("AI analysis complete.")
-                    st.markdown(f"**Status:** {live_result.get('status', 'unknown')}")
-                    st.markdown(f"**Records analysed:** {live_result.get('record_count', 0)}")
-                    st.markdown(live_result.get("message", ""))
-
-                    # Convert finding to action button
-                    if st.button("Convert Finding to Action", key="convert_to_action_btn"):
-                        st.session_state["convert_finding_to_action"] = True
-                        st.info(
-                            "Navigate to Action Center to complete action creation. "
-                            "Finding details have been stored in session."
+                    if live_result.get("status") == "error":
+                        st.error(live_result.get("message", "AI analysis failed."))
+                    else:
+                        st.success(
+                            f"AI analysis complete - "
+                            f"{live_result.get('record_count', 0)} records analysed."
                         )
+                        _render_live_results(live_result)
 
     st.divider()
 

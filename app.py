@@ -175,10 +175,10 @@ elif page == "Asset Deep Dive":
     render_asset_deep_dive(daily_df, feedback_df, actions_df, filters)
 
 elif page == "Guest Voice & AI":
-    render_guest_voice(feedback_df, filters)
+    render_guest_voice(feedback_df, filters, insights)
 
 elif page == "Actions & Accountability":
-    render_action_center(actions_df)
+    render_action_center(actions_df, daily_df, filters)
 
 elif page == "Scenario Lab":
     render_scenario_lab(daily_df, filters)

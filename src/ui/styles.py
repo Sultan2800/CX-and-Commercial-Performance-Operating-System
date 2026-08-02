@@ -25,12 +25,90 @@ def get_custom_css() -> str:
             max-width: 1400px;
         }}
 
+        .page-header {{
+            margin: 0 0 1.4rem 0;
+            padding-bottom: 0.9rem;
+            border-bottom: 1px solid {NAVY_LIGHT};
+        }}
+
+        .page-header .page-title {{
+            color: {WHITE};
+            font-size: 1.55rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin: 0 0 0.25rem 0;
+            line-height: 1.2;
+        }}
+
+        .page-header .page-subtitle {{
+            color: {GRAY_400};
+            font-size: 0.86rem;
+            margin: 0;
+            line-height: 1.4;
+        }}
+
+        .page-header .page-meta {{
+            color: {TEAL_LIGHT};
+            font-size: 0.72rem;
+            margin-top: 0.45rem;
+            letter-spacing: 0.02em;
+        }}
+
+        /* Equal-height KPI cards: stretch the column flex children. */
+        div[data-testid="stHorizontalBlock"] {{
+            align-items: stretch;
+        }}
+
         .kpi-card {{
             background: {NAVY_MID};
             border: 1px solid {NAVY_LIGHT};
             border-radius: 12px;
             padding: 1.2rem 1.5rem;
             margin-bottom: 0.8rem;
+        }}
+
+        .kpi-tile {{
+            background: {NAVY_MID};
+            border: 1px solid {NAVY_LIGHT};
+            border-radius: 10px;
+            padding: 0.85rem 1rem 0.9rem 1rem;
+            height: 100%;
+            min-height: 132px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }}
+
+        .kpi-tile .tile-label {{
+            color: {GRAY_400};
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-weight: 600;
+            line-height: 1.3;
+            min-height: 1.8em;
+        }}
+
+        .kpi-tile .tile-value {{
+            color: {WHITE};
+            font-size: 1.65rem;
+            font-weight: 700;
+            line-height: 1.15;
+            margin: 0.25rem 0 0.35rem 0;
+            white-space: nowrap;
+        }}
+
+        .kpi-tile .tile-target {{
+            color: {GRAY_400};
+            font-size: 0.7rem;
+            line-height: 1.35;
+        }}
+
+        .kpi-tile .tile-var {{
+            font-size: 0.72rem;
+            font-weight: 600;
+            margin-top: auto;
+            padding-top: 0.35rem;
         }}
 
         .kpi-card .kpi-title {{
@@ -136,6 +214,23 @@ def get_custom_css() -> str:
             color: {GRAY_200};
             font-size: 0.8rem;
             font-weight: 500;
+        }}
+
+        /* The asset/channel multiselects clipped their chips behind an inner
+           scrollbar. Let them grow instead. */
+        div[data-testid="stSidebar"] div[data-baseweb="select"] > div {{
+            max-height: none !important;
+            overflow: visible !important;
+        }}
+
+        div[data-testid="stSidebar"] span[data-baseweb="tag"] {{
+            max-width: 100% !important;
+        }}
+
+        /* Plotly containers should not add their own background band. */
+        .stPlotlyChart {{
+            border-radius: 10px;
+            overflow: hidden;
         }}
 
         .app-header {{

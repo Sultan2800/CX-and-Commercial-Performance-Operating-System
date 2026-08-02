@@ -159,6 +159,26 @@ def determine_rag_status(
 # Aggregation functions
 # ---------------------------------------------------------------------------
 
+def dataset_reference_date(
+    df: pd.DataFrame,
+    date_column: str = "date",
+) -> pd.Timestamp:
+    """Return the "as at" date for a dataset.
+
+    Ageing and overdue calculations must be anchored to the last date the data
+    covers, not to the wall clock. A fixed dataset compared against a moving
+    ``Timestamp.now()`` reports everything as overdue once the calendar passes
+    the end of the data.
+    """
+    if df is None or df.empty or date_column not in df.columns:
+        return pd.Timestamp.now().normalize()
+
+    latest = pd.to_datetime(df[date_column], errors="coerce").max()
+    if pd.isna(latest):
+        return pd.Timestamp.now().normalize()
+    return pd.Timestamp(latest).normalize()
+
+
 def aggregate_metrics_by_asset(
     df: pd.DataFrame,
     metric_column: str,
@@ -260,6 +280,19 @@ def _safe_mean(series: pd.Series, default: float = 0.0) -> float:
     return round(float(val), 2)
 
 
+def _column_mean(df: pd.DataFrame, *candidates: str, default: float = 0.0) -> float:
+    """Mean of the first candidate column present in ``df``.
+
+    The stored metrics use operational names (``b2c_conversion``) while the KPI
+    summary uses business names (``conversion_rate``). Accepting both keeps a
+    renamed column from silently reporting 0.0.
+    """
+    for name in candidates:
+        if name in df.columns:
+            return _safe_mean(df[name], default)
+    return default
+
+
 def calculate_all_kpis(
     metrics_df: pd.DataFrame,
     feedback_df: Optional[pd.DataFrame] = None,
@@ -286,39 +319,20 @@ def calculate_all_kpis(
         csat = 0.0
         nps = 0.0
 
-    revenue_per_guest = _safe_mean(
-        metrics_df["revenue_per_guest"] if "revenue_per_guest" in metrics_df.columns
-        else pd.Series(dtype=float)
+    revenue_per_guest = _column_mean(metrics_df, "revenue_per_guest")
+    conversion_rate = _column_mean(metrics_df, "b2c_conversion", "conversion_rate")
+    upsell_attach_rate = _column_mean(metrics_df, "upsell_rate", "upsell_attach_rate")
+    digital_engagement = _column_mean(
+        metrics_df, "digital_sales_share", "digital_engagement"
     )
-    conversion_rate = _safe_mean(
-        metrics_df["conversion_rate"] if "conversion_rate" in metrics_df.columns
-        else pd.Series(dtype=float)
+    complaint_resolution_24h = _column_mean(
+        metrics_df, "complaint_sla_compliance", "complaint_resolution_24h"
     )
-    upsell_attach_rate = _safe_mean(
-        metrics_df["upsell_attach_rate"] if "upsell_attach_rate" in metrics_df.columns
-        else pd.Series(dtype=float)
+    repeat_visit_intent = _column_mean(
+        metrics_df, "repeat_visit_intent", "first_contact_resolution"
     )
-    digital_engagement = _safe_mean(
-        metrics_df["digital_engagement"] if "digital_engagement" in metrics_df.columns
-        else pd.Series(dtype=float)
-    )
-    complaint_resolution_24h = _safe_mean(
-        metrics_df["complaint_resolution_24h"]
-        if "complaint_resolution_24h" in metrics_df.columns
-        else pd.Series(dtype=float)
-    )
-    repeat_visit_intent = _safe_mean(
-        metrics_df["repeat_visit_intent"] if "repeat_visit_intent" in metrics_df.columns
-        else pd.Series(dtype=float)
-    )
-    queue_time_minutes = _safe_mean(
-        metrics_df["queue_time_minutes"] if "queue_time_minutes" in metrics_df.columns
-        else pd.Series(dtype=float)
-    )
-    training_compliance = _safe_mean(
-        metrics_df["training_compliance"] if "training_compliance" in metrics_df.columns
-        else pd.Series(dtype=float)
-    )
+    queue_time_minutes = _column_mean(metrics_df, "queue_time_minutes")
+    training_compliance = _column_mean(metrics_df, "training_compliance")
 
     return KPISummary(
         csat=csat,

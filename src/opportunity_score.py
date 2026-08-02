@@ -29,12 +29,17 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+import pandas as pd
+
 from src.config import (
     KPI_TARGETS,
+    OPPORTUNITY_SCORE_REFERENCE_GAPS,
     OPPORTUNITY_SCORE_WEIGHTS,
     SCENARIO_BASE_VALUES,
     opportunity_band_label,
 )
+
+_REF = OPPORTUNITY_SCORE_REFERENCE_GAPS
 
 # ---------------------------------------------------------------------------
 # Component score calculators
@@ -72,8 +77,7 @@ def calculate_cx_gap_score(
         target_csat = KPI_TARGETS.csat_target
 
     gap = max(0.0, target_csat - actual_csat)
-    # Normalise: 0 gap = 0 score, 50pp gap = 100 score (cap at 50pp)
-    return _normalise(gap, 0.0, 50.0)
+    return _normalise(gap, 0.0, _REF.csat_gap_pp)
 
 
 def calculate_revenue_gap_score(
@@ -85,7 +89,7 @@ def calculate_revenue_gap_score(
     Measures shortfall in revenue per guest relative to target.
 
     Args:
-        actual_revenue_per_guest: Current revenue per guest (GBP).
+        actual_revenue_per_guest: Current revenue per guest (SAR).
         target_revenue_per_guest: Target revenue per guest. Defaults to config.
 
     Returns:
@@ -95,8 +99,7 @@ def calculate_revenue_gap_score(
         target_revenue_per_guest = KPI_TARGETS.revenue_per_guest_target
 
     gap = max(0.0, target_revenue_per_guest - actual_revenue_per_guest)
-    # Normalise: 0 gap = 0, 30 GBP gap = 100 (cap)
-    return _normalise(gap, 0.0, 30.0)
+    return _normalise(gap, 0.0, _REF.revenue_gap_amount)
 
 
 def calculate_complaint_recurrence_score(
@@ -118,8 +121,7 @@ def calculate_complaint_recurrence_score(
         return 0.0
 
     recurrence_rate = recurring_complaint_count / total_feedback_count
-    # Normalise: 0% recurrence = 0, 25% recurrence = 100 (cap)
-    return _normalise(recurrence_rate, 0.0, 0.25)
+    return _normalise(recurrence_rate, 0.0, _REF.complaint_recurrence_rate)
 
 
 def calculate_operational_compliance_gap_score(
@@ -141,8 +143,7 @@ def calculate_operational_compliance_gap_score(
         target_compliance = KPI_TARGETS.training_compliance_target
 
     gap = max(0.0, target_compliance - actual_compliance)
-    # Normalise: 0 gap = 0, 30pp gap = 100 (cap)
-    return _normalise(gap, 0.0, 30.0)
+    return _normalise(gap, 0.0, _REF.compliance_gap_pp)
 
 
 def calculate_guest_volume_exposure_score(
@@ -167,8 +168,7 @@ def calculate_guest_volume_exposure_score(
         return 0.0
 
     exposure_rate = affected_guests / total_guests
-    # Normalise: 0% exposed = 0, 50% exposed = 100 (cap)
-    return _normalise(exposure_rate, 0.0, 0.50)
+    return _normalise(exposure_rate, 0.0, _REF.volume_exposure_rate)
 
 
 # ---------------------------------------------------------------------------
@@ -248,7 +248,7 @@ def calculate_opportunity_score_from_actuals(
 
     Args:
         actual_csat: Current CSAT percentage.
-        actual_revenue_per_guest: Current revenue per guest (GBP).
+        actual_revenue_per_guest: Current revenue per guest (SAR).
         recurring_complaint_count: Count of recurring complaint themes.
         total_feedback_count: Total feedback items in period.
         actual_compliance: Current compliance percentage.
@@ -267,3 +267,55 @@ def calculate_opportunity_score_from_actuals(
     volume = calculate_guest_volume_exposure_score(affected_guests, total_guests)
 
     return calculate_opportunity_score(cx, rev, complaint, ops, volume)
+
+
+def score_asset_summary(asset_summary: pd.DataFrame) -> pd.DataFrame:
+    """Attach Opportunity Score and band to a per-asset summary frame.
+
+    This is the single scoring path used by the UI. Pages must not reimplement
+    the formula inline, or the score shown to an executive stops matching the
+    score the methodology page documents.
+
+    Args:
+        asset_summary: One row per asset with columns ``asset``, ``csat``,
+            ``revenue_per_guest``, ``repeat_complaint_rate`` (percent),
+            ``operational_compliance`` and ``guest_volume``.
+
+    Returns:
+        A copy with ``opportunity_score`` and ``band`` columns added, plus the
+        five component columns for drill-down.
+    """
+    out = asset_summary.copy()
+    total_guests = float(out["guest_volume"].sum())
+
+    rows = []
+    for _, row in out.iterrows():
+        cx = calculate_cx_gap_score(float(row["csat"]))
+        rev = calculate_revenue_gap_score(float(row["revenue_per_guest"]))
+        # repeat_complaint_rate is already a recurrence percentage of complaints.
+        complaint = _normalise(
+            float(row["repeat_complaint_rate"]) / 100.0,
+            0.0,
+            _REF.complaint_recurrence_rate,
+        )
+        ops = calculate_operational_compliance_gap_score(
+            float(row["operational_compliance"]),
+            KPI_TARGETS.operational_readiness_target,
+        )
+        volume = calculate_guest_volume_exposure_score(
+            int(row["guest_volume"]), int(total_guests) if total_guests > 0 else None
+        )
+        result = calculate_opportunity_score(cx, rev, complaint, ops, volume)
+        rows.append(
+            {
+                "opportunity_score": result.score,
+                "band": result.band,
+                "cx_gap_component": result.cx_gap_component,
+                "revenue_gap_component": result.revenue_gap_component,
+                "complaint_recurrence_component": result.complaint_recurrence_component,
+                "operational_compliance_component": result.operational_compliance_component,
+                "guest_volume_component": result.guest_volume_component,
+            }
+        )
+
+    return pd.concat([out.reset_index(drop=True), pd.DataFrame(rows)], axis=1)

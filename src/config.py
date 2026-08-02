@@ -29,9 +29,12 @@ def get_openai_api_key() -> str | None:
     return _read_secret("OPENAI_API_KEY")
 
 
+DEFAULT_OPENAI_MODEL: Final[str] = "gpt-4o-mini"
+
+
 def get_openai_model() -> str:
     """Return the configured OpenAI model identifier."""
-    return _read_secret("OPENAI_MODEL", "gpt-5.6-luna") or "gpt-5.6-luna"
+    return _read_secret("OPENAI_MODEL", DEFAULT_OPENAI_MODEL) or DEFAULT_OPENAI_MODEL
 
 
 def get_enable_live_ai() -> bool:
@@ -49,14 +52,30 @@ def get_ai_access_code() -> str | None:
 # KPI targets
 # ---------------------------------------------------------------------------
 
+# Every monetary figure in this system is SAR. Use these helpers everywhere so
+# pages cannot drift apart on currency.
+CURRENCY_CODE: Final[str] = "SAR"
+
+
+def format_currency(value: float, decimals: int = 0) -> str:
+    """Format a monetary amount with the system currency.
+
+    A three-letter code needs a separating space, unlike a glyph such as £,
+    so amounts must go through here rather than being prefixed inline.
+    """
+    return f"{CURRENCY_CODE} {value:,.{decimals}f}"
+
+
 @dataclass(frozen=True, slots=True)
 class KPITargets:
     """Target values for all tracked KPIs."""
 
     csat_target: float = 85.0  # percent
     nps_target: float = 45.0
-    revenue_per_guest_target: float = 62.0  # GBP
-    conversion_rate_target: float = 4.8  # percent
+    revenue_per_guest_target: float = 78.0  # SAR
+    # B2C conversion in asset_daily_metrics is a checkout-completion rate on a
+    # 51-79 scale, not a visit-to-sale rate. The target must sit on that scale.
+    conversion_rate_target: float = 70.0  # percent
     upsell_attach_rate_target: float = 28.0  # percent
     digital_engagement_target: float = 55.0  # percent
     complaint_resolution_in_24h_target: float = 90.0  # percent
@@ -134,6 +153,28 @@ OPPORTUNITY_SCORE_WEIGHTS: Final[OpportunityScoreWeights] = OpportunityScoreWeig
 
 
 @dataclass(frozen=True, slots=True)
+class OpportunityScoreReferenceGaps:
+    """Gap size that maps a component to a score of 100.
+
+    These denominators must reflect gaps that actually occur in operation.
+    Reference gaps that are too wide compress every component toward zero and
+    make the Critical/High/Medium bands unreachable, which silently disables
+    the whole prioritisation feature.
+    """
+
+    csat_gap_pp: float = 15.0  # 15pp below CSAT target is a severe CX failure
+    revenue_gap_amount: float = 20.0  # 20/guest below target is a severe shortfall
+    complaint_recurrence_rate: float = 0.25  # 25% of feedback recurring
+    compliance_gap_pp: float = 15.0  # 15pp below compliance target
+    volume_exposure_rate: float = 0.40  # 40% of portfolio guests exposed
+
+
+OPPORTUNITY_SCORE_REFERENCE_GAPS: Final[OpportunityScoreReferenceGaps] = (
+    OpportunityScoreReferenceGaps()
+)
+
+
+@dataclass(frozen=True, slots=True)
 class OpportunityScoreBands:
     """Score thresholds that map a numeric score to a priority band label."""
 
@@ -185,7 +226,7 @@ class ScenarioBaseValues:
     """Baseline values used by the deterministic scenario engine."""
 
     monthly_guests: int = 450_000
-    revenue_per_guest: float = 58.0  # GBP current baseline
+    revenue_per_guest: float = 58.0  # SAR current baseline
     upsell_attach_rate: float = 0.22  # 22%
     digital_share: float = 0.48  # 48%
     complaint_rate: float = 0.035  # 3.5% of guests

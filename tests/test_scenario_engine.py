@@ -1,125 +1,158 @@
-"""Tests for the deterministic scenario engine."""
+"""Tests for the deterministic scenario engine.
 
+Covers both the standalone engine in ``src.scenario_engine`` and the
+calculation the Scenario Lab page actually runs. The previous version of this
+file defined its own "simplified scenario calc matching the page
+implementation", so it never detected drift from the real code.
+"""
+
+from dataclasses import replace
+
+import pandas as pd
+import pytest
+from pydantic import ValidationError
 
 from src.config import SCENARIO_BASE_VALUES
+from src.models import ScenarioInput
+from src.pages.scenario_lab import _calculate_scenario, _derive_base_values
+from src.scenario_engine import run_scenario, run_scenario_from_dict
+
+NEUTRAL = dict(
+    queue_time_change_pct=0.0,
+    conversion_change_pct=0.0,
+    upsell_change_pct=0.0,
+    digital_share_change_pct=0.0,
+    complaint_resolution_change_pct=0.0,
+    training_compliance_change_pct=0.0,
+)
 
 
-def _calculate_scenario(
-    queue_time_change_pct: float = 0,
-    conversion_change_pct: float = 0,
-    upsell_change_pct: float = 0,
-    digital_share_change_pct: float = 0,
-    complaint_resolution_change_pct: float = 0,
-    training_compliance_change_pct: float = 0,
-) -> dict:
-    """Simplified scenario calc matching the page implementation."""
-    base = SCENARIO_BASE_VALUES
+# ---------------------------------------------------------------------------
+# src.scenario_engine
+# ---------------------------------------------------------------------------
 
-    conversion_multiplier = 1 + (conversion_change_pct / 100)
-    current_conversion_revenue = base.monthly_guests * base.revenue_per_guest
-    conversion_uplift = current_conversion_revenue * (conversion_multiplier - 1) * 0.15
-
-    avg_upsell_value = 8.0
-    new_upsell_rate = base.upsell_attach_rate * (1 + upsell_change_pct / 100)
-    incremental_upsells = base.monthly_guests * (new_upsell_rate - base.upsell_attach_rate)
-    upsell_uplift = incremental_upsells * avg_upsell_value
-
-    cost_saving_per_guest = 0.50
-    new_digital_share = base.digital_share * (1 + digital_share_change_pct / 100)
-    incremental_digital = base.monthly_guests * (new_digital_share - base.digital_share)
-    digital_uplift = incremental_digital * cost_saving_per_guest
-
-    queue_conversion_boost = (queue_time_change_pct / -10) * 0.003
-    queue_revenue_uplift = base.monthly_guests * base.revenue_per_guest * queue_conversion_boost * 0.15
-
-    complaint_retained_value = 45.0
-    current_complaints = base.monthly_guests * base.complaint_rate
-    resolution_improvement = complaint_resolution_change_pct / 100
-    retained_guests = current_complaints * resolution_improvement * 0.3
-    complaint_uplift = retained_guests * complaint_retained_value / 12
-
-    csat_gain_from_training = (training_compliance_change_pct / 5) * 0.5
-    training_revenue_impact = base.monthly_guests * 0.002 * csat_gain_from_training
-
-    total = conversion_uplift + upsell_uplift + digital_uplift + queue_revenue_uplift + complaint_uplift + training_revenue_impact
-    projected_rpg = base.revenue_per_guest + (total / base.monthly_guests)
-
-    nps = (queue_time_change_pct / -10) * 0.8 + (complaint_resolution_change_pct / 10) * 1.2 + (training_compliance_change_pct / 5) * 0.3
-    complaint_reduction = complaint_resolution_change_pct * 0.4
-    capacity = (queue_time_change_pct / -10) * 2.0 + (digital_share_change_pct / 10) * 1.5
-
-    return {
-        "projected_monthly_revenue_uplift": total,
-        "projected_revenue_per_guest": projected_rpg,
-        "indicative_nps_movement": nps,
-        "indicative_complaint_reduction": complaint_reduction,
-        "operational_capacity_impact": capacity,
-    }
+def test_no_change_yields_no_uplift():
+    result = run_scenario(ScenarioInput())
+    assert result.projected_monthly_revenue_uplift == pytest.approx(0.0, abs=1e-6)
 
 
-def test_zero_change_produces_zero_benefit():
-    """Zero input across all levers must produce zero uplift."""
-    result = _calculate_scenario()
-    assert abs(result["projected_monthly_revenue_uplift"]) < 0.01
-    assert abs(result["indicative_nps_movement"]) < 0.01
-    assert abs(result["indicative_complaint_reduction"]) < 0.01
-    assert abs(result["operational_capacity_impact"]) < 0.01
-    assert abs(result["projected_revenue_per_guest"] - SCENARIO_BASE_VALUES.revenue_per_guest) < 0.01
+def test_engine_is_deterministic():
+    inputs = ScenarioInput(conversion_change=5.0, upsell_change=3.0)
+    assert run_scenario(inputs).model_dump() == run_scenario(inputs).model_dump()
 
 
 def test_positive_conversion_increases_revenue():
-    """Increasing conversion should produce positive revenue."""
-    result = _calculate_scenario(conversion_change_pct=10)
-    assert result["projected_monthly_revenue_uplift"] > 0
-    assert result["projected_revenue_per_guest"] > SCENARIO_BASE_VALUES.revenue_per_guest
+    assert run_scenario(ScenarioInput(conversion_change=10.0)).projected_monthly_revenue_uplift > 0
 
 
 def test_negative_conversion_decreases_revenue():
-    """Decreasing conversion should reduce revenue."""
-    result = _calculate_scenario(conversion_change_pct=-10)
-    assert result["projected_monthly_revenue_uplift"] < 0
-    assert result["projected_revenue_per_guest"] < SCENARIO_BASE_VALUES.revenue_per_guest
+    assert run_scenario(ScenarioInput(conversion_change=-10.0)).projected_monthly_revenue_uplift < 0
 
 
-def test_queue_reduction_improves_nps():
-    """Reducing queue time (negative change) should improve NPS."""
-    result = _calculate_scenario(queue_time_change_pct=-20)
+def test_run_from_dict_matches_model_input():
+    from_dict = run_scenario_from_dict({"conversion_change": 8.0})
+    from_model = run_scenario(ScenarioInput(conversion_change=8.0))
+    assert from_dict.model_dump() == from_model.model_dump()
+
+
+def test_out_of_range_lever_is_rejected():
+    with pytest.raises(ValidationError):
+        ScenarioInput(conversion_change=500.0)
+
+
+def test_queue_time_bounds_are_enforced():
+    with pytest.raises(ValidationError):
+        ScenarioInput(queue_time_change=-120.0)
+
+
+# ---------------------------------------------------------------------------
+# Scenario Lab page calculation
+# ---------------------------------------------------------------------------
+
+def test_page_neutral_scenario_is_zero():
+    result = _calculate_scenario(**NEUTRAL)
+    assert result["projected_monthly_revenue_uplift"] == pytest.approx(0.0, abs=1e-6)
+    assert result["indicative_nps_movement"] == pytest.approx(0.0, abs=1e-6)
+
+
+def test_page_queue_reduction_is_beneficial():
+    """Negative queue change means shorter queues, which must help."""
+    result = _calculate_scenario(**{**NEUTRAL, "queue_time_change_pct": -20.0})
+    assert result["projected_monthly_revenue_uplift"] > 0
     assert result["indicative_nps_movement"] > 0
-
-
-def test_queue_increase_worsens_nps():
-    """Increasing queue time should worsen NPS."""
-    result = _calculate_scenario(queue_time_change_pct=20)
-    assert result["indicative_nps_movement"] < 0
-
-
-def test_complaint_resolution_reduces_complaints():
-    """Improving resolution should reduce complaints."""
-    result = _calculate_scenario(complaint_resolution_change_pct=20)
-    assert result["indicative_complaint_reduction"] > 0
-
-
-def test_worsening_resolution_increases_complaints():
-    """Worsening resolution should increase complaints."""
-    result = _calculate_scenario(complaint_resolution_change_pct=-20)
-    assert result["indicative_complaint_reduction"] < 0
-
-
-def test_digital_share_improves_capacity():
-    """Increasing digital share should improve operational capacity."""
-    result = _calculate_scenario(digital_share_change_pct=20)
     assert result["operational_capacity_impact"] > 0
 
 
-def test_multiple_levers_compound():
-    """Multiple positive changes should produce larger benefit than single."""
-    single = _calculate_scenario(conversion_change_pct=10)
-    multiple = _calculate_scenario(conversion_change_pct=10, upsell_change_pct=10, digital_share_change_pct=10)
-    assert multiple["projected_monthly_revenue_uplift"] > single["projected_monthly_revenue_uplift"]
+def test_page_benefit_by_lever_sums_to_total():
+    result = _calculate_scenario(
+        **{**NEUTRAL, "conversion_change_pct": 10.0, "upsell_change_pct": 5.0}
+    )
+    assert sum(result["benefit_by_lever"].values()) == pytest.approx(
+        result["projected_monthly_revenue_uplift"], rel=1e-6
+    )
 
 
-def test_scenario_is_deterministic():
-    """Same inputs always produce same outputs."""
-    r1 = _calculate_scenario(queue_time_change_pct=-10, conversion_change_pct=5)
-    r2 = _calculate_scenario(queue_time_change_pct=-10, conversion_change_pct=5)
-    assert r1 == r2
+def test_page_projected_rpg_moves_with_uplift():
+    result = _calculate_scenario(**{**NEUTRAL, "conversion_change_pct": 20.0})
+    assert result["projected_revenue_per_guest"] > SCENARIO_BASE_VALUES.revenue_per_guest
+
+
+def test_page_scenario_scales_with_supplied_baseline():
+    """The baseline must drive the result, or the asset selector does nothing."""
+    small = replace(SCENARIO_BASE_VALUES, monthly_guests=100_000)
+    large = replace(SCENARIO_BASE_VALUES, monthly_guests=1_000_000)
+
+    small_result = _calculate_scenario(**{**NEUTRAL, "conversion_change_pct": 10.0}, base=small)
+    large_result = _calculate_scenario(**{**NEUTRAL, "conversion_change_pct": 10.0}, base=large)
+
+    assert (
+        large_result["projected_monthly_revenue_uplift"]
+        > small_result["projected_monthly_revenue_uplift"]
+    )
+
+
+# ---------------------------------------------------------------------------
+# Baseline derivation from loaded data
+# ---------------------------------------------------------------------------
+
+def _daily_frame() -> pd.DataFrame:
+    return pd.DataFrame(
+        {
+            "date": pd.to_datetime(["2026-01-01", "2026-01-02"] * 2),
+            "asset": ["Adventure Park", "Adventure Park", "Aquatic Park", "Aquatic Park"],
+            "guest_volume": [5000, 5000, 1000, 1000],
+            "revenue_per_guest": [80.0, 80.0, 50.0, 50.0],
+            "upsell_rate": [30.0, 30.0, 18.0, 18.0],
+            "digital_sales_share": [50.0, 50.0, 40.0, 40.0],
+            "complaint_count": [50, 50, 40, 40],
+            "queue_time_minutes": [9.0, 9.0, 20.0, 20.0],
+            "training_compliance": [95.0, 95.0, 80.0, 80.0],
+            "nps": [45.0, 45.0, 20.0, 20.0],
+        }
+    )
+
+
+def test_derive_base_values_is_asset_specific():
+    adventure = _derive_base_values(_daily_frame(), "Adventure Park")
+    aquatic = _derive_base_values(_daily_frame(), "Aquatic Park")
+
+    assert adventure.revenue_per_guest == 80.0
+    assert aquatic.revenue_per_guest == 50.0
+    assert adventure.nps_current != aquatic.nps_current
+
+
+def test_derive_base_values_converts_percentages_to_fractions():
+    base = _derive_base_values(_daily_frame(), "Adventure Park")
+    assert base.upsell_attach_rate == pytest.approx(0.30)
+    assert base.digital_share == pytest.approx(0.50)
+    assert base.training_compliance == pytest.approx(0.95)
+
+
+def test_derive_base_values_projects_to_a_monthly_figure():
+    # 10,000 guests over 2 distinct days -> 5,000/day -> 150,000/month
+    assert _derive_base_values(_daily_frame(), "Adventure Park").monthly_guests == 150_000
+
+
+def test_derive_base_values_falls_back_when_no_matching_data():
+    assert _derive_base_values(pd.DataFrame(), "All Assets") is SCENARIO_BASE_VALUES
+    assert _derive_base_values(_daily_frame(), "Nonexistent Park") is SCENARIO_BASE_VALUES

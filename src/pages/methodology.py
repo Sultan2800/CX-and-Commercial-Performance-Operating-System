@@ -9,19 +9,24 @@ from __future__ import annotations
 import streamlit as st
 
 from src.config import (
+    CURRENCY_CODE,
     KPI_TARGETS,
     OPPORTUNITY_SCORE_BANDS,
+    OPPORTUNITY_SCORE_REFERENCE_GAPS,
     OPPORTUNITY_SCORE_WEIGHTS,
     RAG_THRESHOLDS,
     SCENARIO_BASE_VALUES,
 )
+from src.ui.layout import render_page_header
 
 
 def render_methodology() -> None:
     """Render the Methodology page."""
 
-    st.header("Methodology & Transparency")
-    st.caption("Full documentation of data sources, formulas, boundaries, and limitations")
+    render_page_header(
+        "Methodology & Governance",
+        "Full documentation of data sources, formulas, boundaries and limitations",
+    )
 
     st.markdown(
         "> **Analytics measures what happened. AI helps identify patterns and form "
@@ -80,7 +85,7 @@ def render_methodology() -> None:
     |-----|-----------|---------|--------|
     | **CSAT** | Customer Satisfaction Score | (Satisfied responses / Total responses) x 100 | {KPI_TARGETS.csat_target}% |
     | **NPS** | Net Promoter Score | %Promoters (9-10) - %Detractors (0-6) | {KPI_TARGETS.nps_target} |
-    | **Revenue per Guest** | Average spend per visiting guest | Total revenue / Total guests | £{KPI_TARGETS.revenue_per_guest_target:.2f} |
+    | **Revenue per Guest** | Average spend per visiting guest | Total revenue / Total guests | {CURRENCY_CODE} {KPI_TARGETS.revenue_per_guest_target:.2f} |
     | **B2C Conversion Rate** | Online visitors who complete a purchase | Transactions / Unique site visitors x 100 | {KPI_TARGETS.conversion_rate_target}% |
     | **Upsell Attach Rate** | Guests purchasing an upgrade/add-on | Upsell transactions / Total guests x 100 | {KPI_TARGETS.upsell_attach_rate_target}% |
     | **Digital Engagement** | Guests interacting via digital channels | Digital interactions / Total guests x 100 | {KPI_TARGETS.digital_engagement_target}% |
@@ -127,6 +132,7 @@ def render_methodology() -> None:
     st.subheader("Opportunity Score Formula")
 
     w = OPPORTUNITY_SCORE_WEIGHTS
+    ref = OPPORTUNITY_SCORE_REFERENCE_GAPS
     st.markdown(f"""
     The Opportunity Score quantifies where the greatest improvement potential exists.
     It combines multiple gap measures into a single composite score (0-100).
@@ -143,15 +149,24 @@ def render_methodology() -> None:
     )
     ```
 
+    Each component is a gap expressed as a percentage of a **reference gap** -
+    the gap size that scores 100. Values are clamped to 0-100 before weighting,
+    so no single component can dominate the composite.
+
     **Component definitions:**
 
-    | Component | Weight | Calculation |
-    |-----------|--------|-------------|
-    | CX Gap | {w.cx_gap} | (CSAT Target - Actual CSAT) / CSAT Target x 100, floored at 0 |
-    | Revenue Gap | {w.revenue_gap} | (RPG Target - Actual RPG) / RPG Target x 100, floored at 0 |
-    | Complaint Recurrence | {w.complaint_recurrence} | (SLA Target - Actual SLA) / SLA Target x 100, floored at 0 |
-    | Operational Compliance Gap | {w.operational_compliance_gap} | (Readiness Target - Actual) / Target x 100, floored at 0 |
-    | Guest Volume Exposure | {w.guest_volume_exposure} | (Asset Guests / Max Asset Guests) x 100 |
+    | Component | Weight | Gap measured | Reference gap (scores 100) |
+    |-----------|--------|--------------|----------------------------|
+    | CX Gap | {w.cx_gap} | CSAT target - actual CSAT | {ref.csat_gap_pp:g}pp |
+    | Revenue Gap | {w.revenue_gap} | RPG target - actual RPG | {CURRENCY_CODE} {ref.revenue_gap_amount:g} |
+    | Complaint Recurrence | {w.complaint_recurrence} | Repeat complaint rate | {ref.complaint_recurrence_rate * 100:g}% |
+    | Operational Compliance Gap | {w.operational_compliance_gap} | Readiness target - actual | {ref.compliance_gap_pp:g}pp |
+    | Guest Volume Exposure | {w.guest_volume_exposure} | Asset share of portfolio guests | {ref.volume_exposure_rate * 100:g}% |
+
+    Reference gaps are calibrated to gaps that actually occur in operation. If
+    they are set far wider than observed performance, every component collapses
+    toward zero and the Critical / High / Medium bands become unreachable -
+    which silently disables prioritisation rather than failing visibly.
 
     **Priority Bands:**
 
@@ -161,6 +176,10 @@ def render_methodology() -> None:
     | High | >= {OPPORTUNITY_SCORE_BANDS.high_min} |
     | Medium | >= {OPPORTUNITY_SCORE_BANDS.medium_min} |
     | Low | < {OPPORTUNITY_SCORE_BANDS.medium_min} |
+
+    A single implementation in `src/opportunity_score.py` computes this score
+    for every page, so what an executive sees always matches what is documented
+    here.
     """)
 
     st.divider()
@@ -179,7 +198,7 @@ def render_methodology() -> None:
     | Parameter | Value |
     |-----------|-------|
     | Monthly guests | {SCENARIO_BASE_VALUES.monthly_guests:,} |
-    | Revenue per guest | £{SCENARIO_BASE_VALUES.revenue_per_guest:.2f} |
+    | Revenue per guest | {CURRENCY_CODE} {SCENARIO_BASE_VALUES.revenue_per_guest:.2f} |
     | Upsell attach rate | {SCENARIO_BASE_VALUES.upsell_attach_rate * 100:.0f}% |
     | Digital share | {SCENARIO_BASE_VALUES.digital_share * 100:.0f}% |
     | Complaint rate | {SCENARIO_BASE_VALUES.complaint_rate * 100:.1f}% |
@@ -194,9 +213,9 @@ def render_methodology() -> None:
     | Queue -> Conversion | 0.3pp per 10% queue reduction | Operational correlation estimate |
     | Queue -> NPS | 0.8 pts per 10% improvement | Guest satisfaction driver |
     | Conversion -> Revenue | 15% of total revenue attributable | Channel attribution estimate |
-    | Upsell -> Revenue | £8 per incremental attach | Average upsell basket value |
-    | Digital -> Cost | £0.50 saved per shifted guest | Channel cost differential |
-    | Complaint resolution -> Retention | 30% re-retention rate at £45 LTV | Retention economics |
+    | Upsell -> Revenue | {CURRENCY_CODE} 8 per incremental attach | Average upsell basket value |
+    | Digital -> Cost | {CURRENCY_CODE} 0.50 saved per shifted guest | Channel cost differential |
+    | Complaint resolution -> Retention | 30% re-retention rate at {CURRENCY_CODE} 45 LTV | Retention economics |
     | Training -> CSAT | 0.5pp per 5pp compliance gain | Staff capability correlation |
 
     These coefficients are illustrative. In production they would be calibrated
@@ -298,7 +317,7 @@ def render_methodology() -> None:
     | No auto-trigger | Explicit button press required |
     | Result caching | Results stored in session_state to avoid re-runs |
 
-    Estimated cost per analysis run (at current pricing): approximately £0.02-0.08
+    Estimated cost per analysis run (at current pricing): approximately USD 0.02-0.08
     depending on record count and text length.
     """)
 

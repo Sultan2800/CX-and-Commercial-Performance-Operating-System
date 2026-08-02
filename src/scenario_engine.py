@@ -8,7 +8,7 @@ Key principles:
     - Zero change in any lever = zero benefit from that lever.
     - Negative changes produce negative (harmful) projections.
     - Percentage inputs are validated against feasible ranges.
-    - All monetary outputs are in GBP.
+    - All monetary outputs are in SAR.
 """
 
 from __future__ import annotations
@@ -20,27 +20,27 @@ from src.models import ScenarioInput, ScenarioOutput
 # Sensitivity coefficients (change in output per unit change in input)
 # ---------------------------------------------------------------------------
 
-# Revenue impact of 1-minute queue time reduction (GBP/month).
+# Revenue impact of 1-minute queue time reduction (SAR/month).
 # Rationale: shorter queues increase dwell time in retail/F&B zones.
 _QUEUE_TIME_REVENUE_SENSITIVITY: float = 45_000.0
 
-# Revenue impact of 1pp conversion rate increase (GBP/month).
+# Revenue impact of 1pp conversion rate increase (SAR/month).
 # Rationale: more visitors convert from browsing to booking.
 _CONVERSION_REVENUE_SENSITIVITY: float = 120_000.0
 
-# Revenue impact of 1pp upsell attach rate increase (GBP/month).
+# Revenue impact of 1pp upsell attach rate increase (SAR/month).
 # Rationale: higher attach = more per-guest spend on upgrades.
 _UPSELL_REVENUE_SENSITIVITY: float = 85_000.0
 
-# Revenue impact of 1pp digital engagement share increase (GBP/month).
+# Revenue impact of 1pp digital engagement share increase (SAR/month).
 # Rationale: digital channels have lower cost-to-serve and higher AOV.
 _DIGITAL_SHARE_REVENUE_SENSITIVITY: float = 30_000.0
 
-# Revenue impact of 1pp complaint resolution improvement (GBP/month).
+# Revenue impact of 1pp complaint resolution improvement (SAR/month).
 # Rationale: faster resolution reduces refunds and increases retention.
 _COMPLAINT_RESOLUTION_REVENUE_SENSITIVITY: float = 25_000.0
 
-# Revenue impact of 1pp training compliance increase (GBP/month).
+# Revenue impact of 1pp training compliance increase (SAR/month).
 # Rationale: better-trained staff drive higher guest spend and satisfaction.
 _TRAINING_COMPLIANCE_REVENUE_SENSITIVITY: float = 15_000.0
 

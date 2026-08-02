@@ -6,8 +6,8 @@ AI findings, action tracking, and scenario simulation.
 
 from __future__ import annotations
 
+import datetime
 import enum
-from datetime import date
 from typing import Optional
 
 from pydantic import BaseModel, Field, field_validator
@@ -88,7 +88,10 @@ class FeedbackRecord(BaseModel):
     """A single piece of guest feedback."""
 
     feedback_id: str = Field(..., description="Unique identifier for the feedback item")
-    date: date = Field(..., description="Date the feedback was received")
+    # Qualified as datetime.date: a bare `date` annotation is shadowed by this
+    # field's own name once Pydantic resolves the deferred annotation, which
+    # made the whole module fail to import.
+    date: datetime.date = Field(..., description="Date the feedback was received")
     asset: str = Field(..., description="Asset where the experience occurred")
     channel: str = Field(..., description="Channel through which feedback was submitted")
     rating: int = Field(..., ge=1, le=5, description="Guest rating on a 1-5 scale")
@@ -193,7 +196,7 @@ class Action(BaseModel):
     status: ActionStatus = Field(
         default=ActionStatus.OPEN, description="Current status"
     )
-    due_date: Optional[date] = Field(
+    due_date: Optional[datetime.date] = Field(
         default=None, description="Target completion date"
     )
     days_open: int = Field(default=0, ge=0, description="Number of days the action has been open")
@@ -201,7 +204,7 @@ class Action(BaseModel):
         default="", description="Expected business impact if completed"
     )
     benefit_value: Optional[float] = Field(
-        default=None, ge=0, description="Estimated financial benefit in GBP"
+        default=None, ge=0, description="Estimated financial benefit in SAR"
     )
     kpi_affected: str = Field(
         default="", description="Primary KPI this action targets"
@@ -272,7 +275,7 @@ class ScenarioOutput(BaseModel):
     """Output of the deterministic scenario simulation."""
 
     projected_monthly_revenue_uplift: float = Field(
-        ..., description="Projected monthly revenue change in GBP"
+        ..., description="Projected monthly revenue change in SAR"
     )
     projected_revenue_per_guest: float = Field(
         ..., description="Projected revenue per guest after changes"
@@ -288,5 +291,5 @@ class ScenarioOutput(BaseModel):
     )
     benefit_by_lever: dict[str, float] = Field(
         default_factory=dict,
-        description="Revenue benefit attributed to each lever (GBP)"
+        description="Revenue benefit attributed to each lever (SAR)"
     )
